@@ -85,7 +85,7 @@ async function handleMaterialRequest(chatId, userId) {
 
   if (isMember) {
     const text = 
-      `🎉 *வாழ்த்துகள்! நீங்கள் நமது அதிகாரப்பூர்வ சேனலில் இணைந்துள்ளதை உறுதி செய்தோம்!* 📚✨\n\n` +
+      `🎉 *வாழ்த்துகள்! நீங்கள் நமது Telegram சேனலில் இணைந்துள்ளதை உறுதி செய்தோம்!* 📚✨\n\n` +
       `இதோ உங்கள் TNPSC Group 4 & 2 தயாரிப்பிற்கான பிரத்யேக இலவச பாடக்குறிப்புகள்:\n\n` +
       `📕 *1. பொதுத்தமிழ் கோல்டன் ரிவிஷன் கையேடு (Direct PDF):*\n` +
       `சான்றோர்கள், அடைமொழிகள், 18 கீழ்க்கணக்கு நூல்கள், சொல்லும் பொருளும் & மாதிரி வினாக்கள் அடங்கியது.\n` +
@@ -117,7 +117,7 @@ async function handleMaterialRequest(chatId, userId) {
   } else {
     const text = 
       `⚠️ *இலவச Study Material PDF & பாடக்குறிப்புகளைப் பெற:*\n\n` +
-      `முதலில் நமது அதிகாரப்பூர்வ Telegram சேனலான *@VetriTNPSCApp*-ல் இணைய வேண்டும்! \n\n` +
+      `முதலில் நமது Telegram சேனலான *@VetriTNPSCApp*-ல் இணைய வேண்டும்! \n\n` +
       `1. கீழே உள்ள *'சேனலில் இணையவும்'* பட்டனைத் தட்டி Join செய்யவும்.\n` +
       `2. பிறகு *'இணைந்துவிட்டேன் (Download PDF)'* பட்டனைத் தட்டவும்! 👇`;
 
@@ -336,7 +336,7 @@ module.exports = async (req, res) => {
       }
 
       const welcomeText = 
-        `வணக்கம் ${firstName}! 🎯 *Vetri TNPSC* அதிகாரப்பூர்வ வினாடி வினா பாட்டிற்கு உங்களை அன்போடு வரவேற்கிறோம்! 📚✨\n\n` +
+        `வணக்கம் ${firstName}! 🎯 *Vetri TNPSC* வினாடி வினா பாட்டிற்கு உங்களை அன்போடு வரவேற்கிறோம்! 📚✨\n\n` +
         `TNPSC Group 4, Group 2 & VAO தேர்வுகளுக்கு தயாராக நீங்கள் விரும்பியவாறு பயிற்சி பெறலாம்:\n\n` +
         `📲 */app* — *Play Store Android App* (மாதிரி தேர்வுகள் & சமச்சீர் வினாடி வினா - இலவசம்)\n` +
         `👑 */vip* — *VIP Mega Pass* (50 வினாக்கள் முழு OMR மாதிரித் தேர்வு & Golden Revision PDF) - ₹29 மட்டும்!\n` +
@@ -390,7 +390,7 @@ module.exports = async (req, res) => {
     if (text === '/app' || text.includes('/app') || text.includes('Play Store') || text.includes('ஆப்')) {
       await tg('sendMessage', {
         chat_id: chatId,
-        text: `📲 *Vetri TNPSC: Tamil Quiz & VAO* ஆப் இப்போது Google Play Store-ல் அதிகாரப்பூர்வமாக Live!\n\n` +
+        text: `📲 *Vetri TNPSC: Tamil Quiz & VAO* ஆப் இப்போது Google Play Store-ல் Live!\n\n` +
           `6-12 சமச்சீர் பொதுத்தமிழ் மற்றும் தினசரி நடப்பு நிகழ்வுகள் வினாடி வினா பயிற்சி செய்ய உடனே பதிவிறக்குங்கள்:\n` +
           `👉 [Play Store-ல் Install செய்ய இங்கே கிளிக் செய்யவும்](${PLAYSTORE_URL})\n\n` +
           `🌐 [Browser-ல் நேரடியாக Mock Test எழுத](${APP_URL})`,
