@@ -27,6 +27,7 @@
 - **Play Console**: Data safety update (App Content, submission #8, 28 Nov 2026 10:31 PM) shows **Published**. Publishing overview: no unpublished changes.
 - **Play Console (last 28 days vs previous 28)**: Device acquisitions 76 | Device first opens 35 | Monthly active devices 46 | Average rating 4.33. Crash/ANR data for the latest release not available yet.
 - **AdMob (last 7 days vs previous 7)**: Requests 2.19K (+218.60%) | Impressions 827 (+115.36%) | Est. earnings US$0.15 (-5.13%) | Match rate 54.43% (-32.65%) | eCPM US$0.18. Today so far US$0.01 | Yesterday US$0.05 | This month US$0.41.
+- **Play Store release**: Promoted 6 (1.0.4) from internal testing to production (replaces 5 (1.0.3); no change in supported devices). Release notes in en-GB and ta-IN (Google sign-in progress backup, bug fixes). Sent for review as submission #9, 29 Nov 2026 9:07 AM, status In review.
 - **Telegram @VetriTNPSCApp**: 89 members (Bot API getChatMemberCount). Last logged value was 82.
 - **Content**: content.json has 132 questions, 2 news items. Telegram Actions tracker (scripts/posted_quiz_ids.json) lists 16 posted IDs. This tracker was reset, so it is not comparable with the older 97 total.
 
