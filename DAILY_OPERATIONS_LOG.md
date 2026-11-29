@@ -17,10 +17,18 @@
 | **2026-11-26** | **82** | **55 (Acquisitions) / 11 (Retained)** | **1,010** (+174.8%) | **123** | **97** | **AdMob 100% Ready & Milestone:** Ad requests crossed 1K (1.01K), earnings hit $0.30, 26 monthly active devices, Smart App banner + Telegram viral links deployed. |
 | **2026-11-27** | **82** | **62 (Acquisitions) / 27 (First Opens)** | **1,010** | **504 (Bundled)** | **97** | **v1.0.2 (4) LIVE on Play Store + YouTube Short Published:** `tnpsc_group4_daily_short_01.mp4` live at https://youtube.com/shorts/xbDyoVDUK5E (Vetri TNPSC channel). Instagram `@vetri.tnpsc` skipped pending owner login. |
 | **2026-11-28** | **82** | **62** | **1,010** | **504 (Bundled)** | **97** | **YouTube Short 41 Published (`https://youtube.com/shorts/ha2iD_z6R1s`):** `tnpsc_quiz_short_41.mp4` uploaded via Mobile Studio and updated with Tamil title + Play Store link on `Vetri TNPSC` channel. Instagram `@vetri.tnpsc` skipped (not logged in). |
+| **2026-11-29** | **89** (+7) | **76 (Acquisitions, 28D) / 35 (First Opens) / 46 (MAD)** | **2,190** (+218.6%) | **504 (Bundled) / 132 (content.json)** | **16 (Actions tracker)** | **Data safety update published** (App Content submission #8, 28 Nov 10:31 PM, status Published). Play rating 4.33. AdMob 7D: 827 impressions, US$0.15, match rate 54.43%. |
 
 ---
 
 ## 🗓️ Detailed Daily Logs
+
+### [2026-11-29] — Sunday (Metrics check)
+- **Play Console**: Data safety update (App Content, submission #8, 28 Nov 2026 10:31 PM) shows **Published**. Publishing overview: no unpublished changes.
+- **Play Console (last 28 days vs previous 28)**: Device acquisitions 76 | Device first opens 35 | Monthly active devices 46 | Average rating 4.33. Crash/ANR data for the latest release not available yet.
+- **AdMob (last 7 days vs previous 7)**: Requests 2.19K (+218.60%) | Impressions 827 (+115.36%) | Est. earnings US$0.15 (-5.13%) | Match rate 54.43% (-32.65%) | eCPM US$0.18. Today so far US$0.01 | Yesterday US$0.05 | This month US$0.41.
+- **Telegram @VetriTNPSCApp**: 89 members (Bot API getChatMemberCount). Last logged value was 82.
+- **Content**: content.json has 132 questions, 2 news items. Telegram Actions tracker (scripts/posted_quiz_ids.json) lists 16 posted IDs. This tracker was reset, so it is not comparable with the older 97 total.
 
 ### [2026-11-20] — Friday (Play Store Download Acceleration & Video Discovery Blitz)
 - **💬 YouTube Organic Top Video Comments Seeded (Play Store Discovery)**:
