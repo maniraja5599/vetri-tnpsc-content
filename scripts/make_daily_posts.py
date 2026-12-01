@@ -133,7 +133,17 @@ def main():
 
     OUT.mkdir(exist_ok=True)
     start = dt.date.fromisoformat(a.start)
-    chosen = pick(load_questions(), a.days, a.seed)
+    # Keep earlier days: append to posts.json, never repeat a question,
+    # never regenerate a date that already exists (it may be posted).
+    mf = OUT / "posts.json"
+    old = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else []
+    used = {e["question_id"] for e in old}
+    dates = {e["date"] for e in old}
+    new_dates = {(start + dt.timedelta(days=i)).isoformat() for i in range(a.days)}
+    if dates & new_dates:
+        sys.exit(f"posts.json already has {sorted(dates & new_dates)[0]}; pick a later --start")
+    pool = [q for q in load_questions() if q["id"] not in used]
+    chosen = pick(pool, a.days, a.seed)
     manifest = []
     for i, q in enumerate(chosen):
         day_no = a.first_number + i
@@ -144,7 +154,8 @@ def main():
         manifest.append({"date": date, "number": day_no, "question_id": q["id"],
                          "images": [f"posts/{p1.name}", f"posts/{p2.name}"], "caption": caption(q, day_no)})
         print(f"{date}  #{day_no}  {q['id']}", flush=True)
-    (OUT / "posts.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    full = sorted(old + manifest, key=lambda e: e["date"])
+    mf.write_text(json.dumps(full, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Done: {len(manifest)} days -> {OUT}")
 
 
