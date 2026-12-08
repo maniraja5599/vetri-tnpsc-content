@@ -19,10 +19,19 @@
 | **2026-11-28** | **82** | **62** | **1,010** | **504 (Bundled)** | **97** | **YouTube Short 41 Published (`https://youtube.com/shorts/ha2iD_z6R1s`):** `tnpsc_quiz_short_41.mp4` uploaded via Mobile Studio and updated with Tamil title + Play Store link on `Vetri TNPSC` channel. Instagram `@vetri.tnpsc` skipped (not logged in). |
 | **2026-11-29** | **89** (+7) | **76 (Acquisitions, 28D) / 35 (First Opens) / 46 (MAD)** | **2,190** (+218.6%) | **504 (Bundled) / 132 (content.json)** | **16 (Actions tracker)** | **Data safety update published** (App Content submission #8, 28 Nov 10:31 PM, status Published). Play rating 4.33. AdMob 7D: 827 impressions, US$0.15, match rate 54.43%. |
 | **2026-12-01** | **88** (-1) | **76 (Acquisitions, 28D) / 31 (First Opens) / 56 (MAD, +300%)** | **2,890** (+170.95%) | **504 (Bundled) / 135 (content.json v25)** | **Daily run OK (10:43 IST)** | **v1.0.4 (6) 100% LIVE on Production!** Play rating 4.33. AdMob 7D: 1.18k impressions (+158.77%), US$0.19 (+26.79%), match rate 57.35%, eCPM US$0.16; Nov total US$0.48. Instagram skipped per owner. |
+| **2026-12-08** | **95** (+7) | **120 (Acquisitions, 28D) / 67 (First Opens) / 80 (MAD, +371%)** | **3,900** (+35.07%) | **504 (Bundled) / 277 (content.json v29)** | **Daily run OK (03:21 IST)** | **Day 7 Growth Review:** 33 Google sign-ups & 33 cloud backups. Play rating 4.33 (v1.0.4 at 70.2% base). AdMob 7D: 1.07k impressions, US$0.27 (+38.83%), eCPM US$0.25 (+53.10%), Dec MTD US$0.27. 14 Shorts ready in queue. |
 
 ---
 
 ## 🗓️ Detailed Daily Logs
+
+### [2026-12-08] — Tuesday (Day 7 Weekly Review)
+- **Play Console**: `Vetri TNPSC Group 4 Tamil Quiz` (`com.vetritnpsc.app`) `v1.0.4` at **70.2%** install base (`59` installs). Last 28D vs previous 28D: Device acquisitions **120** (`+606%`) | Device first opens **67** (`+319%`) | Monthly active devices **80** (`+371%`) | Average rating **4.33**.
+- **Firebase (`stats/summary`)**: Google sign-ups **33** (`new7d: 29`, `active7d: 29`), Cloud backups **33** (`backups7d: 31`), `contentVersion: 29`, `questions: 277`, `lastCaDate: "2026-12-03"`.
+- **AdMob (last 7 days vs previous 7)**: Requests **3.9k** (`+35.07%`) | Impressions **1.07k** (`-9.32%`) | Est. earnings **US$0.27** (`+38.83%`) | Match rate **44.92%** | eCPM **US$0.25** (`+53.10%`). Yesterday **US$0.06** | This month so far **US$0.27** | Last month **US$0.48**.
+- **Telegram `@VetriTNPSCApp`**: **95 subscribers** (`+7` vs Dec 1). Daily quiz Actions succeeding.
+- **Content & Shorts**: `content.json` `v29` (`277` Qs, `2` news items; no new CA PR since `2026-12-03`). `shorts/` has **14 unposted Shorts** ready (`tnpsc_quiz_short_39`..`49`, `54`, `57`, `60`, `63`).
+- **Grok Bot**: Fed Day 7 real numbers into `"Vetri TNPSC daily organic growth"` routine for Week 2 optimization.
 
 ### [2026-12-01] — Tuesday (Full status check; Instagram skipped)
 - **Play Console**: `Vetri TNPSC Group 4 Tamil Quiz` (`com.vetritnpsc.app`) latest production release (`1.0.4 (6)`, updated 29 Nov 2026) is **100% rolled out on Production** (`Publishing submissions: 0`). Last 28D vs previous 28D: Device acquisitions **76** (`+443%`) | Device first opens **31** (`+121%`) | Monthly active devices **56** (`+300%`) | Average rating **4.33**. Notification: *"Declare your trader status by 1 February 2027"*.
