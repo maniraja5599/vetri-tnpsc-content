@@ -1,0 +1,841 @@
+{
+  "schema_version": 2,
+  "count": 20,
+  "questions": [
+    {
+      "id": "tn-11-0009",
+      "subj": "tn",
+      "topic": "tn.culture",
+      "part": "B",
+      "q": {
+        "ta": "'யாதும் ஊரே யாவரும் கேளிர்' என்ற புறநானூற்றுப் பாடலைப் பாடிய சங்கப் புலவர் யார்?",
+        "en": "Which Sangam poet composed the Purananuru verse 'Yaadhum Oore Yaavarum Kelir'?"
+      },
+      "opts": {
+        "ta": [
+          "கணியன் பூங்குன்றனார்",
+          "கபிலர்",
+          "பரணர்",
+          "நக்கீரர்"
+        ],
+        "en": [
+          "Kaniyan Pungundranar",
+          "Kapilar",
+          "Paranar",
+          "Nakkirar"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "புறநானூறு 192-வது பாடலைப் பாடிய கணியன் பூங்குன்றனார் 'யாதும் ஊரே யாவரும் கேளிர்' என உலகப் பொதுமையைப் பாடினார்.",
+        "en": "Kaniyan Pungundranar composed Purananuru 192, proclaiming 'Every town is our hometown, everyone is our kin'."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer Ethics & Indian Culture",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tn-12-0010",
+      "subj": "tn",
+      "topic": "tn.social_reform",
+      "part": "B",
+      "q": {
+        "ta": "1929-ல் முதல் சுயமரியாதை மாநாடு எங்கே நடைபெற்றது?",
+        "en": "Where was the first Self-Respect Conference held in 1929?"
+      },
+      "opts": {
+        "ta": [
+          "செங்கல்பட்டு",
+          "ஈரோடு",
+          "திருநெல்வேலி",
+          "சேலம்"
+        ],
+        "en": [
+          "Chengalpattu",
+          "Erode",
+          "Tirunelveli",
+          "Salem"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1929 பிப்ரவரி 17–18-ல் செங்கல்பட்டில் டபிள்யூ.பி.ஏ. சௌந்தரபாண்டியன் தலைமையில் முதல் சுயமரியாதை மாநாடு நடைபெற்றது.",
+        "en": "The first Self-Respect Conference was held at Chengalpattu in Feb 1929, presided over by W.P.A. Soundarapandian."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Ethics & Indian Culture",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tn-11-0011",
+      "subj": "tn",
+      "topic": "tn.heritage",
+      "part": "B",
+      "q": {
+        "ta": "பல்லவர் காலக் குடைவரைக் கோயில்களுக்கு முன்னோடியான மண்டகப்பட்டு கல்வெட்டு எந்த அரசரால் பொறிக்கப்பட்டது?",
+        "en": "Which Pallava king inscribed the Mandagapattu inscription, marking the start of rock-cut cave temples?"
+      },
+      "opts": {
+        "ta": [
+          "முதலாம் மகேந்திரவர்மன்",
+          "முதலாம் நரசிம்மவர்மன்",
+          "இராஜசிம்மன்",
+          "சிம்மவிஷ்ணு"
+        ],
+        "en": [
+          "Mahendravarman I",
+          "Narasimhavarman I",
+          "Rajasimha",
+          "Simhavishnu"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "செங்கல், மரம், உலோகம், சுண்ணாம்பு இன்றி மும்மூர்த்திகளுக்குக் குடைவரைக் கோயில் எடுத்ததாக முதலாம் மகேந்திரவர்மன் மண்டகப்பட்டு கல்வெட்டில் குறிப்பிட்டுள்ளார்.",
+        "en": "Mahendravarman I inscribed at Mandagapattu that he built a cave temple without brick, timber, metal, or mortar."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tn-12-0012",
+      "subj": "tn",
+      "topic": "tn.welfare",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் அரசுப் பணிகளில் பெண்களுக்கு 30% இடஒதுக்கீடு எந்த ஆண்டு அறிமுகப்படுத்தப்பட்டது?",
+        "en": "In which year was 30% reservation for women in government jobs introduced in Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "1989",
+          "1982",
+          "1996",
+          "2001"
+        ],
+        "en": [
+          "1989",
+          "1982",
+          "1996",
+          "2001"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1989-ல் தமிழ்நாடு அரசுப் பணிகளில் பெண்களுக்கு 30% இடஒதுக்கீடு மற்றும் பெண்களுக்குச் சொத்துரிமைச் சட்டம் கொண்டுவரப்பட்டது.",
+        "en": "In 1989, Tamil Nadu introduced 30% reservation for women in government employment and equal property rights for women."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-12-0013",
+      "subj": "polity",
+      "topic": "polity.amendment",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய அரசியலமைப்பில் திருத்தம் செய்யும் முறை எந்தப் பிரிவின் கீழ் குறிப்பிடப்பட்டுள்ளது?",
+        "en": "Which Article of the Indian Constitution deals with the procedure for Constitutional Amendment?"
+      },
+      "opts": {
+        "ta": [
+          "பிரிவு 368",
+          "பிரிவு 356",
+          "பிரிவு 370",
+          "பிரிவு 324"
+        ],
+        "en": [
+          "Article 368",
+          "Article 356",
+          "Article 370",
+          "Article 324"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பகுதி XX-ல் உள்ள சட்டப்பிரிவு 368 நாடாளுமன்றத்திற்கு அரசியலமைப்பைத் திருத்தும் அதிகாரத்தை வழங்குகிறது (தென்னாப்பிரிக்காவிலிருந்து பெறப்பட்டது).",
+        "en": "Article 368 (Part XX) empowers Parliament to amend the Constitution, borrowed from South Africa."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-12-0014",
+      "subj": "polity",
+      "topic": "polity.judiciary",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய உச்ச நீதிமன்றம் (Supreme Court) எப்போது தொடங்கப்பட்டது?",
+        "en": "When was the Supreme Court of India inaugurated?"
+      },
+      "opts": {
+        "ta": [
+          "ஜனவரி 28, 1950",
+          "ஜனவரி 26, 1950",
+          "ஆகஸ்ட் 15, 1947",
+          "நவம்பர் 26, 1949"
+        ],
+        "en": [
+          "January 28, 1950",
+          "January 26, 1950",
+          "August 15, 1947",
+          "November 26, 1949"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "இந்திய அரசியலமைப்பு ஜனவரி 26, 1950-ல் நடைமுறைக்கு வந்த இரண்டு நாட்களுக்குப் பிறகு ஜனவரி 28, 1950-ல் உச்ச நீதிமன்றம் தொடங்கப்பட்டது.",
+        "en": "The Supreme Court of India was inaugurated on January 28, 1950, two days after the Constitution came into force."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-11-0015",
+      "subj": "polity",
+      "topic": "polity.parliament",
+      "part": "B",
+      "q": {
+        "ta": "பண மசோதாவை (Money Bill) மக்களவையில் அறிமுகப்படுத்த யாருடைய முன் அனுமதி தேவை?",
+        "en": "Whose prior recommendation is required to introduce a Money Bill in the Lok Sabha?"
+      },
+      "opts": {
+        "ta": [
+          "குடியரசுத் தலைவர்",
+          "பிரதமர்",
+          "நிதி அமைச்சர்",
+          "சபாநாயகர்"
+        ],
+        "en": [
+          "President of India",
+          "Prime Minister",
+          "Finance Minister",
+          "Speaker"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பிரிவு 110-ன் கீழ் பண மசோதாவை மக்களவையில் மட்டுமே அறிமுகப்படுத்த முடியும்; அதற்குக் குடியரசுத் தலைவரின் முன் அனுமதி அவசியம்.",
+        "en": "Under Article 110, a Money Bill can only be introduced in the Lok Sabha with the prior recommendation of the President."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-12-0016",
+      "subj": "polity",
+      "topic": "polity.rti",
+      "part": "B",
+      "q": {
+        "ta": "தகவல் அறியும் உரிமைச் சட்டம் (Right to Information Act) இந்தியாவில் எந்த ஆண்டு இயற்றப்பட்டது?",
+        "en": "In which year was the Right to Information (RTI) Act enacted in India?"
+      },
+      "opts": {
+        "ta": [
+          "2005",
+          "2002",
+          "2009",
+          "2010"
+        ],
+        "en": [
+          "2005",
+          "2002",
+          "2009",
+          "2010"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "தகவல் அறியும் உரிமைச் சட்டம் 2005 ஜூன் 15-ல் இயற்றப்பட்டு, அக்டோபர் 12, 2005 முதல் முழுமையாக நடைமுறைக்கு வந்தது.",
+        "en": "The RTI Act was passed in 2005 and came fully into force on October 12, 2005."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-12-0015",
+      "subj": "economy",
+      "topic": "economy.fiscal",
+      "part": "B",
+      "q": {
+        "ta": "அரசின் மொத்தச் செலவு, கடன் அல்லாத மொத்த வரவை விட அதிகமாக இருப்பது எவ்வாறு அழைக்கப்படுகிறது?",
+        "en": "What is the excess of total government expenditure over total non-debt receipts called?"
+      },
+      "opts": {
+        "ta": [
+          "நிதிப் பற்றாக்குறை (Fiscal Deficit)",
+          "வருவாய் பற்றாக்குறை (Revenue Deficit)",
+          "முதன்மைப் பற்றாக்குறை",
+          "வர்த்தகப் பற்றாக்குறை"
+        ],
+        "en": [
+          "Fiscal Deficit",
+          "Revenue Deficit",
+          "Primary Deficit",
+          "Trade Deficit"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "நிதிப் பற்றாக்குறை = மொத்தச் செலவு – (வருவாய் வரவு + கடன் அல்லாத மூலதன வரவு).",
+        "en": "Fiscal Deficit = Total Expenditure - (Revenue Receipts + Non-debt creating Capital Receipts)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-11-0016",
+      "subj": "economy",
+      "topic": "economy.lpg",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் புதிய பொருளாதாரக் கொள்கை (LPG – தாராளமயம், தனியார்மயம், உலகமயம்) எந்த ஆண்டு அறிமுகப்படுத்தப்பட்டது?",
+        "en": "In which year was the New Economic Policy (LPG reforms) introduced in India?"
+      },
+      "opts": {
+        "ta": [
+          "1991",
+          "1985",
+          "1995",
+          "2000"
+        ],
+        "en": [
+          "1991",
+          "1985",
+          "1995",
+          "2000"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1991 ஜூலை மாதம் பிரதமர் பி.வி. நரசிம்ம ராவ் மற்றும் நிதி அமைச்சர் டாக்டர் மன்மோகன் சிங் ஆகியோர் LPG சீர்திருத்தங்களை அறிமுகப்படுத்தினர்.",
+        "en": "The LPG reforms were introduced in July 1991 under PM P.V. Narasimha Rao and Finance Minister Dr. Manmohan Singh."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-12-0017",
+      "subj": "economy",
+      "topic": "economy.poverty",
+      "part": "B",
+      "q": {
+        "ta": "பலபரிமாண வறுமைக் குறியீட்டை (Multidimensional Poverty Index - MPI) இந்தியாவில் வெளியிடும் அமைப்பு எது?",
+        "en": "Which institution publishes the National Multidimensional Poverty Index (MPI) in India?"
+      },
+      "opts": {
+        "ta": [
+          "நிதி ஆயோக் (NITI Aayog)",
+          "இந்திய ரிசர்வ் வங்கி",
+          "SEBI",
+          "மத்திய புள்ளியியல் அலுவலகம்"
+        ],
+        "en": [
+          "NITI Aayog",
+          "Reserve Bank of India",
+          "SEBI",
+          "Central Statistics Office"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சுகாதாரம், கல்வி மற்றும் வாழ்க்கைத் தரம் ஆகிய 3 பரிமாணங்களின் அடிப்படையில் நிதி ஆயோக் தேசிய MPI-ஐ வெளியிடுகிறது.",
+        "en": "NITI Aayog publishes India's National Multidimensional Poverty Index covering health, education, and living standards."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "his-12-0010",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "'வெள்ளையனே வெளியேறு' (Quit India) இயக்கம் எந்த ஆண்டு தொடங்கப்பட்டது?",
+        "en": "In which year was the Quit India Movement launched?"
+      },
+      "opts": {
+        "ta": [
+          "ஆகஸ்ட் 1942",
+          "மார்ச் 1930",
+          "ஆகஸ்ட் 1920",
+          "ஜனவரி 1940"
+        ],
+        "en": [
+          "August 1942",
+          "March 1930",
+          "August 1920",
+          "January 1940"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1942 ஆகஸ்ட் 8-ல் பம்பாய் அகில இந்திய காங்கிரஸ் மாநாட்டில் மகாத்மா காந்தி 'செய் அல்லது செத்து மடி' முழக்கத்துடன் வெள்ளையனே வெளியேறு இயக்கத்தைத் தொடங்கினார்.",
+        "en": "On August 8, 1942, Mahatma Gandhi launched the Quit India Movement in Bombay with the call 'Do or Die'."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "his-11-0011",
+      "subj": "history",
+      "topic": "history.modern",
+      "part": "B",
+      "q": {
+        "ta": "1829-ல் சதி (உடன்கட்டை ஏறுதல்) ஒழிப்புச் சட்டத்தைக் கொண்டுவந்த இந்திய கவர்னர் ஜெனரல் யார்?",
+        "en": "Which Governor-General of India abolished Sati in 1829?"
+      },
+      "opts": {
+        "ta": [
+          "வில்லியம் பென்டிங்க் பிரபு",
+          "டல்ஹவுசி பிரபு",
+          "கானிங் பிரபு",
+          "கார்ன்வாலிஸ் பிரபு"
+        ],
+        "en": [
+          "Lord William Bentinck",
+          "Lord Dalhousie",
+          "Lord Canning",
+          "Lord Cornwallis"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "ராஜா ராம் மோகன் ராயின் முயற்சியால் வில்லியம் பென்டிங்க் பிரபு 1829 டிசம்பர் 4-ல் சதி ஒழிப்புச் சட்டத்தை (Regulation XVII) இயற்றினார்.",
+        "en": "With Raja Ram Mohan Roy's efforts, Lord William Bentinck enacted the Abolition of Sati Regulation XVII on Dec 4, 1829."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "sci-11-0011",
+      "subj": "science",
+      "topic": "science.biology",
+      "part": "B",
+      "q": {
+        "ta": "மனித இரத்த வகைகளை (ABO Blood Groups) கண்டறிந்தவர் யார்?",
+        "en": "Who discovered the human ABO blood group system?"
+      },
+      "opts": {
+        "ta": [
+          "கார்ல் லேண்ட்ஸ்டெய்னர்",
+          "வில்லியம் ஹார்வி",
+          "லூயிஸ் பாஸ்டர்",
+          "எட்வர்ட் ஜென்னர்"
+        ],
+        "en": [
+          "Karl Landsteiner",
+          "William Harvey",
+          "Louis Pasteur",
+          "Edward Jenner"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "கார்ல் லேண்ட்ஸ்டெய்னர் 1900-ல் A, B, O இரத்த வகைகளைக் கண்டறிந்தார்; வில்லியம் ஹார்வி இரத்த ஓட்டத்தைக் கண்டறிந்தார்.",
+        "en": "Karl Landsteiner discovered ABO blood groups in 1900; William Harvey discovered blood circulation."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer Zoology",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "sci-12-0012",
+      "subj": "science",
+      "topic": "science.chemistry",
+      "part": "B",
+      "q": {
+        "ta": "நீரில் கரையும் வைட்டமின்கள் எவை?",
+        "en": "Which vitamins are water-soluble?"
+      },
+      "opts": {
+        "ta": [
+          "வைட்டமின் B மற்றும் C",
+          "வைட்டமின் A மற்றும் D",
+          "வைட்டமின் E மற்றும் K",
+          "வைட்டமின் A மற்றும் K"
+        ],
+        "en": [
+          "Vitamins B and C",
+          "Vitamins A and D",
+          "Vitamins E and K",
+          "Vitamins A and K"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வைட்டமின் B தொகுப்பு மற்றும் C நீரில் கரையக்கூடியவை; வைட்டமின் A, D, E, K ஆகியவை கொழுப்பில் கரையக்கூடியவை.",
+        "en": "Vitamins B-complex and C are water-soluble; Vitamins A, D, E, and K are fat-soluble."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Chemistry",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-11-0029",
+      "subj": "tamil",
+      "topic": "tamil.literature",
+      "part": "A",
+      "q": {
+        "ta": "'குற்றாலக் குறவஞ்சி' என்ற சிற்றிலக்கியத்தை இயற்றியவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "திரிகூடராசப்பக் கவிராயர்",
+          "செயங்கொண்டார்",
+          "குமரகுருபரர்",
+          "ஒட்டக்கூத்தர்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "திரிகூடராசப்பக் கவிராயர் குற்றாலக் குறவஞ்சியை இயற்றினார்; செயங்கொண்டார் கலிங்கத்துப்பரணி இயற்றினார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-12-0030",
+      "subj": "tamil",
+      "topic": "tamil.literature",
+      "part": "A",
+      "q": {
+        "ta": "எச்.ஏ. கிருட்டிணப்பிள்ளை இயற்றிய 'இரட்சணிய யாத்திரிகம்' எந்த ஆங்கில நூலின் தழுவலாகும்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பில்கிரிம்ஸ் புரோகிரஸ் (Pilgrim's Progress)",
+          "பாரடைஸ் லாஸ்ட் (Paradise Lost)",
+          "தி டெம்பெஸ்ட் (The Tempest)",
+          "ஒடிசி (Odyssey)"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "ஜான் பனியன் எழுதிய 'பில்கிரிம்ஸ் புரோகிரஸ்' என்ற ஆங்கில நூலைத் தழுவி எச்.ஏ. கிருட்டிணப்பிள்ளை இரட்சணிய யாத்திரிகம் இயற்றினார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-11-0031",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "நன்னூல் என்ற இலக்கண நூலை இயற்றியவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பவணந்தி முனிவர்",
+          "தொல்காப்பியர்",
+          "வீரமாமுனிவர்",
+          "அமிர்தசாகரர்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பவணந்தி முனிவர் நன்னூலை இயற்றினார்; தொல்காப்பியர் தொல்காப்பியத்தையும், அமிர்தசாகரர் யாப்பருங்கலக்காரிகையையும் இயற்றினர்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-12-0032",
+      "subj": "tamil",
+      "topic": "tamil.scholars",
+      "part": "A",
+      "q": {
+        "ta": "'தனித்தமிழ் இயக்கத்தின் தந்தை' எனப் போற்றப்படுபவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "மறைமலை அடிகள்",
+          "பரிதிமாற் கலைஞர்",
+          "திரு.வி.க.",
+          "தேவநேயப் பாவாணர்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சுவாமி வேதாசலம் என்ற இயற்பெயர் கொண்ட மறைமலை அடிகள் 1916-ல் தனித்தமிழ் இயக்கத்தைத் தொடங்கினார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "ta-11-0033",
+      "subj": "ta",
+      "topic": "tamil.vocab",
+      "part": "A",
+      "q": {
+        "ta": "பொருத்துக – சரியான பொருள்: 'நல்கல்'",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "வழங்குதல்",
+          "மறைத்தல்",
+          "அழித்தல்",
+          "கேட்டல்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "'நல்கல்' என்ற சங்கத் தமிழ்ச் சொல்லின் பொருள் வழங்குதல் (கொடுத்தல்) என்பதாகும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    }
+  ]
+}

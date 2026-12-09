@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-09T09:02:42.895237+00:00",
-  "total_questions": 2257,
+  "generated_at": "2026-12-09T09:04:18.845775+00:00",
+  "total_questions": 2277,
   "packs": [
     {
       "id": "aptitude",
@@ -23,11 +23,11 @@
     },
     {
       "id": "economy",
-      "file": "packs/economy-a2ee8069.json.gz",
-      "count": 14,
-      "bytes_gz": 4011,
-      "bytes_raw": 16898,
-      "sha256": "a2ee806989aa6dbb0d1a589a2ecf9a7f46e5388206b9713896803496a8a4dfa8",
+      "file": "packs/economy-f2ef84e9.json.gz",
+      "count": 17,
+      "bytes_gz": 4809,
+      "bytes_raw": 20722,
+      "sha256": "f2ef84e9919fe309e08152d20949c903b177813aff1a0a9427c15d7570c1fca5",
       "priority": "standard"
     },
     {
@@ -41,11 +41,11 @@
     },
     {
       "id": "history",
-      "file": "packs/history-ca486672.json.gz",
-      "count": 70,
-      "bytes_gz": 12621,
-      "bytes_raw": 72191,
-      "sha256": "ca4866723204829a2ce91aee0d6e423dd9cdb36ca84aa8e12ac51079284d110c",
+      "file": "packs/history-8f337372.json.gz",
+      "count": 72,
+      "bytes_gz": 13058,
+      "bytes_raw": 74738,
+      "sha256": "8f3373722cd5d405f940bd8e596da327dee30b47a6ab637269e3e567269252eb",
       "priority": "core"
     },
     {
@@ -59,47 +59,47 @@
     },
     {
       "id": "polity",
-      "file": "packs/polity-8f2e8bb9.json.gz",
-      "count": 70,
-      "bytes_gz": 10749,
-      "bytes_raw": 70669,
-      "sha256": "8f2e8bb9f52993727e6bf1e32c8161efb747384758aa4f6658831bd4b8653a5a",
+      "file": "packs/polity-e6213464.json.gz",
+      "count": 74,
+      "bytes_gz": 11423,
+      "bytes_raw": 75443,
+      "sha256": "e6213464c4fd635bc07bb30d2ef3be1f11310e874b0e618bf5c7a9ed149f1a95",
       "priority": "core"
     },
     {
       "id": "science",
-      "file": "packs/science-3281a71d.json.gz",
-      "count": 64,
-      "bytes_gz": 8931,
-      "bytes_raw": 52286,
-      "sha256": "3281a71df0981447dc8bbb8d55b28f873087e953a9a730b461a947ffdccdd5ce",
+      "file": "packs/science-791f43c4.json.gz",
+      "count": 66,
+      "bytes_gz": 9369,
+      "bytes_raw": 54551,
+      "sha256": "791f43c47760d13450fb45b5b57f900e8b6c47ce173f01cad4ee18c644712ae4",
       "priority": "standard"
     },
     {
       "id": "ta",
-      "file": "packs/ta-f0c7fff9.json.gz",
-      "count": 75,
-      "bytes_gz": 13749,
-      "bytes_raw": 79887,
-      "sha256": "f0c7fff9dca942ae2ef8b1ea7288ee9b5f85c059fd7c6ed41c0383c614b13934",
+      "file": "packs/ta-f131f7fd.json.gz",
+      "count": 76,
+      "bytes_gz": 13833,
+      "bytes_raw": 80616,
+      "sha256": "f131f7fd545c6c11e0fe4ade1286a44a5c474a8a04c2f9bddb90f2cd730bcaa4",
       "priority": "core"
     },
     {
       "id": "tamil",
-      "file": "packs/tamil-eea672e2.json.gz",
-      "count": 179,
-      "bytes_gz": 18534,
-      "bytes_raw": 158988,
-      "sha256": "eea672e2cbfa4ad35e093632d7af2d3198ecb92913d0fbf6d81cb353b0518b43",
+      "file": "packs/tamil-c0c48636.json.gz",
+      "count": 183,
+      "bytes_gz": 19033,
+      "bytes_raw": 162931,
+      "sha256": "c0c48636849515635cfc17239f508cfdbac36ef363b1e987beb362d19147eabe",
       "priority": "core"
     },
     {
       "id": "tn",
-      "file": "packs/tn-753eb1d5.json.gz",
-      "count": 59,
-      "bytes_gz": 10207,
-      "bytes_raw": 58117,
-      "sha256": "753eb1d51e8b2adfd59d3f939e06abee6d79579ec46fa54a5d40e9f5277a60e8",
+      "file": "packs/tn-b6b76349.json.gz",
+      "count": 63,
+      "bytes_gz": 11192,
+      "bytes_raw": 63085,
+      "sha256": "b6b76349348934cd42b6888f3d952249aee48a133b0ad147aa507a5697d8f521",
       "priority": "standard"
     }
   ],
