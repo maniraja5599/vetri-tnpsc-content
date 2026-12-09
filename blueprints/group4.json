@@ -1,0 +1,46 @@
+{
+  "exam": "TNPSC Group 4",
+  "version": 1,
+  "total_questions": 200,
+  "total_marks": 300,
+  "marks_per_question": 1.5,
+  "negative_marking": 0,
+  "duration_minutes": 180,
+  "minimum_qualifying_marks": 90,
+  "part_a_gate": {
+    "part": "A",
+    "questions": 100,
+    "max_marks": 150,
+    "min_pass_marks": 60,
+    "min_pass_percent": 40,
+    "rule": "Part B (GS + Aptitude) is evaluated only if Part A score >= 60/150 (40%). Merit rank uses Part A + Part B total."
+  },
+  "distribution": {
+    "A": {
+      "total": 100,
+      "subjects": {
+        "tamil": 65,
+        "ta": 23,
+        "kural": 12
+      }
+    },
+    "B": {
+      "total": 75,
+      "subjects": {
+        "polity": 15,
+        "history": 12,
+        "tn": 12,
+        "science": 12,
+        "geography": 8,
+        "economy": 8,
+        "ca": 8
+      }
+    },
+    "C": {
+      "total": 25,
+      "subjects": {
+        "aptitude": 25
+      }
+    }
+  }
+}

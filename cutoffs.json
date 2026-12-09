@@ -1,0 +1,26 @@
+{
+  "exam": "TNPSC Group 4 (VAO / Junior Assistant / Typist)",
+  "max_marks": 300,
+  "max_questions": 200,
+  "marks_per_question": 1.5,
+  "minimum_qualifying_marks": 90,
+  "part_a_min_marks": 60,
+  "note": "TNPSC releases post-wise & counseling-phase cutoffs rather than a single unified cutoff. These are historical reference bands (marks out of 300) for VAO / Junior Assistant general vacancies.",
+  "source_url": "https://www.tnpsc.gov.in",
+  "cycles": [
+    {
+      "year": 2024,
+      "label": "Group 4 (2024 Trend)",
+      "is_estimate": true,
+      "categories": {
+        "OC": { "min_marks": 217.5, "max_marks": 228.0, "approx_questions": "145-152" },
+        "BC": { "min_marks": 210.0, "max_marks": 219.0, "approx_questions": "140-146" },
+        "BCM": { "min_marks": 204.0, "max_marks": 214.5, "approx_questions": "136-143" },
+        "MBC": { "min_marks": 207.0, "max_marks": 217.5, "approx_questions": "138-145" },
+        "SC": { "min_marks": 195.0, "max_marks": 207.0, "approx_questions": "130-138" },
+        "SCA": { "min_marks": 189.0, "max_marks": 201.0, "approx_questions": "126-134" },
+        "ST": { "min_marks": 183.0, "max_marks": 195.0, "approx_questions": "122-130" }
+      }
+    }
+  ]
+}

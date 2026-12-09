@@ -1,0 +1,98 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-09T06:13:09.541486+00:00",
+  "total_questions": 2168,
+  "packs": [
+    {
+      "id": "aptitude",
+      "file": "packs/aptitude-f574616f.json.gz",
+      "count": 1237,
+      "bytes_gz": 63167,
+      "bytes_raw": 908726,
+      "sha256": "f574616f00aac5a71e849dea98db0c62bbaf638f548ebc02baedcc890a366aca",
+      "priority": "core"
+    },
+    {
+      "id": "ca",
+      "file": "packs/ca-9deaaa26.json.gz",
+      "count": 66,
+      "bytes_gz": 17677,
+      "bytes_raw": 91251,
+      "sha256": "9deaaa26bfb7f305254fccacdbd073e684ce9bcada63f594870757880eb35de2",
+      "priority": "standard"
+    },
+    {
+      "id": "geography",
+      "file": "packs/geography-a7af396e.json.gz",
+      "count": 41,
+      "bytes_gz": 5394,
+      "bytes_raw": 34419,
+      "sha256": "a7af396e4b79f9dc8607460903241d7724daf6762134f95fa663c05d0ee9051b",
+      "priority": "standard"
+    },
+    {
+      "id": "history",
+      "file": "packs/history-5292c5c4.json.gz",
+      "count": 61,
+      "bytes_gz": 10337,
+      "bytes_raw": 61009,
+      "sha256": "5292c5c4ae3e9084b817b21b63d2394d546030431976c890387bfdc9a2c65182",
+      "priority": "core"
+    },
+    {
+      "id": "kural",
+      "file": "packs/kural-94e9a159.json.gz",
+      "count": 376,
+      "bytes_gz": 70991,
+      "bytes_raw": 561756,
+      "sha256": "94e9a159d9a9ee242fcb26d388aa00e46f94b13546f2eb1fe9a8cc3b72d0f3c4",
+      "priority": "core"
+    },
+    {
+      "id": "polity",
+      "file": "packs/polity-9dbef4e5.json.gz",
+      "count": 58,
+      "bytes_gz": 8232,
+      "bytes_raw": 54578,
+      "sha256": "9dbef4e57f2d0278472623eac253511f3c528c4c0cf98efbce820eb77c0ba76d",
+      "priority": "core"
+    },
+    {
+      "id": "science",
+      "file": "packs/science-c0880487.json.gz",
+      "count": 54,
+      "bytes_gz": 7023,
+      "bytes_raw": 41343,
+      "sha256": "c0880487239870f60f87a19eafbe40f4add26ef418b910dbb8e0fcb1c7a51f07",
+      "priority": "standard"
+    },
+    {
+      "id": "ta",
+      "file": "packs/ta-d4fd1f9b.json.gz",
+      "count": 70,
+      "bytes_gz": 13170,
+      "bytes_raw": 76390,
+      "sha256": "d4fd1f9bbec97d231209e85647ee6e038bd1e262ed57330be4d0c00ccedba0ce",
+      "priority": "core"
+    },
+    {
+      "id": "tamil",
+      "file": "packs/tamil-e806533d.json.gz",
+      "count": 154,
+      "bytes_gz": 16155,
+      "bytes_raw": 136187,
+      "sha256": "e806533de7d50433948527aef83ab59056e8570cecf105b6bc60c8ea2c38190c",
+      "priority": "core"
+    },
+    {
+      "id": "tn",
+      "file": "packs/tn-3505814b.json.gz",
+      "count": 51,
+      "bytes_gz": 8114,
+      "bytes_raw": 47942,
+      "sha256": "3505814b17fae9599da97323488a2dcfd91ddbd71215480df7679e052ab67240",
+      "priority": "standard"
+    }
+  ],
+  "deleted_ids": []
+}

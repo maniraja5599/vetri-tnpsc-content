@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vetri TNPSC Question v2",
+  "type": "object",
+  "required": ["id", "subj", "part", "q", "opts", "ans", "exp", "src", "diff", "rev"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "subj": {
+      "type": "string",
+      "enum": ["tamil", "ta", "kural", "history", "polity", "geography", "science", "economy", "tn", "aptitude", "ca"]
+    },
+    "topic": { "type": "string" },
+    "part": { "type": "string", "enum": ["A", "B", "C"] },
+    "q": {
+      "type": "object",
+      "required": ["ta"],
+      "properties": {
+        "ta": { "type": "string", "minLength": 5 },
+        "en": { "type": ["string", "null"] }
+      }
+    },
+    "opts": {
+      "type": "object",
+      "required": ["ta"],
+      "properties": {
+        "ta": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "en": {
+          "type": ["array", "null"],
+          "items": { "type": "string", "minLength": 1 },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      }
+    },
+    "ans": { "type": "integer", "minimum": 0, "maximum": 3 },
+    "exp": {
+      "type": "object",
+      "required": ["ta"],
+      "properties": {
+        "ta": { "type": "string", "minLength": 5 },
+        "en": { "type": ["string", "null"] }
+      }
+    },
+    "src": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string", "enum": ["samacheer", "pyq", "ca", "template", "legacy"] },
+        "std": { "type": ["integer", "null"], "minimum": 6, "maximum": 12 },
+        "term": { "type": ["integer", "null"], "minimum": 1, "maximum": 3 },
+        "book": { "type": ["string", "null"] },
+        "ch": { "type": ["integer", "null"] },
+        "page": { "type": ["integer", "null"] },
+        "zone": {
+          "type": ["string", "null"],
+          "enum": ["main_text", "do_you_know", "glossary", "author_note", "table_fig", "exercise", null]
+        }
+      }
+    },
+    "pyq": {
+      "type": ["object", "null"],
+      "properties": {
+        "exam": { "type": "string" },
+        "year": { "type": "integer" },
+        "qno": { "type": "integer" }
+      }
+    },
+    "diff": { "type": "integer", "minimum": 1, "maximum": 3 },
+    "verified": { "type": "string", "enum": ["legacy", "1x_ai", "2x_ai", "2x_ai+human", "official_key"] },
+    "rev": { "type": "integer", "minimum": 1 },
+    "date": { "type": ["string", "null"] }
+  }
+}

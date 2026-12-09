@@ -1,0 +1,30 @@
+name: Validate v2 Bank & Packs
+
+on:
+  pull_request:
+    paths:
+      - "bank/**"
+      - "schema/**"
+      - "blueprints/**"
+      - "cutoffs.json"
+      - "scripts/validate_v2.py"
+      - "scripts/build_packs.py"
+  push:
+    branches: [main]
+    paths:
+      - "bank/**"
+      - "manifest.json"
+      - "packs/**"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate v2 question bank
+        run: python scripts/validate_v2.py
+      - name: Verify pack build
+        run: python scripts/build_packs.py
