@@ -1,0 +1,1307 @@
+{
+  "schema_version": 2,
+  "count": 32,
+  "questions": [
+    {
+      "id": "tam-10-0006",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "தமிழில் உயிரளபெடை எத்தனை வகைப்படும்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "3 வகைப்படும்",
+          "2 வகைப்படும்",
+          "4 வகைப்படும்",
+          "5 வகைப்படும்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "உயிரளபெடை 3 வகைப்படும்: செய்யுளிசை அளபெடை, இன்னிசை அளபெடை, சொல்லிசை அளபெடை.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-10-0007",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "'அன்பகத் தில்லா உயிர்வாழ்க்கை' — இதில் 'வாழ்க்கை' என்பது எவ்வகைத் தொழிற்பெயர்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "விகுதி பெற்ற தொழிற்பெயர்",
+          "முதனிலைத் தொழிற்பெயர்",
+          "முதனிலை திரிந்த தொழிற்பெயர்",
+          "எதிர்மறைத் தொழிற்பெயர்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வாழ் + கை = வாழ்க்கை ('கை' விகுதி பெற்று வந்ததால் விகுதி பெற்ற தொழிற்பெயர்).",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-10-0008",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "வேற்றுமை எத்தனை வகைப்படும்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "8 வகைப்படும்",
+          "6 வகைப்படும்",
+          "7 வகைப்படும்",
+          "5 வகைப்படும்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வேற்றுமை 8 வகைப்படும். முதல் வேற்றுமைக்கும் எட்டாம் வேற்றுமைக்கும் உருபுகள் இல்லை; 2 முதல் 7 வரை உருபுகள் உண்டு.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-09-0009",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "'ஐ' என்பது எத்தனையாவது வேற்றுமை உருபு?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "இரண்டாம் வேற்றுமை",
+          "மூன்றாம் வேற்றுமை",
+          "நான்காம் வேற்றுமை",
+          "ஆறாம் வேற்றுமை"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வேற்றுமை உருபுகள்: 2-ஆம் 'ஐ', 3-ஆம் 'ஆல்/ஆன்/ஒடு/ஓடு', 4-ஆம் 'கு', 5-ஆம் 'இன்/இல்', 6-ஆம் 'அது', 7-ஆம் 'கண்'.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-10-0010",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "பொருந்தாத இணையைத் தேர்ந்தெடுக்கவும் (திணை – நிலம்):",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நெய்தல் – காடும் காடு சார்ந்த இடமும்",
+          "குறிஞ்சி – மலையும் மலை சார்ந்த இடமும்",
+          "மருதம் – வயலும் வயல் சார்ந்த இடமும்",
+          "பாலை – சுரமும் சுரம் சார்ந்த இடமும்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "முல்லை – காடும் காடு சார்ந்த இடமும்; நெய்தல் – கடலும் கடல் சார்ந்த இடமும் ஆகும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-10-0011",
+      "subj": "tamil",
+      "topic": "tamil.literature",
+      "part": "A",
+      "q": {
+        "ta": "எட்டுத்தொகை நூல்களுள் 'அகமும் புறமும்' சார்ந்த நூல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பரிபாடல்",
+          "நற்றிணை",
+          "குறுந்தொகை",
+          "புறநானூறு"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பரிபாடல் எட்டுத்தொகை நூல்களுள் அகமும் புறமும் கலந்த நூலாகும்; ஓங்கு பரிபாடல் எனப் போற்றப்படுகிறது.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-09-0012",
+      "subj": "tamil",
+      "topic": "tamil.literature",
+      "part": "A",
+      "q": {
+        "ta": "பத்துப்பாட்டு நூல்களுள் மிகப் பெரிய நூல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "மதுரைக்காஞ்சி",
+          "முல்லைப்பாட்டு",
+          "திருமுருகாற்றுப்படை",
+          "குறிஞ்சிப்பாட்டு"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "மாங்குடி மருதனார் இயற்றிய மதுரைக்காஞ்சி 782 அடிகளைக் கொண்டது; முல்லைப்பாட்டு (103 அடிகள்) மிகச் சிறிய நூல்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-10-0013",
+      "subj": "tamil",
+      "topic": "tamil.literature",
+      "part": "A",
+      "q": {
+        "ta": "'முத்தமிழ்க் காப்பியம்', 'குடிமக்கள் காப்பியம்' என அழைக்கப்படும் நூல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "சிலப்பதிகாரம்",
+          "மணிமேகலை",
+          "சீவக சிந்தாமணி",
+          "வளையாபதி"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சிலப்பதிகாரம் இயல், இசை, நாடகம் ஆகிய முத்தமிழும் கொண்டதால் முத்தமிழ்க் காப்பியம் என அழைக்கப்படுகிறது.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-10-0014",
+      "subj": "tamil",
+      "topic": "tamil.scholars",
+      "part": "A",
+      "q": {
+        "ta": "'மொழிஞாயிறு' எனப் போற்றப்படும் தமிழ் அறிஞர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "தேவநேயப் பாவாணர்",
+          "பரிதிமாற் கலைஞர்",
+          "மறைமலை அடிகள்",
+          "திரு.வி.க."
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "தமிழ்ச் சொற்பிறப்பியலின் தந்தை எனப்படும் தேவநேயப் பாவாணர் 'மொழிஞாயிறு' என அழைக்கப்படுகிறார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-10-0015",
+      "subj": "tamil",
+      "topic": "tamil.scholars",
+      "part": "A",
+      "q": {
+        "ta": "'தமிழ் நாடகத் தலைமை ஆசிரியர்' எனப் போற்றப்படுபவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "சங்கரதாஸ் சுவாமிகள்",
+          "பம்மல் சம்பந்த முதலியார்",
+          "பரிதிமாற் கலைஞர்",
+          "மனோன்மணீயம் சுந்தரனார்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சங்கரதாஸ் சுவாமிகள் தமிழ் நாடகத் தலைமை ஆசிரியர்; பம்மல் சம்பந்த முதலியார் தமிழ் நாடகத் தந்தை எனப் போற்றப்படுகிறார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-09-0016",
+      "subj": "tamil",
+      "topic": "tamil.literature",
+      "part": "A",
+      "q": {
+        "ta": "நாலடியார் எந்த நூல் தொகுப்பில் இடம்பெற்றுள்ளது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பதினெண்கீழ்க்கணக்கு",
+          "பத்துப்பாட்டு",
+          "எட்டுத்தொகை",
+          "ஐஞ்சிறுகாப்பியங்கள்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சமண முனிவர்களால் இயற்றப்பட்ட நாலடியார் (400 பாடல்கள்) பதினெண்கீழ்க்கணக்கு நூல்களில் ஒன்றாகும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-10-0017",
+      "subj": "tamil",
+      "topic": "tamil.scholars",
+      "part": "A",
+      "q": {
+        "ta": "'தேம்பாவணி' என்ற காப்பியத்தை இயற்றியவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "வீரமாமுனிவர்",
+          "ஜி.யு. போப்",
+          "சீகன்பால்கு",
+          "ராபர்ட் கால்டுவெல்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "கான்ஸ்டன்டைன் ஜோசப் பெஸ்கி (வீரமாமுனிவர்) இயேசுவின் வளர்ப்புத் தந்தை சூசையப்பரைப் பாட்டுடைத் தலைவனாகக் கொண்டு தேம்பாவணி இயற்றினார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "ta-10-0018",
+      "subj": "ta",
+      "topic": "tamil.vocab",
+      "part": "A",
+      "q": {
+        "ta": "'கான்' என்ற ஓரெழுத்து ஒருமொழியின் பொருள் என்ன?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "காடு",
+          "வானம்",
+          "கடல்",
+          "மலை"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "தமிழில் 42 ஓரெழுத்து ஒருமொழிகள் உள்ளன (நன்னூல்). 'கான்' என்பதன் பொருள் காடு என்பதாகும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "ta-09-0019",
+      "subj": "ta",
+      "topic": "tamil.vocab",
+      "part": "A",
+      "q": {
+        "ta": "பிரித்து எழுதுக: 'நன்மொழி'",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நன்மை + மொழி",
+          "நல் + மொழி",
+          "நன் + மொழி",
+          "நல்ல + மொழி"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "நன்மை + மொழி = நன்மொழி (ஈறுபோதல் விதிப்படி 'மை' கெட்டு நன்மொழி எனப் புணரும்).",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "ta-10-0020",
+      "subj": "ta",
+      "topic": "tamil.vocab",
+      "part": "A",
+      "q": {
+        "ta": "சரியான கலைச்சொல்லைத் தேர்ந்தெடுக்கவும்: 'Phonology'",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "ஒலியியல்",
+          "உருபனியல்",
+          "சொல்லியல்",
+          "பொருளியல்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "Phonology = ஒலியியல், Morphology = உருபனியல், Semantics = பொருளியல்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "glossary"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-10-0006",
+      "subj": "polity",
+      "topic": "polity.union_exec",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியக் குடியரசுத் தலைவர் தேர்தலில் போட்டியிடக் குறைந்தபட்ச வயது எவ்வளவு?",
+        "en": "What is the minimum age required to contest in the Presidential election of India?"
+      },
+      "opts": {
+        "ta": [
+          "35 ஆண்டுகள்",
+          "30 ஆண்டுகள்",
+          "25 ஆண்டுகள்",
+          "21 ஆண்டுகள்"
+        ],
+        "en": [
+          "35 years",
+          "30 years",
+          "25 years",
+          "21 years"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "குடியரசுத் தலைவர், துணைக் குடியரசுத் தலைவர் மற்றும் ஆளுநர் பதவிக்குக் குறைந்தபட்ச வயது 35 ஆண்டுகள் (பிரிவு 58).",
+        "en": "The minimum age for President, Vice-President, and Governor is 35 years (Article 58)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-10-0007",
+      "subj": "polity",
+      "topic": "polity.parliament",
+      "part": "B",
+      "q": {
+        "ta": "மக்களவைக்கும் (Lok Sabha) மாநிலங்களவைக்கும் (Rajya Sabha) இடையே கருத்து வேறுபாடு ஏற்படும்போது கூட்டுக் கூட்டத்தைக் கூட்டுபவர் யார்?",
+        "en": "Who summons a joint sitting of both Houses of Parliament in case of a deadlock?"
+      },
+      "opts": {
+        "ta": [
+          "குடியரசுத் தலைவர்",
+          "மக்களவை சபாநாயகர்",
+          "பிரதமர்",
+          "துணைக் குடியரசுத் தலைவர்"
+        ],
+        "en": [
+          "President of India",
+          "Speaker of Lok Sabha",
+          "Prime Minister",
+          "Vice-President"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பிரிவு 108-ன் கீழ் குடியரசுத் தலைவர் கூட்டுக் கூட்டத்தைக் கூட்டுவார்; ஆனால் அக்கூட்டத்திற்கு மக்களவை சபாநாயகர் தலைமை தாங்குவார்.",
+        "en": "Under Article 108, the President summons a joint sitting, while the Speaker of Lok Sabha presides over it."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-12-0008",
+      "subj": "polity",
+      "topic": "polity.emergency",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய அரசியலமைப்பின் எந்தப் பிரிவின் கீழ் மாநிலத்தில் குடியரசுத் தலைவர் ஆட்சி (State Emergency) அமல்படுத்தப்படுகிறது?",
+        "en": "Under which Article of the Constitution is President's Rule (State Emergency) imposed in a state?"
+      },
+      "opts": {
+        "ta": [
+          "பிரிவு 356",
+          "பிரிவு 352",
+          "பிரிவு 360",
+          "பிரிவு 368"
+        ],
+        "en": [
+          "Article 356",
+          "Article 352",
+          "Article 360",
+          "Article 368"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பிரிவு 352: தேசிய அவசரநிலை; பிரிவு 356: மாநில அவசரநிலை (குடியரசுத் தலைவர் ஆட்சி); பிரிவு 360: நிதி அவசரநிலை.",
+        "en": "Art. 352 is National Emergency, Art. 356 is State Emergency (President's Rule), and Art. 360 is Financial Emergency."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-10-0009",
+      "subj": "polity",
+      "topic": "polity.election",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் வாக்களிக்கும் வயதை 21-லிருந்து 18 ஆகக் குறைத்த அரசியலமைப்புத் திருத்தம் எது?",
+        "en": "Which Constitutional Amendment lowered the voting age in India from 21 to 18 years?"
+      },
+      "opts": {
+        "ta": [
+          "61-வது திருத்தம் (1988)",
+          "42-வது திருத்தம் (1976)",
+          "44-வது திருத்தம் (1978)",
+          "86-வது திருத்தம் (2002)"
+        ],
+        "en": [
+          "61st Amendment (1988)",
+          "42nd Amendment (1976)",
+          "44th Amendment (1978)",
+          "86th Amendment (2002)"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1988-ம் ஆண்டு 61-வது அரசியலமைப்புத் திருத்தச் சட்டம் (1989 முதல் அமல்) மூலம் வாக்குரிமை வயது 21-லிருந்து 18 ஆகக் குறைக்கப்பட்டது.",
+        "en": "The 61st Constitutional Amendment Act (1988) reduced the voting age from 21 to 18 years."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-11-0010",
+      "subj": "polity",
+      "topic": "polity.schedules",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய அரசியலமைப்பின் 8-வது அட்டவணையில் (8th Schedule) தற்போது எத்தனை அங்கீகரிக்கப்பட்ட மொழிகள் உள்ளன?",
+        "en": "How many officially recognized languages are currently listed in the 8th Schedule of the Indian Constitution?"
+      },
+      "opts": {
+        "ta": [
+          "22 மொழிகள்",
+          "18 மொழிகள்",
+          "14 மொழிகள்",
+          "24 மொழிகள்"
+        ],
+        "en": [
+          "22 languages",
+          "18 languages",
+          "14 languages",
+          "24 languages"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "தொடக்கத்தில் 14 மொழிகள் இருந்தன; பின்னர் 21, 71, 92-வது திருத்தங்கள் மூலம் தற்போது 22 மொழிகள் 8-வது அட்டவணையில் உள்ளன.",
+        "en": "Originally 14 languages; after the 21st, 71st, and 92nd Amendments, there are 22 languages in the 8th Schedule."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "his-10-0005",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "1920-ல் ஒத்துழையாமை இயக்கத்தைத் தொடங்கியவர் யார்?",
+        "en": "Who launched the Non-Cooperation Movement in 1920?"
+      },
+      "opts": {
+        "ta": [
+          "மகாத்மா காந்தி",
+          "பால கங்காதர திலகர்",
+          "ஜவஹர்லால் நேரு",
+          "சுபாஷ் சந்திர போஸ்"
+        ],
+        "en": [
+          "Mahatma Gandhi",
+          "Bal Gangadhar Tilak",
+          "Jawaharlal Nehru",
+          "Subhas Chandra Bose"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "ஆகஸ்ட் 1, 1920-ல் மகாத்மா காந்தி ஒத்துழையாமை இயக்கத்தைத் தொடங்கினார்; 1922 சௌரி சௌரா நிகழ்வுக்குப் பின் திரும்பப் பெற்றார்.",
+        "en": "Mahatma Gandhi launched the Non-Cooperation Movement on Aug 1, 1920 and withdrew it after Chauri Chaura in 1922."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "his-11-0006",
+      "subj": "history",
+      "topic": "history.medieval",
+      "part": "B",
+      "q": {
+        "ta": "முதலாம் இராஜராஜ சோழன் கட்டிய தஞ்சாவூர் பெரிய கோயில் (பிரகதீஸ்வரர் கோயில்) எந்த ஆண்டு கட்டி முடிக்கப்பட்டது?",
+        "en": "In which year was the Brihadeeswarar Temple at Thanjavur built by Rajaraja Chola I completed?"
+      },
+      "opts": {
+        "ta": [
+          "கி.பி. 1010",
+          "கி.பி. 985",
+          "கி.பி. 1025",
+          "கி.பி. 1044"
+        ],
+        "en": [
+          "1010 CE",
+          "985 CE",
+          "1025 CE",
+          "1044 CE"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "முதலாம் இராஜராஜ சோழன் தஞ்சாவூர் பிரகதீஸ்வரர் கோயிலைக் கி.பி. 1010-ல் கட்டி முடித்தார்.",
+        "en": "Rajaraja Chola I completed the Thanjavur Brihadeeswarar Temple in 1010 CE."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "his-10-0007",
+      "subj": "history",
+      "topic": "history.revolt1857",
+      "part": "B",
+      "q": {
+        "ta": "1806 வேலூர் சிப்பாய்ப் புரட்சிக்குக் காரணமாக இருந்த புதிய தலைப்பாகையை (Agnew Turban) அறிமுகப்படுத்தியவர் யார்?",
+        "en": "Who introduced the new turban that triggered the 1806 Vellore Sepoy Mutiny?"
+      },
+      "opts": {
+        "ta": [
+          "சர் ஜான் கிரடாக்",
+          "வில்லியம் பென்டிங்க்",
+          "லார்ட் வெல்லஸ்லி",
+          "ராபர்ட் கிளைவ்"
+        ],
+        "en": [
+          "Sir John Cradock",
+          "Lord William Bentinck",
+          "Lord Wellesley",
+          "Robert Clive"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சென்னை மாகாணத் தளபதி சர் ஜான் கிரடாக் அறிமுகப்படுத்திய புதிய தலைப்பாகையும் மதச் சின்னத் தடையும் 1806 ஜூலை 10 வேலூர் புரட்சிக்குக் காரணமாயின.",
+        "en": "Commander-in-Chief Sir John Cradock's new military turban (designed by Agnew) triggered the July 10, 1806 Vellore Mutiny."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tn-10-0004",
+      "subj": "tn",
+      "topic": "tn.self_respect",
+      "part": "B",
+      "q": {
+        "ta": "தந்தை பெரியார் 'சுயமரியாதை இயக்கத்தை' (Self-Respect Movement) எந்த ஆண்டு தொடங்கினார்?",
+        "en": "In which year did Periyar E.V. Ramasamy start the Self-Respect Movement?"
+      },
+      "opts": {
+        "ta": [
+          "1925",
+          "1920",
+          "1937",
+          "1944"
+        ],
+        "en": [
+          "1925",
+          "1920",
+          "1937",
+          "1944"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1925-ல் பெரியார் சுயமரியாதை இயக்கத்தைத் தொடங்கினார்; 1944-ல் நீதிக்கட்சியைத் திராவிடர் கழகமாக மாற்றினார்.",
+        "en": "Periyar founded the Self-Respect Movement in 1925 and renamed the Justice Party as Dravidar Kazhagam in 1944."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tn-11-0005",
+      "subj": "tn",
+      "topic": "tn.chola_admin",
+      "part": "B",
+      "q": {
+        "ta": "சோழர் காலக் கிராம நிர்வாக முறை (குடவோலை முறை) பற்றி விரிவாகக் கூறும் கல்வெட்டு எது?",
+        "en": "Which inscription gives detailed information about the Chola village administration (Kudavolai system)?"
+      },
+      "opts": {
+        "ta": [
+          "உத்திரமேரூர் கல்வெட்டு",
+          "மண்டகப்பட்டு கல்வெட்டு",
+          "மாங்குளம் கல்வெட்டு",
+          "திருவாலங்காடு செப்பேடு"
+        ],
+        "en": [
+          "Uttaramerur Inscription",
+          "Mandagapattu Inscription",
+          "Mangulam Inscription",
+          "Thiruvalangadu Copper Plates"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "முதலாம் பராந்தக சோழன் காலத்தைச் சேர்ந்த உத்திரமேரூர் கல்வெட்டு (காஞ்சிபுரம்) குடவோலைத் தேர்தல் முறையை விளக்குகிறது.",
+        "en": "The Uttaramerur Inscription (Parantaka Chola I, Kanchipuram) details the Kudavolai village election system."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "sci-10-0005",
+      "subj": "science",
+      "topic": "science.physics",
+      "part": "B",
+      "q": {
+        "ta": "வான்வெளியிலிருந்து பார்க்கும்போது வானம் கருப்பாகத் தோன்றுவதற்கும், பூமியிலிருந்து நீலமாகத் தோன்றுவதற்கும் காரணமான ஒளி நிகழ்வு எது?",
+        "en": "Which optical phenomenon explains why the sky appears blue from Earth?"
+      },
+      "opts": {
+        "ta": [
+          "ராலே ஒளிச்சிதறல் (Rayleigh Scattering)",
+          "ஒளி விலகல்",
+          "ஒளி எதிரொளிப்பு",
+          "முழு அக எதிரொளிப்பு"
+        ],
+        "en": [
+          "Rayleigh Scattering",
+          "Refraction",
+          "Reflection",
+          "Total Internal Reflection"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "குறைந்த அலைநீளம் கொண்ட நீல நிறம் வளிமண்டலத் துகள்களால் அதிகமாகச் சிதறடிக்கப்படுவதால் (Rayleigh Scattering) வானம் நீலமாகத் தெரிகிறது.",
+        "en": "Shorter-wavelength blue light is scattered more by atmospheric molecules (Rayleigh scattering)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "sci-10-0006",
+      "subj": "science",
+      "topic": "science.chemistry",
+      "part": "B",
+      "q": {
+        "ta": "சமையல் சோடாவின் (Baking Soda) வேதியியல் பெயர் மற்றும் வாய்ப்பாடு என்ன?",
+        "en": "What is the chemical name and formula of Baking Soda?"
+      },
+      "opts": {
+        "ta": [
+          "சோடியம் பைகார்பனேட் (NaHCO₃)",
+          "சோடியம் கார்பனேட் (Na₂CO₃)",
+          "கால்சியம் ஆக்சிகுளோரைடு (CaOCl₂)",
+          "சோடியம் ஹைட்ராக்சைடு (NaOH)"
+        ],
+        "en": [
+          "Sodium Bicarbonate (NaHCO₃)",
+          "Sodium Carbonate (Na₂CO₃)",
+          "Calcium Oxychloride (CaOCl₂)",
+          "Sodium Hydroxide (NaOH)"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சமையல் சோடா = NaHCO₃ (சோடியம் பைகார்பனேட்); சலவை சோடா = Na₂CO₃ (சோடியம் கார்பனேட்).",
+        "en": "Baking soda is Sodium Bicarbonate (NaHCO₃); Washing soda is Sodium Carbonate (Na₂CO₃)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "sci-10-0007",
+      "subj": "science",
+      "topic": "science.biology",
+      "part": "B",
+      "q": {
+        "ta": "வைட்டமின் D குறைபாட்டால் குழந்தைகளுக்கு ஏற்படும் நோய் எது?",
+        "en": "Which deficiency disease in children is caused by lack of Vitamin D?"
+      },
+      "opts": {
+        "ta": [
+          "ரிக்கெட்ஸ் (Rickets)",
+          "ஸ்கர்வி (Scurvy)",
+          "பெரிபெரி (Beriberi)",
+          "மாலைக்கண் நோய்"
+        ],
+        "en": [
+          "Rickets",
+          "Scurvy",
+          "Beriberi",
+          "Night Blindness"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வைட்டமின் D குறைபாட்டால் ரிக்கெட்ஸ், வைட்டமின் C குறைபாட்டால் ஸ்கர்வி, வைட்டமின் B1-ஆல் பெரிபெரி, வைட்டமின் A-ஆல் மாலைக்கண் நோய் ஏற்படும்.",
+        "en": "Vitamin D deficiency causes Rickets; Vitamin C causes Scurvy; B1 causes Beriberi; A causes Night Blindness."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "geo-10-0003",
+      "subj": "geography",
+      "topic": "geography.tamilnadu",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டின் மிக உயரமான சிகரம் (தொட்டபெட்டா, 2,637 மீ) எந்த மலைத்தொடரில் அமைந்துள்ளது?",
+        "en": "In which mountain range is Doddabetta (2,637 m), the highest peak in Tamil Nadu, located?"
+      },
+      "opts": {
+        "ta": [
+          "நீலகிரி மலை",
+          "ஆனைமலை",
+          "சேர்வராயன் மலை",
+          "பழனி மலை"
+        ],
+        "en": [
+          "Nilgiri Hills",
+          "Anaimalai Hills",
+          "Shevaroy Hills",
+          "Palani Hills"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "நீலகிரி மலையில் உள்ள தொட்டபெட்டா (2,637 மீ) தமிழ்நாட்டின் மிக உயரமான சிகரமாகும்; தென்னிந்தியாவின் மிக உயரமான சிகரம் ஆனைமுடி (2,695 மீ).",
+        "en": "Doddabetta (2,637 m) in the Nilgiris is TN's highest peak; Anamudi (2,695 m) is South India's highest peak."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "geo-10-0004",
+      "subj": "geography",
+      "topic": "geography.india",
+      "part": "B",
+      "q": {
+        "ta": "காவிரி ஆறு எந்த மாநிலத்தில் உள்ள பிரம்மகிரி மலையில் உற்பத்தியாகிறது?",
+        "en": "In which state does the Cauvery River originate at Brahmagiri Hills?"
+      },
+      "opts": {
+        "ta": [
+          "கர்நாடகா",
+          "தமிழ்நாடு",
+          "கேரளா",
+          "ஆந்திரப் பிரதேசம்"
+        ],
+        "en": [
+          "Karnataka",
+          "Tamil Nadu",
+          "Kerala",
+          "Andhra Pradesh"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "காவிரி ஆறு கர்நாடக மாநிலம் குடகு மாவட்டத்தில் உள்ள தலைக்காவிரி (பிரம்மகிரி மலை) பகுதியில் உற்பத்தியாகிறது.",
+        "en": "The Cauvery originates at Talakaveri in the Brahmagiri Hills of Kodagu district, Karnataka."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-10-0011",
+      "subj": "economy",
+      "topic": "economy.banking",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவின் மிகப்பெரிய பொதுத்துறை வணிக வங்கி எது?",
+        "en": "Which is the largest public sector commercial bank in India?"
+      },
+      "opts": {
+        "ta": [
+          "பாரத ஸ்டேட் வங்கி (SBI)",
+          "பஞ்சாப் நேஷனல் வங்கி (PNB)",
+          "பாங்க் ஆஃப் பரோடா",
+          "கனரா வங்கி"
+        ],
+        "en": [
+          "State Bank of India (SBI)",
+          "Punjab National Bank (PNB)",
+          "Bank of Baroda",
+          "Canara Bank"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1955-ல் இம்பீரியல் வங்கி தேசியமயமாக்கப்பட்டு பாரத ஸ்டேட் வங்கியாக (SBI) மாற்றப்பட்டது.",
+        "en": "Imperial Bank of India was nationalized in 1955 to form the State Bank of India (SBI), India's largest public sector bank."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-12-0012",
+      "subj": "economy",
+      "topic": "economy.monetary",
+      "part": "B",
+      "q": {
+        "ta": "வணிக வங்கிகள் ரிசர்வ் வங்கியிடம் (RBI) இருந்து குறுகிய காலக் கடன் பெறும்போது செலுத்தும் வட்டி விகிதம் எது?",
+        "en": "What is the interest rate at which commercial banks borrow short-term funds from the RBI?"
+      },
+      "opts": {
+        "ta": [
+          "ரெப்போ விகிதம் (Repo Rate)",
+          "ரிவர்ஸ் ரெப்போ விகிதம்",
+          "CRR",
+          "SLR"
+        ],
+        "en": [
+          "Repo Rate",
+          "Reverse Repo Rate",
+          "CRR",
+          "SLR"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வணிக வங்கிகள் RBI-யிடம் வாங்கும் கடனுக்கான வட்டி Repo Rate; RBI வணிக வங்கிகளிடம் வைப்புக்குத் தரும் வட்டி Reverse Repo Rate.",
+        "en": "Repo Rate is the rate at which banks borrow from RBI; Reverse Repo Rate is the rate RBI pays banks for parking funds."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    }
+  ]
+}
