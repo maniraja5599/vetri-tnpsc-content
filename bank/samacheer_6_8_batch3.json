@@ -1,0 +1,988 @@
+{
+  "schema_version": 2,
+  "count": 24,
+  "questions": [
+    {
+      "id": "tam-06-0021",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "தமிழில் சார்பெழுத்துக்கள் எத்தனை வகைப்படும்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "10 வகைப்படும்",
+          "8 வகைப்படும்",
+          "12 வகைப்படும்",
+          "6 வகைப்படும்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "உயிர்மெய், ஆய்தம், உயிரளபெடை, ஒற்றளபெடை, குற்றியலுகரம், குற்றியலிகரம், ஐகாரக்குறுக்கம், ஔகாரக்குறுக்கம், மகரக்குறுக்கம், ஆய்தக்குறுக்கம் எனச் சார்பெழுத்து 10 வகைப்படும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 6,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-07-0022",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "குற்றியலுகரம் அதன் ஈற்றயல் எழுத்தின் அடிப்படையில் எத்தனை வகைப்படும்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "6 வகைப்படும்",
+          "4 வகைப்படும்",
+          "5 வகைப்படும்",
+          "8 வகைப்படும்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "நெடில்தொடர், ஆய்தத்தொடர், உயிர்த்தொடர், வன்தொடர், மென்தொடர், இடைத்தொடர் எனக் குற்றியலுகரம் 6 வகைப்படும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-08-0023",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "'அறம் பாடிய' மற்றும் 'காந்தியக் கவிஞர்' என அழைக்கப்படுபவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நாமக்கல் கவிஞர் வெ. இராமலிங்கனார்",
+          "பாரதிதாசன்",
+          "கவிமணி தேசிக விநாயகனார்",
+          "வாணிதாசன்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "'கத்தியின்றி ரத்தமின்றி யுத்தமொன்று வருகுது' பாடலைப் பாடிய நாமக்கல் கவிஞர் வெ. இராமலிங்கனார் 'காந்தியக் கவிஞர்' எனப் போற்றப்படுகிறார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-07-0024",
+      "subj": "tamil",
+      "topic": "tamil.scholars",
+      "part": "A",
+      "q": {
+        "ta": "'பாவேந்தர்' மற்றும் 'புரட்சிக்கவி' எனப் போற்றப்படும் கவிஞர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பாரதிதாசன்",
+          "பாரதியார்",
+          "சுரதா",
+          "முடியரசன்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சுப்புரத்தினம் என்ற இயற்பெயர் கொண்ட பாரதிதாசன் 'பாவேந்தர்' மற்றும் 'புரட்சிக்கவி' என அழைக்கப்படுகிறார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-06-0025",
+      "subj": "tamil",
+      "topic": "tamil.literature",
+      "part": "A",
+      "q": {
+        "ta": "'ஆசாரக்கோவை' என்ற நூலின் ஆசிரியர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பெருவாயின் முள்ளியார்",
+          "விளம்பி நாகனார்",
+          "கணிமேதாவியார்",
+          "நல்லாதனார்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "ஆசாரக்கோவை (நல்ல ஒழுக்கங்களின் தொகுப்பு, 100 வெண்பாக்கள்) பெருவாயின் முள்ளியாரால் இயற்றப்பட்டது.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 6,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-07-0026",
+      "subj": "tamil",
+      "topic": "tamil.scholars",
+      "part": "A",
+      "q": {
+        "ta": "'உவமைக் கவிஞர்' எனப் போற்றப்படுபவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "சுரதா (இராசகோபாலன்)",
+          "வாணிதாசன்",
+          "கண்ணதாசன்",
+          "தாராபாரதி"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சுப்புரத்தினதாசன் (சுரதா) உவமைகளைச் சிறப்பாகப் பயன்படுத்தியதால் 'உவமைக் கவிஞர்' எனப் போற்றப்படுகிறார்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-08-0027",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "'மலர்க்கை' என்பது எவ்வகைத் தொகைநிலைத் தொடர்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "உவமைத்தொகை",
+          "உம்மைத்தொகை",
+          "பண்புத்தொகை",
+          "வினைத்தொகை"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "மலர் போன்ற கை ('போன்ற' என்ற உவம உருபு மறைந்து வந்துள்ளதால் உவமைத்தொகை).",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-08-0028",
+      "subj": "tamil",
+      "topic": "tamil.grammar",
+      "part": "A",
+      "q": {
+        "ta": "'ஊறுகாய்', 'சுடுசொல்', 'வளர்தமிழ்' ஆகியவை எவ்வகைத் தொகைநிலைத் தொடர்கள்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "வினைத்தொகை",
+          "பண்புத்தொகை",
+          "வேற்றுமைத்தொகை",
+          "அன்மொழித்தொகை"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "காலம் காட்டும் இடைநிலையும் பெயரெச்ச விகுதியும் மறைந்து முக்காலத்திற்கும் பொருந்துமாறு வருவது வினைத்தொகை (காலம் கரந்த பெயரெச்சம்).",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "ta-06-0029",
+      "subj": "ta",
+      "topic": "tamil.vocab",
+      "part": "A",
+      "q": {
+        "ta": "பிரித்து எழுதுக: 'நிலத்தினிடையே'",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நிலத்தின் + இடையே",
+          "நிலம் + இடையே",
+          "நிலத்து + இடையே",
+          "நிலத்தி + நிடையே"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "நிலத்தின் + இடையே = நிலத்தினிடையே (உயிர்வரின் உடம்படுமெய் இன்றி இயல்பாகப் புணரும்).",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 6,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "ta-07-0030",
+      "subj": "ta",
+      "topic": "tamil.vocab",
+      "part": "A",
+      "q": {
+        "ta": "'பகைமை' என்பதன் எதிர்ச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நட்பு",
+          "சினம்",
+          "வீரம்",
+          "வறுமை"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பகைமை × நட்பு; வறுமை × வளமை; சினம் × சாந்தம்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer Tamil",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tn-08-0006",
+      "subj": "tn",
+      "topic": "tn.freedom_fighters",
+      "part": "B",
+      "q": {
+        "ta": "ஆங்கிலேயரை எதிர்த்துப் போரிட்டுத் தனது சிவகங்கைச் சீமையை மீட்ட இந்தியாவின் முதல் பெண் அரசி யார்?",
+        "en": "Who was the first Indian queen to fight against the British and reclaim her kingdom of Sivaganga?"
+      },
+      "opts": {
+        "ta": [
+          "வேலு நாச்சியார்",
+          "குயிலி",
+          "ராணி மங்கம்மாள்",
+          "ஜான்சி ராணி லட்சுமிபாய்"
+        ],
+        "en": [
+          "Velu Nachiyar",
+          "Kuyili",
+          "Rani Mangammal",
+          "Rani Lakshmibai"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வீரமங்கை வேலு நாச்சியார் (1730–1796) 1780-ல் மருது சகோதரர்கள் மற்றும் ஹைதர் அலி உதவியுடன் சிவகங்கையை மீட்டார்.",
+        "en": "Velu Nachiyar (1730–1796) recaptured Sivaganga in 1780 with the help of the Marudhu Brothers and Hyder Ali."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tn-08-0007",
+      "subj": "tn",
+      "topic": "tn.freedom_fighters",
+      "part": "B",
+      "q": {
+        "ta": "1799 அக்டோபர் 16-ல் வீரபாண்டிய கட்டபொம்மன் எங்கே தூக்கிலிடப்பட்டார்?",
+        "en": "Where was Veerapandiya Kattabomman hanged on October 16, 1799?"
+      },
+      "opts": {
+        "ta": [
+          "கயத்தாறு",
+          "பாஞ்சாலங்குறிச்சி",
+          "சிவகங்கை",
+          "திருச்சிராப்பள்ளி"
+        ],
+        "en": [
+          "Kayathar",
+          "Panchalankurichi",
+          "Sivaganga",
+          "Tiruchirappalli"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வீரபாண்டிய கட்டபொம்மன் 1799 அக்டோபர் 16 அன்று கயத்தாறு என்ற இடத்தில் தூக்கிலிடப்பட்டார்.",
+        "en": "Veerapandiya Kattabomman was hanged at Kayathar on October 16, 1799."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tn-08-0008",
+      "subj": "tn",
+      "topic": "tn.freedom_fighters",
+      "part": "B",
+      "q": {
+        "ta": "1801-ல் 'திருச்சிராப்பள்ளிப் பேரறிக்கை' (Tiruchirappalli Proclamation) வெளியிட்டவர்கள் யார்?",
+        "en": "Who issued the 'Tiruchirappalli Proclamation' of 1801 against the British?"
+      },
+      "opts": {
+        "ta": [
+          "மருது சகோதரர்கள்",
+          "பூலித்தேவர்",
+          "தீரன் சின்னமலை",
+          "கட்டபொம்மன்"
+        ],
+        "en": [
+          "Marudhu Brothers",
+          "Puli Thevar",
+          "Dheeran Chinnamalai",
+          "Kattabomman"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சின்ன மருது மற்றும் பெரிய மருது ஆகியோர் 1801 ஜூன் மாதம் திருச்சிராப்பள்ளிப் பேரறிக்கையை வெளியிட்டனர்.",
+        "en": "Marudhu Brothers (Periya Marudhu and Chinna Marudhu) issued the Tiruchirappalli Proclamation in June 1801."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "his-06-0008",
+      "subj": "history",
+      "topic": "history.ancient",
+      "part": "B",
+      "q": {
+        "ta": "மௌரியப் பேரரசின் தலைநகரமாக விளங்கிய நகரம் எது?",
+        "en": "Which city served as the capital of the Mauryan Empire?"
+      },
+      "opts": {
+        "ta": [
+          "பாடலிபுத்திரம்",
+          "தட்சசீலம்",
+          "உஜ்ஜயினி",
+          "மதுரா"
+        ],
+        "en": [
+          "Pataliputra",
+          "Taxila",
+          "Ujjain",
+          "Mathura"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சந்திரகுப்த மௌரியர் நிறுவிய மௌரியப் பேரரசின் தலைநகரம் பாடலிபுத்திரம் (இன்றைய பாட்னா).",
+        "en": "Pataliputra (modern-day Patna) was the capital of the Mauryan Empire."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 6,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "his-07-0009",
+      "subj": "history",
+      "topic": "history.medieval",
+      "part": "B",
+      "q": {
+        "ta": "வட இந்தியாவில் முதன்முதலில் தங்க நாணயங்களை (Dinars) அதிக அளவில் வெளியிட்ட அரச வம்சம் எது?",
+        "en": "Which dynasty issued the largest number of gold coins (Dinars) in ancient North India?"
+      },
+      "opts": {
+        "ta": [
+          "குப்தர்கள்",
+          "சாதவாகனர்கள்",
+          "பல்லவர்கள்",
+          "ராஷ்டிரகூடர்கள்"
+        ],
+        "en": [
+          "Guptas",
+          "Satavahanas",
+          "Pallavas",
+          "Rashtrakutas"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "குப்தர் காலம் 'இந்தியாவின் பொற்காலம்' என அழைக்கப்படுகிறது; குப்த அரசர்கள் 'தினார்' எனப்படும் தங்க நாணயங்களை வெளியிட்டனர்.",
+        "en": "The Gupta period is called the Golden Age of India; they issued gold coins known as Dinars."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 6,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-06-0011",
+      "subj": "polity",
+      "topic": "polity.symbols",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய தேசியக் கொடியின் நீளம் மற்றும் அகல விகிதம் என்ன?",
+        "en": "What is the ratio of length to width of the Indian National Flag?"
+      },
+      "opts": {
+        "ta": [
+          "3 : 2",
+          "2 : 1",
+          "4 : 3",
+          "5 : 3"
+        ],
+        "en": [
+          "3 : 2",
+          "2 : 1",
+          "4 : 3",
+          "5 : 3"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "இந்திய தேசியக் கொடியின் நீள-அகல விகிதம் 3:2 ஆகும்; இதை ஜூலை 22, 1947-ல் அரசியலமைப்பு நிர்ணய சபை ஏற்றுக்கொண்டது.",
+        "en": "The length-to-width ratio of the Indian National Flag is 3:2; it was adopted on July 22, 1947."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 6,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "pol-06-0012",
+      "subj": "polity",
+      "topic": "polity.local_govt",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் ஊராட்சி மன்றத் தலைவர் (Village Panchayat President) எவ்வாறு தேர்ந்தெடுக்கப்படுகிறார்?",
+        "en": "How is the Village Panchayat President elected in Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்படுகிறார்",
+          "வார்டு உறுப்பினர்களால் தேர்ந்தெடுக்கப்படுகிறார்",
+          "மாவட்ட ஆட்சியரால் நியமிக்கப்படுகிறார்",
+          "சட்டமன்ற உறுப்பினரால் நியமிக்கப்படுகிறார்"
+        ],
+        "en": [
+          "Directly elected by the people",
+          "Elected by ward members",
+          "Appointed by the District Collector",
+          "Nominated by the MLA"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "கிராம ஊராட்சித் தலைவர் மற்றும் வார்டு உறுப்பினர்கள் மக்களால் நேரடியாக 5 ஆண்டுகளுக்குத் தேர்ந்தெடுக்கப்படுகிறார்கள்.",
+        "en": "The Village Panchayat President and ward members are directly elected by the voters for a 5-year term."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 6,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "geo-07-0005",
+      "subj": "geography",
+      "topic": "geography.atmosphere",
+      "part": "B",
+      "q": {
+        "ta": "பூமியின் வளிமண்டலத்தில் மிக அதிக அளவில் காணப்படும் வாயு எது?",
+        "en": "Which gas is the most abundant in Earth's atmosphere?"
+      },
+      "opts": {
+        "ta": [
+          "நைட்ரஜன் (78%)",
+          "ஆக்ஸிஜன் (21%)",
+          "கார்பன் டை ஆக்சைடு (0.03%)",
+          "ஆர்கான் (0.93%)"
+        ],
+        "en": [
+          "Nitrogen (78%)",
+          "Oxygen (21%)",
+          "Carbon dioxide (0.03%)",
+          "Argon (0.93%)"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வளிமண்டலத்தில் நைட்ரஜன் 78%, ஆக்ஸிஜன் 21%, ஆர்கான் 0.93%, கார்பன் டை ஆக்சைடு 0.03% உள்ளன.",
+        "en": "Earth's atmosphere consists of about 78% Nitrogen, 21% Oxygen, 0.93% Argon, and 0.03% CO₂."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "geo-08-0006",
+      "subj": "geography",
+      "topic": "geography.india",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவின் 'மான்செஸ்டர்' என அழைக்கப்படும் நகரம் எது?",
+        "en": "Which city is known as the 'Manchester of India'?"
+      },
+      "opts": {
+        "ta": [
+          "அகமதாபாத்",
+          "மும்பை",
+          "கோயம்புத்தூர்",
+          "சூரத்"
+        ],
+        "en": [
+          "Ahmedabad",
+          "Mumbai",
+          "Coimbatore",
+          "Surat"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "அகமதாபாத் 'இந்தியாவின் மான்செஸ்டர்' என்றும், கோயம்புத்தூர் 'தென்னிந்தியாவின் மான்செஸ்டர்' என்றும் அழைக்கப்படுகின்றன.",
+        "en": "Ahmedabad is called the 'Manchester of India', while Coimbatore is called the 'Manchester of South India'."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "sci-07-0008",
+      "subj": "science",
+      "topic": "science.physics",
+      "part": "B",
+      "q": {
+        "ta": "வெப்பநிலையின் SI அலகு (SI unit of Temperature) எது?",
+        "en": "What is the SI unit of Temperature?"
+      },
+      "opts": {
+        "ta": [
+          "கெல்வின் (Kelvin)",
+          "செல்சியஸ் (Celsius)",
+          "ஃபாரன்ஹீட் (Fahrenheit)",
+          "ஜூல் (Joule)"
+        ],
+        "en": [
+          "Kelvin",
+          "Celsius",
+          "Fahrenheit",
+          "Joule"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வெப்பநிலையின் SI அலகு கெல்வின் (K); வெப்பத்தின் SI அலகு ஜூல் (J).",
+        "en": "The SI unit of temperature is Kelvin (K); the SI unit of heat energy is Joule (J)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "sci-08-0009",
+      "subj": "science",
+      "topic": "science.chemistry",
+      "part": "B",
+      "q": {
+        "ta": "அறை வெப்பநிலையில் (Room Temperature) திரவ நிலையில் காணப்படும் ஒரே உலோகம் எது?",
+        "en": "Which is the only metal found in liquid state at room temperature?"
+      },
+      "opts": {
+        "ta": [
+          "பாதரசம் (Mercury)",
+          "புரோமின் (Bromine)",
+          "சோடியம் (Sodium)",
+          "காலியம் (Gallium)"
+        ],
+        "en": [
+          "Mercury",
+          "Bromine",
+          "Sodium",
+          "Gallium"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பாதரசம் (Hg) அறை வெப்பநிலையில் திரவ நிலையில் இருக்கும் உலோகம்; புரோமின் (Br) திரவ நிலையில் இருக்கும் அலோகம்.",
+        "en": "Mercury (Hg) is a liquid metal at room temperature; Bromine (Br) is a liquid non-metal."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Science",
+        "ch": null,
+        "page": null,
+        "zone": "do_you_know"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "sci-06-0010",
+      "subj": "science",
+      "topic": "science.biology",
+      "part": "B",
+      "q": {
+        "ta": "தாவரங்களில் ஒளிச்சேர்க்கைக்கு (Photosynthesis) மிக முக்கியமான பசுமை நிறமி எது?",
+        "en": "Which green pigment is essential for photosynthesis in plants?"
+      },
+      "opts": {
+        "ta": [
+          "பச்சையம் (Chlorophyll)",
+          "ஹீமோகுளோபின்",
+          "கரோட்டினாய்டு",
+          "மெலனின்"
+        ],
+        "en": [
+          "Chlorophyll",
+          "Haemoglobin",
+          "Carotenoid",
+          "Melanin"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "தாவர இலைகளில் உள்ள பச்சையம் (Chlorophyll) சூரிய ஒளியை ஈர்த்து ஒளிச்சேர்க்கை மூலம் உணவு தயாரிக்க உதவுகிறது.",
+        "en": "Chlorophyll in plant leaves absorbs sunlight to synthesize food during photosynthesis."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 6,
+        "term": null,
+        "book": "Samacheer Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-08-0013",
+      "subj": "economy",
+      "topic": "economy.money",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் ₹1 ரூபாய் நோட்டு மற்றும் நாணயங்களை வெளியிடுவது யார்?",
+        "en": "Who issues the ₹1 currency note and coins in India?"
+      },
+      "opts": {
+        "ta": [
+          "இந்திய நிதி அமைச்சகம் (Ministry of Finance)",
+          "இந்திய ரிசர்வ் வங்கி (RBI)",
+          "பாரத ஸ்டேட் வங்கி (SBI)",
+          "நிதி ஆயோக்"
+        ],
+        "en": [
+          "Ministry of Finance, Govt. of India",
+          "Reserve Bank of India (RBI)",
+          "State Bank of India (SBI)",
+          "NITI Aayog"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "₹1 நோட்டு மற்றும் அனைத்து நாணயங்களையும் இந்திய அரசின் நிதி அமைச்சகம் வெளியிடுகிறது; ₹2 முதல் மற்ற நோட்டுகளை RBI வெளியிடுகிறது.",
+        "en": "The Ministry of Finance issues ₹1 notes and all coins; RBI issues all higher-denomination currency notes."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "do_you_know"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-07-0014",
+      "subj": "economy",
+      "topic": "economy.tax",
+      "part": "B",
+      "q": {
+        "ta": "கீழ்க்கண்டவற்றில் எது நேர்முக வரி (Direct Tax) ஆகும்?",
+        "en": "Which of the following is a Direct Tax?"
+      },
+      "opts": {
+        "ta": [
+          "வருமான வரி (Income Tax)",
+          "சரக்கு மற்றும் சேவை வரி (GST)",
+          "சுங்க வரி (Customs Duty)",
+          "கலால் வரி (Excise Duty)"
+        ],
+        "en": [
+          "Income Tax",
+          "Goods and Services Tax (GST)",
+          "Customs Duty",
+          "Excise Duty"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வருமான வரி, நிறுவன வரி, சொத்து வரி ஆகியவை நேர்முக வரிகள்; GST, சுங்க வரி ஆகியவை மறைமுக வரிகள்.",
+        "en": "Income Tax, Corporate Tax, and Wealth Tax are Direct Taxes; GST and Customs Duty are Indirect Taxes."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer Social Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    }
+  ]
+}
