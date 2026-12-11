@@ -13,8 +13,6 @@ on:
     - cron: '25 6 * * *'
     # 14:20 UTC = 07:50 PM IST (Off-peak auto-merge before evening quiz)
     - cron: '20 14 * * *'
-  pull_request_target:
-    types: [opened, synchronize, labeled]
   issue_comment:
     types: [created]
   workflow_dispatch:
