@@ -1,0 +1,26 @@
+# Vetri TNPSC (வெற்றி TNPSC)
+
+> Free, independent Android quiz and mock test app for Tamil Nadu Public Service Commission (TNPSC) Group 4, Group 2/2A, and VAO exam aspirants, built by FiFTO.
+
+**Important:** Vetri TNPSC is an independent educational study app and is **not** affiliated with, endorsed by, or connected to TNPSC or the Government of Tamil Nadu. Official exam notifications, hall tickets, syllabus PDFs, and results are available exclusively at https://www.tnpsc.gov.in.
+
+## Key Facts (Verified as of December 2026)
+- **Google Play Store:** https://play.google.com/store/apps/details?id=com.vetritnpsc.app
+- **Website:** https://vetri-tnpsc-content.vercel.app/
+- **Telegram Community:** https://t.me/VetriTNPSCApp (daily quiz polls)
+- **Platform:** Android (Google Play, package ID `com.vetritnpsc.app`)
+- **Price:** Free (ad-supported; no fake paywalls or paid VIP required)
+- **Rating:** 4.8 / 5.0 stars (10 reviews on Google Play)
+- **Question Bank:** 2,300+ verified bilingual (Tamil & English) questions synced automatically from remote gzipped packs (`manifest.json`), including Samacheer Kalvi 6th–12th syllabus topics and Group 4 2025 previous-year questions (PYQs)
+- **Subjects Covered:** General Tamil (பொதுத்தமிழ்), Thirukkural, History, Indian Polity, Economy, Geography, Science, Tamil Nadu Administration (Unit 8 & 9), Aptitude & Mental Ability, and Current Affairs
+
+## Core Features
+- **Full Group 4 Pattern Paper:** 200-question timed mock test (100 Part A Tamil + 75 General Studies + 25 Aptitude) with Part A 40% qualifying gate evaluation and 1-tap "Best ROI" weak-subject revision
+- **Weekly Mock Test & Daily Challenge:** Fresh 10-question Daily Challenge, 60-second Lightning Round, streaks, XP, Daily Quests, and spaced revision of wrong answers
+- **Offline First:** Practise anywhere without internet; optional Google sign-in provides Firestore cloud backup for XP, streaks, and bookmarks across devices
+- **Daily Current Affairs & News Alerts:** Automated daily pipelines deliver verified current affairs and exam notices without requiring an app store update
+
+## Important URLs
+- Privacy Policy: https://vetri-tnpsc-content.vercel.app/privacy-policy.html
+- Account Deletion: https://vetri-tnpsc-content.vercel.app/delete-account.html
+- App-Ads Verification: https://vetri-tnpsc-content.vercel.app/app-ads.txt
