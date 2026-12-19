@@ -20,18 +20,25 @@
 | **2026-11-29** | **89** (+7) | **76 (Acquisitions, 28D) / 35 (First Opens) / 46 (MAD)** | **2,190** (+218.6%) | **504 (Bundled) / 132 (content.json)** | **16 (Actions tracker)** | **Data safety update published** (App Content submission #8, 28 Nov 10:31 PM, status Published). Play rating 4.33. AdMob 7D: 827 impressions, US$0.15, match rate 54.43%. |
 | **2026-12-01** | **88** (-1) | **76 (Acquisitions, 28D) / 31 (First Opens) / 56 (MAD, +300%)** | **2,890** (+170.95%) | **504 (Bundled) / 135 (content.json v25)** | **Daily run OK (10:43 IST)** | **v1.0.4 (6) 100% LIVE on Production!** Play rating 4.33. AdMob 7D: 1.18k impressions (+158.77%), US$0.19 (+26.79%), match rate 57.35%, eCPM US$0.16; Nov total US$0.48. Instagram skipped per owner. |
 | **2026-12-08** | **95** (+7) | **120 (Acquisitions, 28D) / 67 (First Opens) / 80 (MAD, +371%)** | **3,900** (+35.07%) | **504 (Bundled) / 277 (content.json v29)** | **Daily run OK (03:21 IST)** | **Day 7 Growth Review:** 33 Google sign-ups & 33 cloud backups. Play rating 4.33 (v1.0.4 at 70.2% base). AdMob 7D: 1.07k impressions, US$0.27 (+38.83%), eCPM US$0.25 (+53.10%), Dec MTD US$0.27. 14 Shorts ready in queue. |
-| **2026-12-19** | **105** (+10) | **205 (Acquisitions, 28D, +486%) / 137 (First Opens, +471%) / 166 (MAD, +538%)** | **6,360** (+30.40%) | **2,337 (v2 packs) / 303 (content.json v35)** | **Daily run OK** | **2x–3x Growth & v1.0.5 (8) Submitted:** 103 Google sign-ups, 102 cloud backups, 40 active 7D. Rating **4.80★**. AdMob Dec MTD **US$0.96** (2x Nov's US$0.48!), 7D **US$0.46** (+43.21%), eCPM US$0.27. Website SEO/AEO upgraded + Batches 5 & 6 (+60 Qs) pushed. |
+| **2026-12-19** | **105** (+10) | **205 (Acquisitions, 28D, +486%) / 137 (First Opens, +471%) / 166 (MAD, +538%)** | **6,360** (+30.40%) | **2,393 (v2 packs) / 303 (content.json v35)** | **Daily run OK** | **v1.0.5 (8) LIVE + Merchant + GSC + 1.0.6 Billing Branch:** 103 Google sign-ups, 102 backups, 40 active 7D. Rating **4.80★**. AdMob Dec MTD **US$0.96**. GSC verified + sitemap `Success`. BillDesk ID `2612191216` submitted. `feature/ad-free-billing-1.0.6` (`05a4e73`) ready. |
 
 ---
 
 ## 🗓️ Detailed Daily Logs
 
-### [2026-12-19] — Saturday (Growth Milestone + v1.0.5+8 Release + AEO/SEO + Batches 5 & 6)
-- **Play Console (28D vs prev 28D)**: Device acquisitions **205** (`+486%`) | Device first opens **137** (`+471%`) | Monthly active devices **166** (`+538%`) | Average rating **4.80★** (`10` reviews). `1.0.5 (7)` at **115 installs (`73.7%` base)**. **`1.0.5 (8)` submitted** for full Production rollout.
+### [2026-12-19] — Saturday (Growth Milestone + v1.0.5+8 LIVE + GSC + Merchant + v1.0.6 Billing)
+- **Play Console (28D vs prev 28D)**: Device acquisitions **205** (`+486%`) | Device first opens **137** (`+471%`) | Monthly active devices **166** (`+538%`) | Impressions **9.36k** (`>+999%`, CVR **45.99%**, `+190` Explore installs, 7D retention **25**) | Average rating **4.80★** (`10` reviews). **`1.0.5 (8)` PUBLISHED 100%**. `en-GB` Full description updated (`2,000/4,000` chars) & sent for review.
+- **Google Search Console (`vetri-tnpsc-content.vercel.app`)**: Verified via `google571272e4178d0143.html` (`1192704`). `/sitemap.xml` submitted -> **`Success · 3 discovered pages`**.
+- **Payments & Play Billing (₹29/mo Ad-Free)**:
+  - Play Console Payments profile created (`2846-5361-6645-8027–India only`, `6049-9673-5955-4930–Cross border`).
+  - Associated developer account group **`FiFTO`** created for **15% service fee** (enrol once account verification clears).
+  - **BillDesk PA-CB Merchant Onboarding submitted — Application ID: `2612191216`**.
+  - **Pending owner action:** Add bank payout method (`Choose payment method`, ₹100 threshold) + wait for `onboarding@billdesk.com` approval -> then create subscription **`ad_free_monthly`** @ **₹29/mo**.
+  - **App branch ready:** `vetri-tnpsc-app` `feature/ad-free-billing-1.0.6` (`05a4e73`, `in_app_purchase: ^3.3.2`, `BillingService`, `AdService` gating, `BannerAdBox`, `ProfileScreen` `_AdFreeTile`, `flutter analyze` clean, **252/252 tests passed**).
+- **Telegram `@VetriTNPSCApp`**: **105 subscribers** (`+10` vs Dec 8). Fixed stale `₹29 VIP Pass` copy in `scripts/post_daily_quiz.py` (`6966c72`).
+- **Content & Website**: Added Batch 5 (`+30`), Batch 6 (`+30`), Batch 7 (`+30` Econ/Geo/TN), and synced `26` missing Dec 11–17 CA Qs from `content.json` -> **`2,393` verified v2 questions (`Errors: 0`)**. Saved zero-spam playbook in `GROWTH_PLAYBOOK_DEC19.md` (`05d17bb`).
 - **Firebase (`stats/summary`, 10:37 AM IST)**: Google sign-ups **103** (`3.1x` vs Dec 8's 33), Cloud backups **102**, Active 7D **40**, `new7d: 39`, `backups7d: 66`, `newToday: 1`.
 - **AdMob (7D vs prev 7D)**: Requests **6.36k** (`+30.40%`) | Impressions **1.7k** (`+37.41%`) | Est. earnings **US$0.46** (`+43.21%`) | Match rate **45.67%** | eCPM **US$0.27**. Dec MTD **US$0.96** (2x all of Nov `US$0.48`) | Yesterday **US$0.13** | Today so far **US$0.05**.
-- **Telegram `@VetriTNPSCApp`**: **105 subscribers** (`+10` vs Dec 8).
-- **Content & Website**: Added Batch 5 (`+30` Economy/Geo/TN) & Batch 6 (`+30` Science/History/Polity) -> **2,337 verified v2 questions (0 errors)**. Upgraded `index.html` (`MobileApplication` + `FAQPage` JSON-LD, removed legacy UTR card), added `llms.txt`, `robots.txt`, `sitemap.xml`.
 
 ### [2026-12-08] — Tuesday (Day 7 Weekly Review)
 - **Play Console**: `Vetri TNPSC Group 4 Tamil Quiz` (`com.vetritnpsc.app`) `v1.0.4` at **70.2%** install base (`59` installs). Last 28D vs previous 28D: Device acquisitions **120** (`+606%`) | Device first opens **67** (`+319%`) | Monthly active devices **80** (`+371%`) | Average rating **4.33**.
