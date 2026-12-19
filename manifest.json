@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-19T04:15:42.083706+00:00",
-  "total_questions": 2307,
+  "generated_at": "2026-12-19T05:19:21.254762+00:00",
+  "total_questions": 2337,
   "packs": [
     {
       "id": "aptitude",
@@ -41,11 +41,11 @@
     },
     {
       "id": "history",
-      "file": "packs/history-8f337372.json.gz",
-      "count": 72,
-      "bytes_gz": 13058,
-      "bytes_raw": 74738,
-      "sha256": "8f3373722cd5d405f940bd8e596da327dee30b47a6ab637269e3e567269252eb",
+      "file": "packs/history-9621d11b.json.gz",
+      "count": 82,
+      "bytes_gz": 15098,
+      "bytes_raw": 86508,
+      "sha256": "9621d11b3a8028400855d35c99b8ed5ce0544fe733cee2f75b720ad55ce7dd0d",
       "priority": "core"
     },
     {
@@ -59,20 +59,20 @@
     },
     {
       "id": "polity",
-      "file": "packs/polity-e6213464.json.gz",
-      "count": 74,
-      "bytes_gz": 11423,
-      "bytes_raw": 75443,
-      "sha256": "e6213464c4fd635bc07bb30d2ef3be1f11310e874b0e618bf5c7a9ed149f1a95",
+      "file": "packs/polity-f863cb6c.json.gz",
+      "count": 84,
+      "bytes_gz": 13072,
+      "bytes_raw": 87455,
+      "sha256": "f863cb6c3aaf049af135cc99e1a9505fd2c665321b083ab3381bb8e235d563da",
       "priority": "core"
     },
     {
       "id": "science",
-      "file": "packs/science-791f43c4.json.gz",
-      "count": 66,
-      "bytes_gz": 9369,
-      "bytes_raw": 54551,
-      "sha256": "791f43c47760d13450fb45b5b57f900e8b6c47ce173f01cad4ee18c644712ae4",
+      "file": "packs/science-597d36f7.json.gz",
+      "count": 76,
+      "bytes_gz": 11084,
+      "bytes_raw": 64813,
+      "sha256": "597d36f79c8060550160b3b4dd920309faed4b9838117b4627b59a89cfa85155",
       "priority": "standard"
     },
     {

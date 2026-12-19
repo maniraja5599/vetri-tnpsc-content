@@ -1,0 +1,1266 @@
+{
+  "schema_version": 2,
+  "count": 30,
+  "questions": [
+    {
+      "id": "sc-10-0067",
+      "subj": "science",
+      "topic": "science.physics",
+      "part": "B",
+      "q": {
+        "ta": "மின்னோட்டத்தின் (Electric Current) SI அலகு என்ன?",
+        "en": "What is the SI unit of electric current?"
+      },
+      "opts": {
+        "ta": [
+          "வோல்ட்",
+          "ஆம்பியர்",
+          "ஓம்",
+          "வாட்"
+        ],
+        "en": [
+          "Volt",
+          "Ampere",
+          "Ohm",
+          "Watt"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "மின்னோட்டத்தின் SI அலகு ஆம்பியர் (A); மின்னழுத்த வேறுபாட்டிற்கு வோல்ட், மின்தடைக்கு ஓம், மின்திறனுக்கு வாட்.",
+        "en": "The SI unit of electric current is the Ampere (A); Volt is potential difference, Ohm is resistance, and Watt is power."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0068",
+      "subj": "science",
+      "topic": "science.chemistry",
+      "part": "B",
+      "q": {
+        "ta": "மனித இரத்தத்தின் இயல்பான pH மதிப்பு என்ன?",
+        "en": "What is the normal pH value of human blood?"
+      },
+      "opts": {
+        "ta": [
+          "5.5 – 6.0",
+          "6.8 – 7.0",
+          "7.35 – 7.45",
+          "8.2 – 8.5"
+        ],
+        "en": [
+          "5.5 – 6.0",
+          "6.8 – 7.0",
+          "7.35 – 7.45",
+          "8.2 – 8.5"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "மனித இரத்தம் சற்று காரத்தன்மை கொண்டது; அதன் இயல்பான pH மதிப்பு 7.35 முதல் 7.45 வரை இருக்கும்.",
+        "en": "Human blood is slightly alkaline, with a normal pH range between 7.35 and 7.45."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0069",
+      "subj": "science",
+      "topic": "science.biology",
+      "part": "B",
+      "q": {
+        "ta": "செல்லின் 'ஆற்றல் மையம்' (Powerhouse of the cell) என்று அழைக்கப்படுவது எது?",
+        "en": "Which organelle is known as the 'Powerhouse of the cell'?"
+      },
+      "opts": {
+        "ta": [
+          "ரைபோசோம்",
+          "மைட்டோகாண்ட்ரியா",
+          "லைசோசோம்",
+          "கோல்கை உறுப்பு"
+        ],
+        "en": [
+          "Ribosome",
+          "Mitochondria",
+          "Lysosome",
+          "Golgi apparatus"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "மைட்டோகாண்ட்ரியா ATP மூலக்கூறுகளை உற்பத்தி செய்து செல்லிற்குத் தேவையான ஆற்றலை வழங்குவதால் 'ஆற்றல் மையம்' எனப்படுகிறது.",
+        "en": "Mitochondria produce ATP molecules to supply cellular energy and are called the powerhouse of the cell."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0070",
+      "subj": "science",
+      "topic": "science.biology",
+      "part": "B",
+      "q": {
+        "ta": "வைட்டமின் C குறைபாட்டால் ஏற்படும் நோய் எது?",
+        "en": "Which disease is caused by Vitamin C deficiency?"
+      },
+      "opts": {
+        "ta": [
+          "ரிக்கெட்ஸ்",
+          "ஸ்கர்வி",
+          "பெரிபெரி",
+          "மாலைக்கண் நோய்"
+        ],
+        "en": [
+          "Rickets",
+          "Scurvy",
+          "Beriberi",
+          "Night blindness"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "வைட்டமின் C (அஸ்கார்பிக் அமிலம்) குறைபாட்டால் ஈறுகளில் இரத்தம் வடிதல் போன்ற ஸ்கர்வி நோய் ஏற்படுகிறது.",
+        "en": "Vitamin C (ascorbic acid) deficiency causes Scurvy, leading to bleeding gums and poor wound healing."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0071",
+      "subj": "science",
+      "topic": "science.physics",
+      "part": "B",
+      "q": {
+        "ta": "வெற்றிடத்தில் ஒளியின் வேகம் எவ்வளவு?",
+        "en": "What is the speed of light in vacuum?"
+      },
+      "opts": {
+        "ta": [
+          "3 × 10⁶ மீ/வி",
+          "3 × 10⁸ மீ/வி",
+          "3 × 10¹⁰ மீ/வி",
+          "340 மீ/வி"
+        ],
+        "en": [
+          "3 × 10⁶ m/s",
+          "3 × 10⁸ m/s",
+          "3 × 10¹⁰ m/s",
+          "340 m/s"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "வெற்றிடத்தில் ஒளியின் வேகம் சுமார் 3 × 10⁸ மீட்டர்/வினாடி (வினாடிக்கு 3 லட்சம் கி.மீ.) ஆகும்.",
+        "en": "The speed of light in a vacuum is approximately 3 × 10⁸ m/s."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0072",
+      "subj": "science",
+      "topic": "science.chemistry",
+      "part": "B",
+      "q": {
+        "ta": "சமையல் சோடாவின் (Baking Soda) வேதியியல் பெயர் என்ன?",
+        "en": "What is the chemical name of Baking Soda?"
+      },
+      "opts": {
+        "ta": [
+          "சோடியம் கார்பனேட்",
+          "சோடியம் பைகார்பனேட்",
+          "கால்சியம் கார்பனேட்",
+          "சோடியம் குளோரைடு"
+        ],
+        "en": [
+          "Sodium carbonate",
+          "Sodium bicarbonate",
+          "Calcium carbonate",
+          "Sodium chloride"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "சமையல் சோடாவின் வேதியியல் பெயர் சோடியம் பைகார்பனேட் (NaHCO₃); சலவை சோடா சோடியம் கார்பனேட் ஆகும்.",
+        "en": "Baking soda is chemically Sodium bicarbonate (NaHCO₃), while washing soda is Sodium carbonate."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0073",
+      "subj": "science",
+      "topic": "science.biology",
+      "part": "B",
+      "q": {
+        "ta": "மனித உடலில் இரத்த சர்க்கரை அளவைக் கட்டுப்படுத்தும் ஹார்மோன் எது?",
+        "en": "Which hormone regulates blood sugar levels in the human body?"
+      },
+      "opts": {
+        "ta": [
+          "தைராக்சின்",
+          "இன்சுலின்",
+          "அட்ரினலின்",
+          "டெஸ்டோஸ்டீரோன்"
+        ],
+        "en": [
+          "Thyroxine",
+          "Insulin",
+          "Adrenaline",
+          "Testosterone"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "கணையத்தின் லாங்கர்ஹான்ஸ் திட்டுகளில் சுரக்கும் இன்சுலின் இரத்தத்தில் உள்ள குளுக்கோஸ் அளவைக் குறைத்து கட்டுப்படுத்துகிறது.",
+        "en": "Insulin, secreted by the pancreas, lowers and regulates blood glucose levels."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0074",
+      "subj": "science",
+      "topic": "science.chemistry",
+      "part": "B",
+      "q": {
+        "ta": "புவி வளிமண்டலத்தில் அதிக சதவீதம் உள்ள வாயு எது?",
+        "en": "Which gas makes up the largest percentage of Earth's atmosphere?"
+      },
+      "opts": {
+        "ta": [
+          "ஆக்ஸிஜன்",
+          "நைட்ரஜன்",
+          "கார்பன் டை ஆக்சைடு",
+          "ஆர்கான்"
+        ],
+        "en": [
+          "Oxygen",
+          "Nitrogen",
+          "Carbon dioxide",
+          "Argon"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "புவி வளிமண்டலத்தில் நைட்ரஜன் சுமார் 78% மற்றும் ஆக்ஸிஜன் சுமார் 21% உள்ளன.",
+        "en": "Nitrogen constitutes about 78% of Earth's atmosphere, followed by oxygen at roughly 21%."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0075",
+      "subj": "science",
+      "topic": "science.physics",
+      "part": "B",
+      "q": {
+        "ta": "ஒலி அலைகள் கீழ்க்கண்டவற்றுள் எதன் வழியாகப் பயணிக்க முடியாது?",
+        "en": "Through which of the following can sound waves NOT travel?"
+      },
+      "opts": {
+        "ta": [
+          "திடப்பொருள்",
+          "திரவம்",
+          "வாயு",
+          "வெற்றிடம்"
+        ],
+        "en": [
+          "Solid",
+          "Liquid",
+          "Gas",
+          "Vacuum"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "ஒலி ஒரு இயந்திர அலை என்பதால் அது பயணிக்க ஊடகம் தேவை; வெற்றிடத்தில் ஒலி பயணிக்காது.",
+        "en": "Sound is a mechanical wave that requires a medium; therefore, it cannot travel through a vacuum."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "sc-10-0076",
+      "subj": "science",
+      "topic": "science.biology",
+      "part": "B",
+      "q": {
+        "ta": "ஒளிச்சேர்க்கைக்கு (Photosynthesis) முக்கியமான பச்சை நிறமி எது?",
+        "en": "Which green pigment is essential for photosynthesis in plants?"
+      },
+      "opts": {
+        "ta": [
+          "ஹீமோகுளோபின்",
+          "குளோரோபில் (பச்சையம்)",
+          "மெலனின்",
+          "கரோட்டின்"
+        ],
+        "en": [
+          "Hemoglobin",
+          "Chlorophyll",
+          "Melanin",
+          "Carotene"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "தாவர இலைகளில் உள்ள பச்சையம் (Chlorophyll) சூரிய ஒளியை உறிஞ்சி ஒளிச்சேர்க்கை மூலம் உணவைத் தயாரிக்க உதவுகிறது.",
+        "en": "Chlorophyll absorbs sunlight in plant leaves to drive photosynthesis."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0073",
+      "subj": "history",
+      "topic": "history.ancient",
+      "part": "B",
+      "q": {
+        "ta": "சிந்து சமவெளி நாகரிகத்தின் முக்கியத் துறைமுக நகரம் எது?",
+        "en": "Which was a major dockyard/port city of the Indus Valley Civilization?"
+      },
+      "opts": {
+        "ta": [
+          "ஹரப்பா",
+          "மொகஞ்சதாரோ",
+          "லோத்தல்",
+          "காலிபங்கன்"
+        ],
+        "en": [
+          "Harappa",
+          "Mohenjo-Daro",
+          "Lothal",
+          "Kalibangan"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "குஜராத்தில் உள்ள லோத்தல் சிந்து சமவெளி நாகரிகத்தின் பழமையான செயற்கைக் கப்பல் தளம் கொண்ட துறைமுக நகரமாகும்.",
+        "en": "Lothal in Gujarat is famous for its ancient artificial dockyard used in Indus Valley trade."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0074",
+      "subj": "history",
+      "topic": "history.ancient",
+      "part": "B",
+      "q": {
+        "ta": "கலிங்கப் போருக்குப் (கி.மு. 261) பின்னர் பௌத்த மதத்தைத் தழுவிய மௌரியப் பேரரசர் யார்?",
+        "en": "Which Mauryan emperor embraced Buddhism after the Kalinga War (261 BCE)?"
+      },
+      "opts": {
+        "ta": [
+          "சந்திரகுப்த மௌரியர்",
+          "பிந்துசாரர்",
+          "அசோகர்",
+          "பிருஹத்ரதா"
+        ],
+        "en": [
+          "Chandragupta Maurya",
+          "Bindusara",
+          "Ashoka",
+          "Brihadratha"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "கி.மு. 261 கலிங்கப் போரின் பேரழிவைக் கண்ட அசோகர் போர்முறையைக் கைவிட்டு பௌத்த மதத்தையும் தர்மத்தையும் பரப்பினார்.",
+        "en": "Moved by the bloodshed of the Kalinga War in 261 BCE, Ashoka renounced war and adopted Buddhism."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0075",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய தேசிய காங்கிரஸ் (INC) எந்த ஆண்டில் தொடங்கப்பட்டது?",
+        "en": "In which year was the Indian National Congress (INC) founded?"
+      },
+      "opts": {
+        "ta": [
+          "1880",
+          "1885",
+          "1905",
+          "1919"
+        ],
+        "en": [
+          "1880",
+          "1885",
+          "1905",
+          "1919"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "A.O. ஹியூம் முயற்சியால் 1885 டிசம்பரில் பம்பாயில் இந்திய தேசிய காங்கிரஸ் தொடங்கப்பட்டது; முதல் தலைவர் W.C. பானர்ஜி.",
+        "en": "Founded in December 1885 in Bombay with A.O. Hume's initiative, INC's first president was W.C. Bonnerjee."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0076",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "வங்காளப் பிரிவினை (Partition of Bengal) 1905-ல் யாரால் அறிவிக்கப்பட்டது?",
+        "en": "Who announced the Partition of Bengal in 1905?"
+      },
+      "opts": {
+        "ta": [
+          "லார்ட் டல்லௌசி",
+          "லார்ட் கர்சன்",
+          "லார்ட் மவுண்ட்பேட்டன்",
+          "லார்ட் ரிப்பன்"
+        ],
+        "en": [
+          "Lord Dalhousie",
+          "Lord Curzon",
+          "Lord Mountbatten",
+          "Lord Ripon"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "லார்ட் கர்சன் 1905-ல் நிர்வாகக் காரணத்தைக் கூறி வங்காளத்தைப் பிரித்தார்; இதற்கு எதிராக சுதேசி இயக்கம் வலுப்பெற்றது.",
+        "en": "Lord Curzon partitioned Bengal in 1905, sparking the nationwide Swadeshi movement."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0077",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "ஜாலியன் வாலாபாக் படுகொலை எந்தத் தேதியில் நடைபெற்றது?",
+        "en": "On which date did the Jallianwala Bagh massacre take place?"
+      },
+      "opts": {
+        "ta": [
+          "1919 மார்ச் 13",
+          "1919 ஏப்ரல் 13",
+          "1920 ஆகஸ்ட் 1",
+          "1922 பிப்ரவரி 5"
+        ],
+        "en": [
+          "13 March 1919",
+          "13 April 1919",
+          "1 August 1920",
+          "5 February 1922"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "ரௌலட் சட்டத்திற்கு எதிராகப் பஞ்சாப் அமிர்தசரஸில் 1919 ஏப்ரல் 13 அன்று கூடிய மக்கள் மீது ஜெனரல் டயர் துப்பாக்கிச் சூடு நடத்தினார்.",
+        "en": "General Dyer ordered firing on a peaceful gathering at Jallianwala Bagh in Amritsar on 13 April 1919."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0078",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "காந்திஜி தண்டி யாத்திரையை (உப்பு சத்தியாகிரகம்) எந்த ஆண்டில் தொடங்கினார்?",
+        "en": "In which year did Mahatma Gandhi launch the Dandi March (Salt Satyagraha)?"
+      },
+      "opts": {
+        "ta": [
+          "1920",
+          "1928",
+          "1930",
+          "1942"
+        ],
+        "en": [
+          "1920",
+          "1928",
+          "1930",
+          "1942"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "1930 மார்ச் 12 அன்று சபர்மதி ஆசிரமத்திலிருந்து தண்டிக்கு உப்பு சத்தியாகிரகப் பாதயாத்திரையை காந்திஜி தொடங்கினார்.",
+        "en": "Mahatma Gandhi began the Dandi March from Sabarmati Ashram on 12 March 1930 to defy the British salt tax."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0079",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "'செய் அல்லது செத்துமடி' (Do or Die) என்ற முழக்கத்தை காந்திஜி எந்த இயக்கத்தில் வழங்கினார்?",
+        "en": "During which movement did Gandhi give the call 'Do or Die'?"
+      },
+      "opts": {
+        "ta": [
+          "ஒத்துழையாமை இயக்கம்",
+          "சட்ட மறுப்பு இயக்கம்",
+          "வெள்ளையனே வெளியேறு இயக்கம்",
+          "சுதேசி இயக்கம்"
+        ],
+        "en": [
+          "Non-Cooperation Movement",
+          "Civil Disobedience Movement",
+          "Quit India Movement",
+          "Swadeshi Movement"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "1942 ஆகஸ்ட் 8 அன்று தொடங்கப்பட்ட வெள்ளையனே வெளியேறு (Quit India) இயக்கத்தின் போது 'செய் அல்லது செத்துமடி' என காந்திஜி அழைப்பு விடுத்தார்.",
+        "en": "Gandhi gave the 'Do or Die' call on 8 August 1942 at the start of the Quit India Movement."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0080",
+      "subj": "history",
+      "topic": "history.medieval",
+      "part": "B",
+      "q": {
+        "ta": "தஞ்சாவூர் பெரிய கோவிலைக் (பிரகதீஸ்வரர் ஆலயம்) கட்டிய சோழ மன்னன் யார்?",
+        "en": "Which Chola king built the Brihadeeswarar Temple (Big Temple) at Thanjavur?"
+      },
+      "opts": {
+        "ta": [
+          "முதலாம் ராஜராஜ சோழன்",
+          "முதலாம் ராஜேந்திர சோழன்",
+          "கரிகாலச் சோழன்",
+          "முதலாம் குலோத்துங்கன்"
+        ],
+        "en": [
+          "Rajaraja Chola I",
+          "Rajendra Chola I",
+          "Karikala Chola",
+          "Kulottunga Chola I"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "கி.பி. 1010-ல் முதலாம் ராஜராஜ சோழனால் கட்டப்பட்ட தஞ்சை பெரிய கோவில் UNESCO உலகப் பாரம்பரியச் சின்னமாகும்.",
+        "en": "Built by Rajaraja Chola I and completed around 1010 CE, the Brihadeeswarar Temple is a UNESCO World Heritage Site."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0081",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "பிரம்ம சமாஜத்தை (Brahmo Samaj) 1828-ல் நிறுவியவர் யார்?",
+        "en": "Who founded the Brahmo Samaj in 1828?"
+      },
+      "opts": {
+        "ta": [
+          "சுவாமி விவேகானந்தர்",
+          "தயானந்த சரஸ்வதி",
+          "ராஜா ராம் மோகன் ராய்",
+          "ஈஸ்வர் சந்திர வித்யாசாகர்"
+        ],
+        "en": [
+          "Swami Vivekananda",
+          "Dayananda Saraswati",
+          "Raja Ram Mohan Roy",
+          "Ishwar Chandra Vidyasagar"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "சதி ஒழிப்பு மற்றும் சமூக சீர்திருத்தங்களுக்குப் பாடுபட்ட ராஜா ராம் மோகன் ராய் 1828-ல் பிரம்ம சமாஜத்தைத் தொடங்கினார்.",
+        "en": "Social reformer Raja Ram Mohan Roy founded the Brahmo Samaj in 1828 in Calcutta."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer 12th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "hi-10-0082",
+      "subj": "history",
+      "topic": "history.inm",
+      "part": "B",
+      "q": {
+        "ta": "சுதந்திர இந்தியாவின் முதல் இந்தியக் கவர்னர் ஜெனரல் யார்?",
+        "en": "Who was the first Indian Governor-General of independent India?"
+      },
+      "opts": {
+        "ta": [
+          "ஜவஹர்லால் நேரு",
+          "டாக்டர் ராஜேந்திர பிரசாத்",
+          "சி. ராஜகோபாலாச்சாரி",
+          "வல்லபாய் படேல்"
+        ],
+        "en": [
+          "Jawaharlal Nehru",
+          "Dr. Rajendra Prasad",
+          "C. Rajagopalachari",
+          "Vallabhbhai Patel"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "லார்ட் மவுண்ட்பேட்டனுக்குப் பிறகு சி. ராஜகோபாலாச்சாரி (ராஜாஜி) சுதந்திர இந்தியாவின் முதல் மற்றும் கடைசி இந்தியக் கவர்னர் ஜெனரலாகப் பணியாற்றினார்.",
+        "en": "After Lord Mountbatten, C. Rajagopalachari served as the first and only Indian Governor-General of independent India."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0075",
+      "subj": "polity",
+      "topic": "polity.constitution",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய அரசியலமைப்பு எப்போது நடைமுறைக்கு வந்தது?",
+        "en": "When did the Constitution of India come into force?"
+      },
+      "opts": {
+        "ta": [
+          "1947 ஆகஸ்ட் 15",
+          "1949 நவம்பர் 26",
+          "1950 ஜனவரி 26",
+          "1952 ஜனவரி 26"
+        ],
+        "en": [
+          "15 August 1947",
+          "26 November 1949",
+          "26 January 1950",
+          "26 January 1952"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "1949 நவம்பர் 26 அன்று ஏற்றுக்கொள்ளப்பட்ட இந்திய அரசியலமைப்பு 1950 ஜனவரி 26 (குடியரசு நாள்) அன்று நடைமுறைக்கு வந்தது.",
+        "en": "Adopted on 26 November 1949, the Constitution of India came into effect on 26 January 1950."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0076",
+      "subj": "polity",
+      "topic": "polity.amendments",
+      "part": "B",
+      "q": {
+        "ta": "பஞ்சாயத்து ராஜ் அமைப்புக்கு அரசியலமைப்பு அந்தஸ்து வழங்கிய திருத்தச் சட்டம் எது?",
+        "en": "Which Constitutional Amendment Act gave constitutional status to the Panchayati Raj system?"
+      },
+      "opts": {
+        "ta": [
+          "42-வது திருத்தச் சட்டம்",
+          "73-வது திருத்தச் சட்டம்",
+          "74-வது திருத்தச் சட்டம்",
+          "86-வது திருத்தச் சட்டம்"
+        ],
+        "en": [
+          "42nd Amendment Act",
+          "73rd Amendment Act",
+          "74th Amendment Act",
+          "86th Amendment Act"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "1992-ஆம் ஆண்டின் 73-வது அரசியலமைப்புத் திருத்தச் சட்டம் பஞ்சாயத்து ராஜ் அமைப்புக்கு (பகுதி IX, 11-வது அட்டவணை) அரசியலமைப்பு அந்தஸ்து வழங்கியது.",
+        "en": "The 73rd Constitutional Amendment Act of 1992 granted constitutional status to Panchayati Raj institutions (Part IX, 11th Schedule)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0077",
+      "subj": "polity",
+      "topic": "polity.rights",
+      "part": "B",
+      "q": {
+        "ta": "சட்டத்தின் முன் அனைவரும் சமம் என்ற உரிமை எந்தச் சரத்தில் உள்ளது?",
+        "en": "Which article guarantees Equality before the Law?"
+      },
+      "opts": {
+        "ta": [
+          "சரத்து 14",
+          "சரத்து 19",
+          "சரத்து 21",
+          "சரத்து 32"
+        ],
+        "en": [
+          "Article 14",
+          "Article 19",
+          "Article 21",
+          "Article 32"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "சரத்து 14 சட்டத்தின் முன் சமத்துவத்தையும், சட்டங்களின் சம பாதுகாப்பையும் அனைவருக்கும் உறுதி செய்கிறது.",
+        "en": "Article 14 guarantees equality before the law and equal protection of the laws within India."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0078",
+      "subj": "polity",
+      "topic": "polity.rights",
+      "part": "B",
+      "q": {
+        "ta": "டாக்டர் அம்பேத்கரால் 'அரசியலமைப்பின் இதயமும் ஆன்மாவும்' என அழைக்கப்பட்ட சரத்து எது?",
+        "en": "Which article was called the 'Heart and Soul of the Constitution' by Dr. B.R. Ambedkar?"
+      },
+      "opts": {
+        "ta": [
+          "சரத்து 19",
+          "சரத்து 21",
+          "சரத்து 32",
+          "சரத்து 44"
+        ],
+        "en": [
+          "Article 19",
+          "Article 21",
+          "Article 32",
+          "Article 44"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "அடிப்படை உரிமைகள் மீறப்பட்டால் உச்ச நீதிமன்றத்தை நேரடியாக அணுகும் சரத்து 32 (அரசியலமைப்புக்குட்பட்டுத் தீர்வு காணும் உரிமை).",
+        "en": "Article 32 provides the Right to Constitutional Remedies, enabling citizens to move the Supreme Court directly."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0079",
+      "subj": "polity",
+      "topic": "polity.amendments",
+      "part": "B",
+      "q": {
+        "ta": "'குறு அரசியலமைப்பு' (Mini Constitution) என அழைக்கப்படும் திருத்தச் சட்டம் எது?",
+        "en": "Which amendment is known as the 'Mini Constitution' of India?"
+      },
+      "opts": {
+        "ta": [
+          "42-வது திருத்தம் (1976)",
+          "44-வது திருத்தம் (1978)",
+          "73-வது திருத்தம் (1992)",
+          "86-வது திருத்தம் (2002)"
+        ],
+        "en": [
+          "42nd Amendment (1976)",
+          "44th Amendment (1978)",
+          "73rd Amendment (1992)",
+          "86th Amendment (2002)"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1976-ஆம் ஆண்டின் 42-வது திருத்தம் சமதர்ம, மதச்சார்பற்ற, ஒருமைப்பாடு சொற்களையும் அடிப்படைக் கடமைகளையும் இணைத்தது.",
+        "en": "The 42nd Amendment (1976) added Socialist, Secular, and Integrity to the Preamble along with Fundamental Duties."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0080",
+      "subj": "polity",
+      "topic": "polity.parliament",
+      "part": "B",
+      "q": {
+        "ta": "பண மசோதாவை (Money Bill) முதலில் எந்த அவையில் மட்டுமே அறிமுகப்படுத்த முடியும்?",
+        "en": "In which House of Parliament can a Money Bill be introduced first?"
+      },
+      "opts": {
+        "ta": [
+          "மாநிலங்களவை (Rajya Sabha)",
+          "மக்களவை (Lok Sabha)",
+          "இரு அவைகளிலும்",
+          "குடியரசுத் தலைவர் அவையில்"
+        ],
+        "en": [
+          "Rajya Sabha",
+          "Lok Sabha",
+          "Either House",
+          "President's Chamber"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "சரத்து 110-ன் கீழ் பண மசோதாவை குடியரசுத் தலைவரின் முன் அனுமதியுடன் மக்களவையில் (Lok Sabha) மட்டுமே அறிமுகப்படுத்த முடியும்.",
+        "en": "Under Article 110, a Money Bill can only be introduced in the Lok Sabha with the President's prior recommendation."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0081",
+      "subj": "polity",
+      "topic": "polity.local",
+      "part": "B",
+      "q": {
+        "ta": "பஞ்சாயத்து ராஜ் அமைப்புகளுக்கு அரசியலமைப்பு அந்தஸ்து வழங்கிய திருத்தச் சட்டம் எது?",
+        "en": "Which amendment gave constitutional status to Panchayati Raj institutions?"
+      },
+      "opts": {
+        "ta": [
+          "42-வது திருத்தம்",
+          "73-வது திருத்தம்",
+          "74-வது திருத்தம்",
+          "91-வது திருத்தம்"
+        ],
+        "en": [
+          "42nd Amendment",
+          "73rd Amendment",
+          "74th Amendment",
+          "91st Amendment"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "1992-ஆம் ஆண்டின் 73-வது திருத்தச் சட்டம் ஊரக உள்ளாட்சி (பஞ்சாயத்து ராஜ்) மற்றும் 74-வது திருத்தம் நகர்ப்புற உள்ளாட்சிகளை உருவாக்கின.",
+        "en": "The 73rd Amendment Act (1992) gave constitutional status to Panchayati Raj, while the 74th covered Municipalities."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0082",
+      "subj": "polity",
+      "topic": "polity.elections",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் வாக்களிக்கும் வயது 21-லிருந்து 18-ஆக எந்தத் திருத்தச் சட்டத்தால் குறைக்கப்பட்டது?",
+        "en": "Which amendment reduced the voting age in India from 21 to 18 years?"
+      },
+      "opts": {
+        "ta": [
+          "44-வது திருத்தம்",
+          "52-வது திருத்தம்",
+          "61-வது திருத்தம்",
+          "86-வது திருத்தம்"
+        ],
+        "en": [
+          "44th Amendment",
+          "52nd Amendment",
+          "61st Amendment",
+          "86th Amendment"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "1988-ல் நிறைவேற்றப்பட்டு 1989-ல் நடைமுறைக்கு வந்த 61-வது திருத்தச் சட்டம் வாக்களிக்கும் வயதை 18-ஆகக் குறைத்தது.",
+        "en": "The 61st Constitutional Amendment Act (1988) lowered the voting age from 21 to 18 years."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0083",
+      "subj": "polity",
+      "topic": "polity.parliament",
+      "part": "B",
+      "q": {
+        "ta": "மக்களவையின் (Lok Sabha) உறுப்பினராவதற்கான குறைந்தபட்ச வயது என்ன?",
+        "en": "What is the minimum age required to become a member of the Lok Sabha?"
+      },
+      "opts": {
+        "ta": [
+          "18 வயது",
+          "21 வயது",
+          "25 வயது",
+          "30 வயது"
+        ],
+        "en": [
+          "18 years",
+          "21 years",
+          "25 years",
+          "30 years"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "மக்களவை உறுப்பினருக்கு 25 வயதும், மாநிலங்களவை (Rajya Sabha) உறுப்பினருக்கு 30 வயதும் குறைந்தபட்ச வயதாகும்.",
+        "en": "The minimum age is 25 years for the Lok Sabha and 30 years for the Rajya Sabha."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    },
+    {
+      "id": "po-10-0084",
+      "subj": "polity",
+      "topic": "polity.bodies",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியத் தேர்தல் ஆணையம் (Election Commission of India) எந்தச் சரத்தின் கீழ் அமைக்கப்பட்டுள்ளது?",
+        "en": "Under which article is the Election Commission of India established?"
+      },
+      "opts": {
+        "ta": [
+          "சரத்து 280",
+          "சரத்து 315",
+          "சரத்து 324",
+          "சரத்து 352"
+        ],
+        "en": [
+          "Article 280",
+          "Article 315",
+          "Article 324",
+          "Article 352"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "சரத்து 324-ன் கீழ் இந்தியத் தேர்தல் ஆணையம் அமைக்கப்பட்டு சுதந்திரமான தேர்தல்களை நடத்துகிறது.",
+        "en": "Article 324 vests the superintendence, direction, and control of elections in the Election Commission of India."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "2x_ai",
+      "rev": 1
+    }
+  ]
+}

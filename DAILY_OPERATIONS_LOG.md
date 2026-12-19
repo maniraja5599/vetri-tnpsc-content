@@ -20,10 +20,18 @@
 | **2026-11-29** | **89** (+7) | **76 (Acquisitions, 28D) / 35 (First Opens) / 46 (MAD)** | **2,190** (+218.6%) | **504 (Bundled) / 132 (content.json)** | **16 (Actions tracker)** | **Data safety update published** (App Content submission #8, 28 Nov 10:31 PM, status Published). Play rating 4.33. AdMob 7D: 827 impressions, US$0.15, match rate 54.43%. |
 | **2026-12-01** | **88** (-1) | **76 (Acquisitions, 28D) / 31 (First Opens) / 56 (MAD, +300%)** | **2,890** (+170.95%) | **504 (Bundled) / 135 (content.json v25)** | **Daily run OK (10:43 IST)** | **v1.0.4 (6) 100% LIVE on Production!** Play rating 4.33. AdMob 7D: 1.18k impressions (+158.77%), US$0.19 (+26.79%), match rate 57.35%, eCPM US$0.16; Nov total US$0.48. Instagram skipped per owner. |
 | **2026-12-08** | **95** (+7) | **120 (Acquisitions, 28D) / 67 (First Opens) / 80 (MAD, +371%)** | **3,900** (+35.07%) | **504 (Bundled) / 277 (content.json v29)** | **Daily run OK (03:21 IST)** | **Day 7 Growth Review:** 33 Google sign-ups & 33 cloud backups. Play rating 4.33 (v1.0.4 at 70.2% base). AdMob 7D: 1.07k impressions, US$0.27 (+38.83%), eCPM US$0.25 (+53.10%), Dec MTD US$0.27. 14 Shorts ready in queue. |
+| **2026-12-19** | **105** (+10) | **205 (Acquisitions, 28D, +486%) / 137 (First Opens, +471%) / 166 (MAD, +538%)** | **6,360** (+30.40%) | **2,337 (v2 packs) / 303 (content.json v35)** | **Daily run OK** | **2x–3x Growth & v1.0.5 (8) Submitted:** 103 Google sign-ups, 102 cloud backups, 40 active 7D. Rating **4.80★**. AdMob Dec MTD **US$0.96** (2x Nov's US$0.48!), 7D **US$0.46** (+43.21%), eCPM US$0.27. Website SEO/AEO upgraded + Batches 5 & 6 (+60 Qs) pushed. |
 
 ---
 
 ## 🗓️ Detailed Daily Logs
+
+### [2026-12-19] — Saturday (Growth Milestone + v1.0.5+8 Release + AEO/SEO + Batches 5 & 6)
+- **Play Console (28D vs prev 28D)**: Device acquisitions **205** (`+486%`) | Device first opens **137** (`+471%`) | Monthly active devices **166** (`+538%`) | Average rating **4.80★** (`10` reviews). `1.0.5 (7)` at **115 installs (`73.7%` base)**. **`1.0.5 (8)` submitted** for full Production rollout.
+- **Firebase (`stats/summary`, 10:37 AM IST)**: Google sign-ups **103** (`3.1x` vs Dec 8's 33), Cloud backups **102**, Active 7D **40**, `new7d: 39`, `backups7d: 66`, `newToday: 1`.
+- **AdMob (7D vs prev 7D)**: Requests **6.36k** (`+30.40%`) | Impressions **1.7k** (`+37.41%`) | Est. earnings **US$0.46** (`+43.21%`) | Match rate **45.67%** | eCPM **US$0.27**. Dec MTD **US$0.96** (2x all of Nov `US$0.48`) | Yesterday **US$0.13** | Today so far **US$0.05**.
+- **Telegram `@VetriTNPSCApp`**: **105 subscribers** (`+10` vs Dec 8).
+- **Content & Website**: Added Batch 5 (`+30` Economy/Geo/TN) & Batch 6 (`+30` Science/History/Polity) -> **2,337 verified v2 questions (0 errors)**. Upgraded `index.html` (`MobileApplication` + `FAQPage` JSON-LD, removed legacy UTR card), added `llms.txt`, `robots.txt`, `sitemap.xml`.
 
 ### [2026-12-08] — Tuesday (Day 7 Weekly Review)
 - **Play Console**: `Vetri TNPSC Group 4 Tamil Quiz` (`com.vetritnpsc.app`) `v1.0.4` at **70.2%** install base (`59` installs). Last 28D vs previous 28D: Device acquisitions **120** (`+606%`) | Device first opens **67** (`+319%`) | Monthly active devices **80** (`+371%`) | Average rating **4.33**.
