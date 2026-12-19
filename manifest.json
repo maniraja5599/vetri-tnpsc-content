@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-09T09:04:18.845775+00:00",
-  "total_questions": 2277,
+  "generated_at": "2026-12-19T04:15:42.083706+00:00",
+  "total_questions": 2307,
   "packs": [
     {
       "id": "aptitude",
@@ -23,20 +23,20 @@
     },
     {
       "id": "economy",
-      "file": "packs/economy-f2ef84e9.json.gz",
-      "count": 17,
-      "bytes_gz": 4809,
-      "bytes_raw": 20722,
-      "sha256": "f2ef84e9919fe309e08152d20949c903b177813aff1a0a9427c15d7570c1fca5",
+      "file": "packs/economy-f6f1085a.json.gz",
+      "count": 29,
+      "bytes_gz": 7014,
+      "bytes_raw": 35675,
+      "sha256": "f6f1085af2340bc904c3b2c2938d878260a17351e12c920a24ac632058a1dc84",
       "priority": "standard"
     },
     {
       "id": "geography",
-      "file": "packs/geography-c67190c7.json.gz",
-      "count": 47,
-      "bytes_gz": 6709,
-      "bytes_raw": 41392,
-      "sha256": "c67190c788fa75b19b9b4ed2195b2aa723036cf817722e53965b3958570f1687",
+      "file": "packs/geography-2ad5c638.json.gz",
+      "count": 57,
+      "bytes_gz": 8477,
+      "bytes_raw": 52401,
+      "sha256": "2ad5c6386d0825771b7b3224c7ec42c37bd70a4a20624c3fa7fc5299dc12922d",
       "priority": "standard"
     },
     {
@@ -95,11 +95,11 @@
     },
     {
       "id": "tn",
-      "file": "packs/tn-b6b76349.json.gz",
-      "count": 63,
-      "bytes_gz": 11192,
-      "bytes_raw": 63085,
-      "sha256": "b6b76349348934cd42b6888f3d952249aee48a133b0ad147aa507a5697d8f521",
+      "file": "packs/tn-9339da64.json.gz",
+      "count": 71,
+      "bytes_gz": 12742,
+      "bytes_raw": 72609,
+      "sha256": "9339da64ca343d01c7981b977a15e68aedbc05d8fd0af7372066620a04327326",
       "priority": "standard"
     }
   ],
