@@ -32,23 +32,30 @@ def build_message(old, new):
     fresh_news = [
         n for n in new.get("news", []) if json.dumps(n, sort_keys=True) not in old_news
     ]
-    if fresh_news:
-        first = fresh_news[0]
-        more = f" (+{len(fresh_news) - 1} more)" if len(fresh_news) > 1 else ""
-        return {
-            "title": f"📰 {first['title']}"[:110],
-            "body": (first.get("body", "") + more)[:230],
-            "target": "news",
-        }
     old_ids = {q["id"] for q in old.get("questions", [])}
     added = [q for q in new.get("questions", []) if q["id"] not in old_ids]
-    if added:
-        n = len(added)
-        ca = sum(1 for q in added if q.get("s") == "ca")
-        kind = "current affairs " if ca == n else ""
+    n_added = len(added)
+    ca_added = sum(1 for q in added if q.get("s") == "ca")
+    kind = "current affairs " if n_added and ca_added == n_added else ""
+
+    if fresh_news:
+        first = fresh_news[0]
+        extras = []
+        if len(fresh_news) > 1:
+            extras.append(f"+{len(fresh_news) - 1} more news")
+        if n_added:
+            extras.append(f"{n_added} new {kind}question{'s' if n_added > 1 else ''} ready")
+        suffix = f" · {', '.join(extras)}" if extras else ""
         return {
-            "title": f"🆕 {n} new {kind}question{'s' if n > 1 else ''} added",
-            "body": "Practise them now in Vetri TNPSC.",
+            "title": f"📰 {first['title']}"[:110],
+            "body": (first.get("body", "").strip() + suffix)[:230],
+            "target": "news",
+        }
+    if n_added:
+        pronoun = "it" if n_added == 1 else "them"
+        return {
+            "title": f"🔥 {n_added} new {kind}question{'s' if n_added > 1 else ''} added",
+            "body": f"Can you get {pronoun} right on the first try? Open Vetri TNPSC.",
             "target": "new_questions",
         }
     return None
