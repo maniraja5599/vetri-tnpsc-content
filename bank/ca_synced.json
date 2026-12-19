@@ -1,0 +1,1124 @@
+{
+  "schema_version": 2,
+  "count": 26,
+  "questions": [
+    {
+      "id": "ca202612111",
+      "subj": "ca",
+      "topic": "திட்டங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "மத்திய அமைச்சரவை 2026 டிசம்பர் 9-ல் ஒப்புதல் அளித்த 'சாகர்மாலா 2.0' திட்டத்தின் 10 ஆண்டு (2026-27 முதல் 2035-36 வரை) மொத்த நிதி ஒதுக்கீடு எவ்வளவு?",
+        "en": "What is the total outlay of the 'Sagarmala 2.0' scheme for 10 years (FY 2026-27 to 2035-36) approved by the Union Cabinet on 9 December 2026?"
+      },
+      "opts": {
+        "ta": [
+          "சுமார் ₹3,872 கோடி",
+          "சுமார் ₹8,872 கோடி",
+          "சுமார் ₹18,872 கோடி",
+          "சுமார் ₹28,872 கோடி"
+        ],
+        "en": [
+          "About ₹3,872 crore",
+          "About ₹8,872 crore",
+          "About ₹18,872 crore",
+          "About ₹28,872 crore"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "சாகர்மாலா 2.0 திட்டத்துக்கு ₹8,872.85 கோடி ஒதுக்கீட்டில் 10 ஆண்டுகளுக்கு மத்திய அமைச்சரவை ஒப்புதல் அளித்தது. மாநில சீர்திருத்தங்களுடன் இணைந்த நிதி உதவி இதன் அம்சம்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ca202612112",
+      "subj": "ca",
+      "topic": "திட்டங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "2026 டிசம்பர் 9-ல் மத்திய அமைச்சரவை ஒப்புதல் அளித்த பாரம்பரிய PPP கொள்கையின்படி, டிக்கெட் வசூலிக்கப்படும் பாதுகாக்கப்பட்ட நினைவுச்சின்னங்களின் எண்ணிக்கை 144-இலிருந்து எத்தனையாக உயர்த்தப்படும்?",
+        "en": "Under the National Policy for Heritage PPP approved by the Union Cabinet on 9 December 2026, the number of ticketed monuments will rise from 144 to how many?"
+      },
+      "opts": {
+        "ta": [
+          "300",
+          "400",
+          "500",
+          "600"
+        ],
+        "en": [
+          "300",
+          "400",
+          "500",
+          "600"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "தேசிய பாரம்பரிய பொது-தனியார் கூட்டாண்மைக் கொள்கையின்படி, டிக்கெட் நினைவுச்சின்னங்கள் 144-இலிருந்து 500 ஆக படிப்படியாக உயர்த்தப்படும். பாதுகாப்பு மற்றும் ஒழுங்குமுறை அரசிடமே இருக்கும்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ca202612113",
+      "subj": "ca",
+      "topic": "சர்வதேசம்",
+      "part": "B",
+      "q": {
+        "ta": "மத்திய அமைச்சரவை இந்தியா ஒப்புதல் அளிக்க (ratification) அனுமதித்த BBNJ ஒப்பந்தம் எதனுடன் தொடர்புடையது?",
+        "en": "The BBNJ Agreement, whose ratification by India was recently approved by the Union Cabinet, relates to what?"
+      },
+      "opts": {
+        "ta": [
+          "விண்வெளி குப்பைகள் கட்டுப்பாடு",
+          "தேசிய எல்லைக்கு அப்பாலான கடல் பல்லுயிர் பாதுகாப்பு",
+          "எல்லை தாண்டிய ஆறுகளின் நீர் பகிர்வு",
+          "அண்டார்டிகா கனிம வள ஆய்வு"
+        ],
+        "en": [
+          "Control of space debris",
+          "Marine biodiversity conservation beyond national jurisdiction",
+          "Water sharing of trans-boundary rivers",
+          "Mineral exploration in Antarctica"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "BBNJ (High Seas Treaty) என்பது தேசிய அதிகார எல்லைக்கு அப்பாலுள்ள கடல் பகுதிகளின் பல்லுயிர் பாதுகாப்பு குறித்த ஐ.நா. கடல் சட்ட ஒப்பந்தம். இதை புவி அறிவியல் அமைச்சகம் ஒருங்கிணைக்கும்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ca202612114",
+      "subj": "ca",
+      "topic": "விருதுகள்",
+      "part": "B",
+      "q": {
+        "ta": "2026 நோபல் அமைதிப் பரிசு விருது விழா 2026 டிசம்பர் 10-ல் ஓஸ்லோவில் நடைபெற்றது. இப்பரிசைப் பெற்றவர் யார்?",
+        "en": "At the Oslo ceremony on 10 December 2026, who received the 2026 Nobel Peace Prize?"
+      },
+      "opts": {
+        "ta": [
+          "மரியா ரெஸ்ஸா",
+          "நவி பிள்ளை",
+          "மலாலா யூசுப்சாய்",
+          "கைலாஷ் சத்யார்த்தி"
+        ],
+        "en": [
+          "Maria Ressa",
+          "Navi Pillay",
+          "Malala Yousafzai",
+          "Kailash Satyarthi"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "தென்னாப்பிரிக்க நீதிபதியும் முன்னாள் ஐ.நா. மனித உரிமைகள் ஆணையருமான நவி பிள்ளை 2026 நோபல் அமைதிப் பரிசை ஓஸ்லோ நகர மண்டபத்தில் பெற்றார். அவரது முன்னோர் தமிழ்நாட்டின் வத்தலகுண்டுவைச் சேர்ந்தவர்கள்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ca202612115",
+      "subj": "ca",
+      "topic": "தமிழ்நாடு",
+      "part": "B",
+      "q": {
+        "ta": "2026 டிசம்பர் 9-ல் தமிழ்நாடு காவல்துறை தொடங்கிய போதைப்பொருள் தடுப்புப் படையில் (ANTF) எத்தனை தனி காவல் நிலையங்கள் உள்ளன?",
+        "en": "How many dedicated police stations are part of the Anti-Narcotics Task Force (ANTF) launched by Tamil Nadu Police on 9 December 2026?"
+      },
+      "opts": {
+        "ta": [
+          "25",
+          "45",
+          "65",
+          "85"
+        ],
+        "en": [
+          "25",
+          "45",
+          "65",
+          "85"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "தமிழ்நாடு டிஜிபி மகேஷ் குமார் அகர்வால் தொடங்கிய போதைப்பொருள் தடுப்புப் படையில் 65 தனி காவல் நிலையங்களும் 10 தலைமையகப் பிரிவுகளும் உள்ளன. இதற்கு 1,625 காவலர்கள் ஒதுக்கப்பட்டுள்ளனர்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ca202612121",
+      "subj": "ca",
+      "topic": "நியமனங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவின் அடுத்த வெளியுறவுச் செயலாளராக (Foreign Secretary) நியமிக்கப்பட்டுள்ளவர் யார்?",
+        "en": "Who has been appointed as India's next Foreign Secretary?"
+      },
+      "opts": {
+        "ta": [
+          "பவன் கபூர்",
+          "விக்ரம் மிஸ்ரி",
+          "வினய் குவாட்ரா",
+          "சுப்ரமணியம் ஜெய்சங்கர்"
+        ],
+        "en": [
+          "Pavan Kapoor",
+          "Vikram Misri",
+          "Vinay Kwatra",
+          "Subrahmanyam Jaishankar"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "துணை தேசியப் பாதுகாப்பு ஆலோசகரான பவன் கபூர் (IFS 1990) விக்ரம் மிஸ்ரிக்குப் பின் வெளியுறவுச் செயலாளராக நியமிக்கப்பட்டுள்ளார். 2026 டிசம்பர் 9 தேதியிட்ட உத்தரவு; அவர் டிசம்பர் 30 அன்று பொறுப்பேற்பார்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "ca202612122",
+      "subj": "ca",
+      "topic": "பொருளாதாரம்",
+      "part": "B",
+      "q": {
+        "ta": "ஆசிய வளர்ச்சி வங்கியின் (ADB) 2026 டிசம்பர் ஆசிய வளர்ச்சி அறிக்கையில் (Asian Development Outlook) இந்தியாவின் வளர்ச்சி முன்னறிவிப்பு எவ்வளவு?",
+        "en": "What growth forecast for India did the Asian Development Bank's December 2026 Asian Development Outlook give?"
+      },
+      "opts": {
+        "ta": [
+          "6.4 சதவீதம்",
+          "6.8 சதவீதம்",
+          "7.6 சதவீதம்",
+          "7.1 சதவீதம்"
+        ],
+        "en": [
+          "6.4 per cent",
+          "6.8 per cent",
+          "7.6 per cent",
+          "7.1 per cent"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "ADB தனது 2026 டிசம்பர் அறிக்கையில் இந்தியாவின் வளர்ச்சி முன்னறிவிப்பை 7.0 சதவீதத்திலிருந்து 7.1 சதவீதமாக உயர்த்தியது. உள்நாட்டு நுகர்வு மற்றும் உள்கட்டமைப்பு முதலீடு இதற்குக் காரணம்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "ca202612123",
+      "subj": "ca",
+      "topic": "சர்வதேச உறவுகள்",
+      "part": "B",
+      "q": {
+        "ta": "2026 டிசம்பர் 8 அன்று நடந்த 4-வது இந்தியா–கென்யா கூட்டு ஆணையக் கூட்டத்தில் இரு நாடுகளும் எந்த ஒப்பந்தத்தில் கையெழுத்திட்டன?",
+        "en": "At the 4th India–Kenya Joint Commission Meeting on 8 December 2026, which treaty did the two countries sign?"
+      },
+      "opts": {
+        "ta": [
+          "குற்றவாளிகள் ஒப்படைப்பு ஒப்பந்தம்",
+          "இரட்டை வரிவிதிப்புத் தவிர்ப்பு ஒப்பந்தம்",
+          "தடையற்ற வர்த்தக ஒப்பந்தம்",
+          "பாதுகாப்பு உற்பத்தி ஒப்பந்தம்"
+        ],
+        "en": [
+          "Extradition treaty",
+          "Double taxation avoidance treaty",
+          "Free trade agreement",
+          "Defence production agreement"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வெளியுறவு அமைச்சர் ஜெய்சங்கரும் கென்ய அமைச்சர் முசாலியா முடாவாடியும் கூட்டத்திற்குத் தலைமை வகித்தனர்; குற்றவாளிகள் ஒப்படைப்பு ஒப்பந்தம் கையெழுத்தானது. கென்யா சர்வதேச சூரியசக்தி கூட்டணி மற்றும் சர்வதேச பெரும்பூனை கூட்டணியிலும் இணைந்தது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "ca202612124",
+      "subj": "ca",
+      "topic": "திட்டங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாடு அரசின் 'மக்கள் அரங்கம்' (Makkal Arangam) தளத்தில், சட்டப்பேரவையில் ஒரு நாள் முழு விவாதத்திற்குப் பரிசீலிக்கப்பட குறைந்தபட்சம் எத்தனை குடிமக்களின் ஆதரவு தேவை?",
+        "en": "On Tamil Nadu's 'Makkal Arangam' platform, how many citizens' support is needed for a proposal to be considered for a one-day discussion in the Assembly?"
+      },
+      "opts": {
+        "ta": [
+          "10 ஆயிரம்",
+          "ஒரு லட்சம்",
+          "ஐந்து லட்சம்",
+          "பத்து லட்சம்"
+        ],
+        "en": [
+          "10 thousand",
+          "One lakh",
+          "Five lakh",
+          "Ten lakh"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "'வெற்றி தமிழ்நாடு' மற்றும் 'மக்கள் அரங்கம்' ஆகிய இரு டிஜிட்டல் தளங்களுக்கு அரசு ஒப்புதல் அளித்துள்ளது. ஐந்து லட்சம் பேரின் ஆதரவு பெற்ற கோரிக்கைகள் சட்டப்பேரவையில் ஒருநாள் விவாதத்திற்குப் பரிசீலிக்கப்படும்; 10,000 பேர் ஆதரவு பெற்ற மனுக்களை அரசு பரிசீலிக்கும்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "ca202612125",
+      "subj": "ca",
+      "topic": "முக்கிய தினங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "2026 சர்வதேச மலைகள் தினத்தின் (டிசம்பர் 11) கருப்பொருள் எது?",
+        "en": "What is the theme of International Mountain Day 2026 (11 December)?"
+      },
+      "opts": {
+        "ta": [
+          "மலை மேய்ப்பர்கள்: புல்வெளிகள், அறிவு, வாழ்வாதாரத்தைப் பேணுதல்",
+          "மலைகளும் காலநிலை மாற்றமும்",
+          "மலைப் பனிப்பாறைகளைப் பாதுகாத்தல்",
+          "மலைப் பெண்களுக்கு அதிகாரம்"
+        ],
+        "en": [
+          "Mountain pastoralists: Sustaining rangelands, knowledge and livelihoods",
+          "Mountains and climate change",
+          "Protecting mountain glaciers",
+          "Empowering mountain women"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "டிசம்பர் 11 சர்வதேச மலைகள் தினம்; இதனை FAO ஒருங்கிணைக்கிறது. 2026-இன் கருப்பொருள் 'மலை மேய்ப்பர்கள்: புல்வெளிகள், அறிவு, வாழ்வாதாரத்தைப் பேணுதல்'; இது சர்வதேசப் புல்வெளிகள் மற்றும் மேய்ப்பர்கள் ஆண்டு 2026-உடன் இணைந்தது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-12"
+    },
+    {
+      "id": "ca202612131",
+      "subj": "ca",
+      "topic": "விளையாட்டு",
+      "part": "B",
+      "q": {
+        "ta": "கெய்ரோவில் நடந்த முதலாவது FIH ஜூனியர் ஹாக்கி5எஸ் உலகக் கோப்பை (2026) மகளிர் இறுதிப் போட்டியில் இந்திய அணி 3-2 என்ற கணக்கில் எந்த அணியை வென்றது?",
+        "en": "In the final of the inaugural FIH Youth Hockey5s World Cup 2026 in Cairo, which team did the Indian women's team beat 3-2?"
+      },
+      "opts": {
+        "ta": [
+          "எகிப்து",
+          "பிரேசில்",
+          "உக்ரைன்",
+          "தென் ஆப்பிரிக்கா"
+        ],
+        "en": [
+          "Egypt",
+          "Brazil",
+          "Ukraine",
+          "South Africa"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "கெய்ரோவில் 2026 டிசம்பர் 12 அன்று நடந்த இறுதிப் போட்டியில் இந்திய மகளிர் அணி உக்ரைனை 3-2 என வென்றது; இந்திய ஆடவர் அணி தென் ஆப்பிரிக்காவை 8-5 என வென்று இரு பட்டங்களையும் இந்தியா கைப்பற்றியது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "ca202612132",
+      "subj": "ca",
+      "topic": "பாதுகாப்பு",
+      "part": "B",
+      "q": {
+        "ta": "2026 டிசம்பர் 12 அன்று டேராடூன் இந்திய இராணுவ அகாடமியில் (IMA) நடந்த அணிவகுப்பு நிறைவு விழாவை (Passing Out Parade) ஆய்வு செய்தவர் யார்?",
+        "en": "Who reviewed the Passing Out Parade at the Indian Military Academy, Dehradun, on 12 December 2026?"
+      },
+      "opts": {
+        "ta": [
+          "முப்படை தலைமைத் தளபதி (CDS) ஜெனரல் என்.எஸ். ராஜா சுப்ரமணி",
+          "குடியரசுத் தலைவர்",
+          "பாதுகாப்பு அமைச்சர்",
+          "கடற்படைத் தளபதி"
+        ],
+        "en": [
+          "Chief of Defence Staff (CDS) General N.S. Raja Subramani",
+          "President of India",
+          "Defence Minister",
+          "Chief of the Naval Staff"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "டேராடூன் IMA-வில் 2026 டிசம்பர் 12 அன்று நடந்த விழாவில் CDS ஜெனரல் என்.எஸ். ராஜா சுப்ரமணி அணிவகுப்பை ஆய்வு செய்தார்; பயிற்சி முடித்த கேடட்கள் இந்திய இராணுவ அதிகாரிகளாக நியமிக்கப்பட்டனர்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "ca202612133",
+      "subj": "ca",
+      "topic": "திட்டங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "2026-27 நிதியாண்டில் தமிழ்நாடு அரசின் 'வெற்றி வீடு' திட்டத்தின் கீழ் எத்தனை வீடுகள் கட்ட இலக்கு நிர்ணயிக்கப்பட்டுள்ளது?",
+        "en": "How many houses are targeted for construction in 2026-27 under the Tamil Nadu government's 'Vetri Veedu' scheme?"
+      },
+      "opts": {
+        "ta": [
+          "30,000",
+          "50,000",
+          "1,00,000",
+          "70,000"
+        ],
+        "en": [
+          "30,000",
+          "50,000",
+          "1,00,000",
+          "70,000"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "வெற்றி வீடு திட்டத்தில் 2026-27-ல் 70,000 வீடுகள் கட்ட ரூ.3,500 கோடி ஒதுக்கப்பட்டுள்ளது; முந்தைய கணக்கெடுப்பில் விடுபட்ட தகுதியான குடும்பங்களையும் சேர்க்க அரசாணை திருத்தப்பட்டது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "ca202612134",
+      "subj": "ca",
+      "topic": "காவல்துறை",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாடு உள்துறை அரசாணைப்படி உருவாக்கப்பட்ட புதிய 'கிளாம்பாக்கம் காவல் மாவட்டம்' எந்த காவல் ஆணையரகத்தின் கீழ் செயல்படும்?",
+        "en": "Under which police commissionerate will the new 'Kilambakkam police district', created by the Tamil Nadu Home Department order, function?"
+      },
+      "opts": {
+        "ta": [
+          "ஆவடி",
+          "தாம்பரம்",
+          "சென்னை பெருநகர",
+          "கோயம்புத்தூர்"
+        ],
+        "en": [
+          "Avadi",
+          "Tambaram",
+          "Greater Chennai",
+          "Coimbatore"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "கிளாம்பாக்கம் காவல் மாவட்டம் தாம்பரம் காவல் ஆணையரகத்தின் கீழ் உருவாக்கப்பட்டுள்ளது; இதற்கு சட்டம்-ஒழுங்கு துணை ஆணையர் தலைமை வகிப்பார்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-13"
+    },
+    {
+      "id": "ca202612141",
+      "subj": "ca",
+      "topic": "அரசியலமைப்பு",
+      "part": "B",
+      "q": {
+        "ta": "2026 டிசம்பர் 12 அன்று குடியரசுத் தலைவரின் ஒப்புதல் பெற்ற அரசியலமைப்பு (107-வது திருத்தம்) சட்டம், 2026-ன்படி மக்களவை மற்றும் மாநில சட்டமன்றங்களில் பெண்களுக்கு எத்தனை பங்கு இடங்கள் ஒதுக்கப்படும்?",
+        "en": "Under the Constitution (107th Amendment) Act, 2026, which received the President's assent on 12 December 2026, what share of seats in the Lok Sabha and State Assemblies is reserved for women?"
+      },
+      "opts": {
+        "ta": [
+          "நான்கில் ஒரு பங்கு",
+          "மூன்றில் ஒரு பங்கு",
+          "இரண்டில் ஒரு பங்கு",
+          "ஐந்தில் ஒரு பங்கு"
+        ],
+        "en": [
+          "One-fourth",
+          "One-third",
+          "One-half",
+          "One-fifth"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "குடியரசுத் தலைவர் திரௌபதி முர்மு 2026 டிசம்பர் 12 அன்று இத்திருத்தச் சட்டத்துக்கு ஒப்புதல் அளித்தார். இது மக்களவை மற்றும் மாநில சட்டமன்றங்களில் பெண்களுக்கு மூன்றில் ஒரு பங்கு இட ஒதுக்கீடு வழங்குகிறது; தொகுதி மறுவரையறைக்குப் பிறகு இது நடைமுறைக்கு வரும்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "ca202612142",
+      "subj": "ca",
+      "topic": "கலை மற்றும் பண்பாடு",
+      "part": "B",
+      "q": {
+        "ta": "2026 டிசம்பர் 12 அன்று வாரணாசி நமோ படித்துறையில் நிறைவடைந்த 5-வது காசி தமிழ் சங்கமத்தின் கருப்பொருள் என்ன?",
+        "en": "What was the theme of the 5th Kashi Tamil Sangamam, which concluded at Namo Ghat, Varanasi on 12 December 2026?"
+      },
+      "opts": {
+        "ta": [
+          "தமிழ் கற்போம்",
+          "சங்கம் வெல்வோம்",
+          "திருக்குறள் பயில்வோம்",
+          "காசி தமிழ் உறவு"
+        ],
+        "en": [
+          "Let us learn Tamil",
+          "Let us win the Sangam",
+          "Let us learn the Thirukkural",
+          "Kashi-Tamil bond"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "5-வது காசி தமிழ் சங்கமம் நவம்பர் 28 முதல் டிசம்பர் 12 வரை நடைபெற்றது. இதன் கருப்பொருள் 'திருக்குறள் பயில்வோம்'; கல்வி அமைச்சகம் ஐஐடி மெட்ராஸ் மற்றும் பிஎச்யூ உடன் இணைந்து இதை நடத்தியது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "ca202612143",
+      "subj": "ca",
+      "topic": "முக்கிய நிகழ்வுகள்",
+      "part": "B",
+      "q": {
+        "ta": "2026 டிசம்பர் 12-13 அன்று உதகையில் நடைபெற்ற முதல் தேசிய பழங்குடியினர் உணவுத் திருவிழாவை நடத்திய மத்திய அமைச்சகம் எது?",
+        "en": "Which Union Ministry organised the first National Tribal Food Festival held at Ooty on 12-13 December 2026?"
+      },
+      "opts": {
+        "ta": [
+          "வேளாண்மை அமைச்சகம்",
+          "உணவு பதப்படுத்தும் தொழில்கள் அமைச்சகம்",
+          "ஊரக வளர்ச்சி அமைச்சகம்",
+          "பழங்குடியினர் நலத்துறை அமைச்சகம்"
+        ],
+        "en": [
+          "Ministry of Agriculture",
+          "Ministry of Food Processing Industries",
+          "Ministry of Rural Development",
+          "Ministry of Tribal Affairs"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "பழங்குடியினர் நலத்துறை அமைச்சகம் நீலகிரி மாவட்ட நிர்வாகம் மற்றும் பழங்குடியினர் ஆராய்ச்சி மையத்துடன் இணைந்து உதகை அரசு தாவரவியல் பூங்காவில் இத்திருவிழாவை நடத்தியது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "ca202612144",
+      "subj": "ca",
+      "topic": "சர்வதேச உறவுகள்",
+      "part": "B",
+      "q": {
+        "ta": "2027 ஜனவரி 26 அன்று நடைபெறும் இந்தியாவின் 78-வது குடியரசு தினக் கொண்டாட்டத்தின் தலைமை விருந்தினராக இருக்கப்போவதாக 2026 டிசம்பர் 13 அன்று வெளியான செய்திகள் குறிப்பிடும் தலைவர் யார்?",
+        "en": "According to reports of 13 December 2026, who will be the chief guest at India's 78th Republic Day celebrations on 26 January 2027?"
+      },
+      "opts": {
+        "ta": [
+          "இலங்கை அதிபர் அனுர குமார திசாநாயக்க",
+          "மாலத்தீவு அதிபர் முகமது முய்சு",
+          "நேபாள பிரதமர்",
+          "பூட்டான் மன்னர் ஜிக்மே கேசர்"
+        ],
+        "en": [
+          "Sri Lankan President Anura Kumara Dissanayake",
+          "Maldives President Mohamed Muizzu",
+          "Prime Minister of Nepal",
+          "Bhutan King Jigme Khesar"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "இலங்கை அதிபர் அனுர குமார திசாநாயக்க 2027 குடியரசு தின விழாவின் தலைமை விருந்தினராக அழைக்கப்பட்டு அதை ஏற்றுக்கொண்டதாக செய்திகள் தெரிவிக்கின்றன. இது ஊடகச் செய்தி; அதிகாரபூர்வ அறிவிப்பு வெளிவரவேண்டியுள்ளது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "ca202612161",
+      "subj": "ca",
+      "topic": "ஒப்பந்தங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "டிசம்பர் 2026-ல் இந்தியா–அமெரிக்கா இடைக்கால இருதரப்பு வர்த்தக ஒப்பந்தத்தின் கணிசமான முடிவை அறிவித்தன. 2030-க்குள் இருதரப்பு வர்த்தகத்திற்கு நிர்ணயிக்கப்பட்ட இலக்கு எவ்வளவு?",
+        "en": "India and the US announced the substantial conclusion of an Interim Bilateral Trade Agreement in December 2026. What bilateral trade target by 2030 did they set?"
+      },
+      "opts": {
+        "ta": [
+          "100 பில்லியன் டாலர்",
+          "250 பில்லியன் டாலர்",
+          "500 பில்லியன் டாலர்",
+          "1 டிரில்லியன் டாலர்"
+        ],
+        "en": [
+          "USD 100 billion",
+          "USD 250 billion",
+          "USD 500 billion",
+          "USD 1 trillion"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "இந்தியா–அமெரிக்கா இடைக்கால வர்த்தக ஒப்பந்தம் 2030-க்குள் இருதரப்பு வர்த்தகத்தை 500 பில்லியன் டாலராக உயர்த்துவதை இலக்காகக் கொண்டுள்ளது. வர்த்தக அமைச்சர் பியூஷ் கோயல் மற்றும் அமெரிக்க வர்த்தகப் பிரதிநிதி ஜேமிசன் கிரீர் இதற்கான கூட்டு ஆவணத்தில் கையெழுத்திட்டனர்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ca202612162",
+      "subj": "ca",
+      "topic": "விருதுகள்",
+      "part": "B",
+      "q": {
+        "ta": "சென்னை மியூசிக் அகாடமியின் 100-வது ஆண்டு மாநாட்டில் 15 டிசம்பர் 2026 அன்று தமிழ்நாடு முதலமைச்சர் சி. ஜோசப் விஜய்யிடமிருந்து எம்.எஸ். சுப்புலட்சுமி விருதைப் பெற்றவர் யார்?",
+        "en": "Who received the M.S. Subbulakshmi Award from Tamil Nadu Chief Minister C. Joseph Vijay at the 100th Annual Conference of the Music Academy, Chennai, on 15 December 2026?"
+      },
+      "opts": {
+        "ta": [
+          "ஜெயந்தி குமரேஷ்",
+          "சுதா ரகுநாதன்",
+          "பாம்பே ஜெயஸ்ரீ",
+          "அருணா சாய்ராம்"
+        ],
+        "en": [
+          "Jayanthi Kumaresh",
+          "Sudha Ragunathan",
+          "Bombay Jayashri",
+          "Aruna Sairam"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வீணைக் கலைஞர் ஜெயந்தி குமரேஷ் எம்.எஸ். சுப்புலட்சுமி விருதைப் பெற்றார். அவர் 2026-ம் ஆண்டின் சங்கீத கலாநிதி விருதுக்குத் தேர்வானவரும் ஆவார்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ca202612163",
+      "subj": "ca",
+      "topic": "திட்டங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "கிறிஸ்துமஸ், புத்தாண்டு, பொங்கலை முன்னிட்டு தமிழ்நாடு அரசு அறிவித்த ரூ.200 விலை தொகுப்பில் எத்தனை அத்தியாவசிய மளிகைப் பொருட்கள் உள்ளன?",
+        "en": "Under the Tamil Nadu government's festive offer for Christmas, New Year and Pongal, how many essential grocery items are included in each pack priced at Rs 200?"
+      },
+      "opts": {
+        "ta": [
+          "5",
+          "8",
+          "15",
+          "10"
+        ],
+        "en": [
+          "5",
+          "8",
+          "15",
+          "10"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "ரூ.200-க்கு 10 அத்தியாவசிய மளிகைப் பொருட்கள் அடங்கிய தொகுப்புகள் 103 தேர்ந்தெடுக்கப்பட்ட கூட்டுறவு விற்பனை நிலையங்களில் 21 டிசம்பர் 2026 முதல் 14 ஜனவரி 2027 வரை விற்கப்படும்.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ca202612164",
+      "subj": "ca",
+      "topic": "பொதுத்துறை",
+      "part": "B",
+      "q": {
+        "ta": "டிசம்பர் 2026-ல் இந்தியாவின் 15-வது மகாரத்னா மத்தியப் பொதுத்துறை நிறுவனமாகவும், ரயில்வே அமைச்சகத்தின் கீழ் முதல் மகாரத்னா நிறுவனமாகவும் ஆனது எது?",
+        "en": "Which company became India's 15th Maharatna CPSE and the first Maharatna under the Ministry of Railways in December 2026?"
+      },
+      "opts": {
+        "ta": [
+          "RVNL",
+          "IRFC",
+          "IRCON",
+          "RITES"
+        ],
+        "en": [
+          "RVNL",
+          "IRFC",
+          "IRCON",
+          "RITES"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "இந்திய ரயில்வே நிதிக் கழகம் (IRFC) மகாரத்னா அந்தஸ்து பெற்றது. அது 2025 மார்ச்சில் நவரத்னா ஆனது; சுமார் 21 மாதங்களில் மகாரத்னா நிலைக்கு உயர்ந்தது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ca202612165",
+      "subj": "ca",
+      "topic": "விருதுகள்",
+      "part": "B",
+      "q": {
+        "ta": "பியூனஸ் அயர்ஸில் நடந்த விழாவில் ஐ.நா. சுற்றுலா அமைப்பால் 'சிறந்த சுற்றுலா கிராமம் 2026' எனப் பெயரிடப்பட்ட குஜராத் கிராமம் எது?",
+        "en": "Which village in Gujarat was named 'Best Tourism Village 2026' by UN Tourism at the ceremony in Buenos Aires?"
+      },
+      "opts": {
+        "ta": [
+          "தோர்டோ",
+          "போச்சம்பள்ளி",
+          "தோலாவிரா",
+          "மஜூலி"
+        ],
+        "en": [
+          "Dhordo",
+          "Pochampally",
+          "Dholavira",
+          "Majuli"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "குஜராத்தின் கட்ச் பகுதியிலுள்ள தோலாவிரா, ஐ.நா. சுற்றுலா அமைப்பின் சிறந்த சுற்றுலா கிராமம் 2026 எனத் தேர்வானது. இது யுனெஸ்கோ பாரம்பரியச் சின்னமான ஹரப்பா தொல்லியல் தளத்தைக் கொண்டுள்ளது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-16"
+    },
+    {
+      "id": "ca202612171",
+      "subj": "ca",
+      "topic": "திட்டங்கள்",
+      "part": "B",
+      "q": {
+        "ta": "மாமல்லபுரம் – புதுச்சேரி இடையிலான உயர்மட்டக் கடல் பாலத்திற்கான சாத்தியக்கூறு ஆய்வுக்கு தமிழக அரசு எவ்வளவு தொகையை ஒதுக்கியுள்ளது?",
+        "en": "How much has the Tamil Nadu government allocated for the feasibility study of the elevated sea link between Mamallapuram and Puducherry?"
+      },
+      "opts": {
+        "ta": [
+          "ரூ.91 இலட்சம்",
+          "ரூ.1.91 கோடி",
+          "ரூ.9.1 கோடி",
+          "ரூ.19.1 கோடி"
+        ],
+        "en": [
+          "Rs 91 lakh",
+          "Rs 1.91 crore",
+          "Rs 9.1 crore",
+          "Rs 19.1 crore"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "நெடுஞ்சாலை மற்றும் சிறுதுறைமுகங்கள் துறை 9 டிசம்பர் 2026 அன்று அரசாணை வெளியிட்டு, சாத்தியக்கூறு ஆய்வு மற்றும் விரிவான திட்ட அறிக்கைக்காக ரூ.1.91 கோடியை ஒதுக்கியது.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-17"
+    },
+    {
+      "id": "ca202612172",
+      "subj": "ca",
+      "topic": "நிர்வாகம்",
+      "part": "B",
+      "q": {
+        "ta": "முதலமைச்சர் சி. ஜோசப் விஜய் 16 டிசம்பர் 2026 அன்று தலைமைச் செயலகத்தில் 'SimpleGov' (எளிமை ஆளுமை) முயற்சியின் கீழ் கூடுதலாக எத்தனை சேவைகளைத் தொடங்கி வைத்தார்?",
+        "en": "How many additional services did Chief Minister C. Joseph Vijay launch under the 'SimpleGov' initiative at the Secretariat on 16 December 2026?"
+      },
+      "opts": {
+        "ta": [
+          "10",
+          "20",
+          "50",
+          "30"
+        ],
+        "en": [
+          "10",
+          "20",
+          "50",
+          "30"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "SimpleGov முயற்சியின் கீழ் தொழில், வருவாய் உள்ளிட்ட துறைகளின் 30 கூடுதல் சேவைகள் எளிமையாக்கப்பட்டு முதலமைச்சரால் தொடங்கி வைக்கப்பட்டன.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-17"
+    },
+    {
+      "id": "ca202612173",
+      "subj": "ca",
+      "topic": "விளையாட்டு",
+      "part": "B",
+      "q": {
+        "ta": "மூன்றாம் பாலினத்தவருக்கான சிறப்பு விளையாட்டுப் போட்டிகளை நடத்த தமிழக அரசு மதிப்பிட்டுள்ள செலவு எவ்வளவு?",
+        "en": "What is the estimated cost set by the Tamil Nadu government for organising special sports competitions for transgender persons?"
+      },
+      "opts": {
+        "ta": [
+          "ரூ.2.50 கோடி",
+          "ரூ.25 இலட்சம்",
+          "ரூ.25 கோடி",
+          "ரூ.5 கோடி"
+        ],
+        "en": [
+          "Rs 2.50 crore",
+          "Rs 25 lakh",
+          "Rs 25 crore",
+          "Rs 5 crore"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "தமிழ்நாடு விளையாட்டு மேம்பாட்டு ஆணையம் (SDAT) மூலம் மண்டல மற்றும் மாநில அளவில் மூன்றாம் பாலினத்தவருக்கான போட்டிகள் ரூ.2.50 கோடி செலவில் நடத்த திட்டமிடப்பட்டுள்ளன.",
+        "en": null
+      },
+      "src": {
+        "type": "ca",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "auto-synced",
+      "rev": 1,
+      "date": "2026-12-17"
+    }
+  ]
+}

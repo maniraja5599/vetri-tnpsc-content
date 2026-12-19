@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-19T05:19:21.254762+00:00",
-  "total_questions": 2337,
+  "generated_at": "2026-12-19T05:23:10.362259+00:00",
+  "total_questions": 2393,
   "packs": [
     {
       "id": "aptitude",
@@ -14,29 +14,29 @@
     },
     {
       "id": "ca",
-      "file": "packs/ca-9deaaa26.json.gz",
-      "count": 66,
-      "bytes_gz": 17677,
-      "bytes_raw": 91251,
-      "sha256": "9deaaa26bfb7f305254fccacdbd073e684ce9bcada63f594870757880eb35de2",
+      "file": "packs/ca-450925d4.json.gz",
+      "count": 92,
+      "bytes_gz": 25225,
+      "bytes_raw": 131146,
+      "sha256": "450925d43666eab37b395338f45c74c546b9cd00092810b222111e072eeac70d",
       "priority": "standard"
     },
     {
       "id": "economy",
-      "file": "packs/economy-f6f1085a.json.gz",
-      "count": 29,
-      "bytes_gz": 7014,
-      "bytes_raw": 35675,
-      "sha256": "f6f1085af2340bc904c3b2c2938d878260a17351e12c920a24ac632058a1dc84",
+      "file": "packs/economy-2ab75589.json.gz",
+      "count": 39,
+      "bytes_gz": 8366,
+      "bytes_raw": 46946,
+      "sha256": "2ab755894137a24424b6d2b94ef69a5c38a94c034253c514ed5be042e60afd59",
       "priority": "standard"
     },
     {
       "id": "geography",
-      "file": "packs/geography-2ad5c638.json.gz",
-      "count": 57,
-      "bytes_gz": 8477,
-      "bytes_raw": 52401,
-      "sha256": "2ad5c6386d0825771b7b3224c7ec42c37bd70a4a20624c3fa7fc5299dc12922d",
+      "file": "packs/geography-669777b1.json.gz",
+      "count": 67,
+      "bytes_gz": 10243,
+      "bytes_raw": 64435,
+      "sha256": "669777b141745cbd40b94bc203e465afcd9fac0e392bcaae316c3a9aff863f15",
       "priority": "standard"
     },
     {
@@ -95,11 +95,11 @@
     },
     {
       "id": "tn",
-      "file": "packs/tn-9339da64.json.gz",
-      "count": 71,
-      "bytes_gz": 12742,
-      "bytes_raw": 72609,
-      "sha256": "9339da64ca343d01c7981b977a15e68aedbc05d8fd0af7372066620a04327326",
+      "file": "packs/tn-114564b5.json.gz",
+      "count": 81,
+      "bytes_gz": 14474,
+      "bytes_raw": 84263,
+      "sha256": "114564b5cb72e2a32679e60a0d21084a386529fc793661c57ee7dc95f1055cb1",
       "priority": "standard"
     }
   ],

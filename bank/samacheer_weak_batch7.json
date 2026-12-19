@@ -1,0 +1,1266 @@
+{
+  "schema_version": 2,
+  "count": 30,
+  "questions": [
+    {
+      "id": "ec-10-0030",
+      "subj": "economy",
+      "topic": "economy.banking",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய ரிசர்வ் வங்கி (RBI) எப்போது தேசியமயமாக்கப்பட்டது?",
+        "en": "When was the Reserve Bank of India (RBI) nationalized?"
+      },
+      "opts": {
+        "ta": [
+          "1935 ஏப்ரல் 1",
+          "1949 ஜனவரி 1",
+          "1955 ஜூலை 1",
+          "1969 ஜூலை 19"
+        ],
+        "en": [
+          "1 April 1935",
+          "1 January 1949",
+          "1 July 1955",
+          "19 July 1969"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "RBI 1935 ஏப்ரல் 1 அன்று தொடங்கப்பட்டு, 1949 ஜனவரி 1 அன்று தேசியமயமாக்கப்பட்டது.",
+        "en": "RBI started operations on 1 April 1935 and was nationalized on 1 January 1949."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-11-0031",
+      "subj": "economy",
+      "topic": "economy.banking",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் 14 பெரிய வணிக வங்கிகள் எப்போது தேசியமயமாக்கப்பட்டன?",
+        "en": "In which year were 14 major commercial banks nationalized in India?"
+      },
+      "opts": {
+        "ta": [
+          "1955",
+          "1964",
+          "1969",
+          "1980"
+        ],
+        "en": [
+          "1955",
+          "1964",
+          "1969",
+          "1980"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "1969 ஜூலை 19 அன்று 14 பெரிய வணிக வங்கிகள் தேசியமயமாக்கப்பட்டன. பின்னர் 1980-ல் மேலும் 6 வங்கிகள் இணைக்கப்பட்டன.",
+        "en": "Fourteen major commercial banks were nationalized on 19 July 1969, followed by 6 more in 1980."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-10-0032",
+      "subj": "economy",
+      "topic": "economy.tax",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் சரக்கு மற்றும் சேவை வரி (GST) நடைமுறைக்கு வந்த தேதி எது?",
+        "en": "When did the Goods and Services Tax (GST) come into effect in India?"
+      },
+      "opts": {
+        "ta": [
+          "2016 நவம்பர் 8",
+          "2017 ஏப்ரல் 1",
+          "2017 ஜூலை 1",
+          "2018 ஜனவரி 1"
+        ],
+        "en": [
+          "8 November 2016",
+          "1 April 2017",
+          "1 July 2017",
+          "1 January 2018"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "101-வது அரசியலமைப்புத் திருத்தச் சட்டத்தின் கீழ் GST 2017 ஜூலை 1 அன்று நாடு முழுவதும் அமலுக்கு வந்தது.",
+        "en": "GST came into force across India on 1 July 2017 under the 101st Constitutional Amendment Act."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-11-0033",
+      "subj": "economy",
+      "topic": "economy.planning",
+      "part": "B",
+      "q": {
+        "ta": "திட்டக் குழுவுக்கு (Planning Commission) மாற்றாக நிதி ஆயோக் (NITI Aayog) எப்போது அமைக்கப்பட்டது?",
+        "en": "When was NITI Aayog formed to replace the Planning Commission?"
+      },
+      "opts": {
+        "ta": [
+          "2014 ஆகஸ்ட் 15",
+          "2015 ஜனவரி 1",
+          "2016 ஏப்ரல் 1",
+          "2017 ஜனவரி 1"
+        ],
+        "en": [
+          "15 August 2014",
+          "1 January 2015",
+          "1 April 2016",
+          "1 January 2017"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "நிதி ஆயோக் (National Institution for Transforming India) 2015 ஜனவரி 1 அன்று உருவாக்கப்பட்டது.",
+        "en": "NITI Aayog was established on 1 January 2015 as the policy think tank replacing the Planning Commission."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-11-0034",
+      "subj": "economy",
+      "topic": "economy.agriculture",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் 'பசுமைப் புரட்சியின் தந்தை' என அழைக்கப்படுபவர் யார்?",
+        "en": "Who is known as the 'Father of the Green Revolution' in India?"
+      },
+      "opts": {
+        "ta": [
+          "நார்மன் போர்லாக்",
+          "எம்.எஸ். சுவாமிநாதன்",
+          "வர்கீஸ் குரியன்",
+          "பி.சி. மஹலனோபிஸ்"
+        ],
+        "en": [
+          "Norman Borlaug",
+          "M.S. Swaminathan",
+          "Verghese Kurien",
+          "P.C. Mahalanobis"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "வேளாண் விஞ்ஞானி டாக்டர் எம்.எஸ். சுவாமிநாதன் இந்தியப் பசுமைப் புரட்சியின் தந்தை ஆவார். வர்கீஸ் குரியன் வெண்மைப் புரட்சியின் தந்தை.",
+        "en": "Dr. M.S. Swaminathan is regarded as the Father of India's Green Revolution; Verghese Kurien led the White Revolution."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-12-0035",
+      "subj": "economy",
+      "topic": "economy.national_income",
+      "part": "B",
+      "q": {
+        "ta": "ஒரு நாட்டின் குடிமக்களால் ஒரு ஆண்டில் உற்பத்தி செய்யப்படும் மொத்தப் பண்டங்கள் மற்றும் சேவைகளின் மதிப்பு எது?",
+        "en": "Which measure captures the total value of goods and services produced by a country's citizens in a year?"
+      },
+      "opts": {
+        "ta": [
+          "மொத்த உள்நாட்டு உற்பத்தி (GDP)",
+          "மொத்த தேசிய உற்பத்தி (GNP)",
+          "நிகர உள்நாட்டு உற்பத்தி (NDP)",
+          "தலா வருமானம்"
+        ],
+        "en": [
+          "GDP",
+          "GNP",
+          "NDP",
+          "Per Capita Income"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "GNP = GDP + வெளிநாட்டிலிருந்து கிடைக்கும் நிகர காரணி வருமானம்.",
+        "en": "GNP equals GDP plus Net Factor Income from Abroad (NFIA)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer 12th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-10-0036",
+      "subj": "economy",
+      "topic": "economy.finance",
+      "part": "B",
+      "q": {
+        "ta": "வறுமையை ஒழிக்கவும், விவசாய வளர்ச்சிக்காகவும் உருவாக்கப்பட்ட தேசிய வங்கி (NABARD) தொடங்கப்பட்ட ஆண்டு எது?",
+        "en": "In which year was NABARD (National Bank for Agriculture and Rural Development) established?"
+      },
+      "opts": {
+        "ta": [
+          "1975",
+          "1980",
+          "1982",
+          "1991"
+        ],
+        "en": [
+          "1975",
+          "1980",
+          "1982",
+          "1991"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "சிவராமன் குழுவின் பரிந்துரையின் அடிப்படையில் NABARD 1982 ஜூலை 12 அன்று தொடங்கப்பட்டது.",
+        "en": "NABARD was established on 12 July 1982 based on the recommendations of the B. Sivaraman Committee."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-11-0037",
+      "subj": "economy",
+      "topic": "economy.planning",
+      "part": "B",
+      "q": {
+        "ta": "இரண்டாவது ஐந்தாண்டுத் திட்டம் (1956-61) யாருடைய மாதிரியை அடிப்படையாகக் கொண்டது?",
+        "en": "The Second Five-Year Plan (1956-61) was based on whose economic model?"
+      },
+      "opts": {
+        "ta": [
+          "ஹரோட்-டோமர் மாதிரி",
+          "பி.சி. மஹலனோபிஸ் மாதிரி",
+          "காந்திய மாதிரி",
+          "சாகர்வாலா மாதிரி"
+        ],
+        "en": [
+          "Harrod-Domar model",
+          "P.C. Mahalanobis model",
+          "Gandhian model",
+          "Chakravarty model"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "முதல் திட்டம் ஹரோட்-டோமர் மாதிரியிலும் (வேளாண்மை), இரண்டாம் திட்டம் மஹலனோபிஸ் மாதிரியிலும் (கனரகத் தொழில்கள்) அமைந்தது.",
+        "en": "The First Plan followed the Harrod-Domar model (agriculture) and the Second Plan followed the Mahalanobis model (heavy industry)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-12-0038",
+      "subj": "economy",
+      "topic": "economy.monetary",
+      "part": "B",
+      "q": {
+        "ta": "வணிக வங்கிகள் RBI-யிடம் குறுகிய காலக் கடன் பெறும் வட்டி விகிதம் எது?",
+        "en": "What is the interest rate at which commercial banks borrow short-term funds from the RBI?"
+      },
+      "opts": {
+        "ta": [
+          "வங்கி விகிதம்",
+          "ரெப்போ விகிதம் (Repo Rate)",
+          "ரிவர்ஸ் ரெப்போ விகிதம்",
+          "ரொக்க இருப்பு விகிதம் (CRR)"
+        ],
+        "en": [
+          "Bank Rate",
+          "Repo Rate",
+          "Reverse Repo Rate",
+          "Cash Reserve Ratio (CRR)"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "பத்திரங்களை அடமானமாக வைத்து வங்கிகள் RBI-யிடம் குறுகிய காலக் கடன் பெறும் விகிதம் ரெப்போ விகிதம் ஆகும்.",
+        "en": "Repo Rate is the rate at which banks borrow short-term money from the RBI against government securities."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer 12th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ec-10-0039",
+      "subj": "economy",
+      "topic": "economy.trade",
+      "part": "B",
+      "q": {
+        "ta": "உலக வர்த்தக அமைப்பின் (WTO) தலைமையகம் எங்கு அமைந்துள்ளது?",
+        "en": "Where is the headquarters of the World Trade Organization (WTO) located?"
+      },
+      "opts": {
+        "ta": [
+          "வாஷிங்டன் டி.சி.",
+          "நியூயார்க்",
+          "ஜெனீவா",
+          "பாரிஸ்"
+        ],
+        "en": [
+          "Washington D.C.",
+          "New York",
+          "Geneva",
+          "Paris"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "WTO 1995 ஜனவரி 1 அன்று தொடங்கப்பட்டது; இதன் தலைமையகம் சுவிட்சர்லாந்தின் ஜெனீவாவில் உள்ளது.",
+        "en": "WTO came into force on 1 January 1995 and is headquartered in Geneva, Switzerland."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0058",
+      "subj": "geography",
+      "topic": "geography.india",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவின் நிலப்பரப்பில் மிக நீண்ட கடற்கரை கொண்ட மாநிலம் எது?",
+        "en": "Which Indian state has the longest coastline?"
+      },
+      "opts": {
+        "ta": [
+          "தமிழ்நாடு",
+          "ஆந்திரப் பிரதேசம்",
+          "மகாராஷ்டிரா",
+          "குஜராத்"
+        ],
+        "en": [
+          "Tamil Nadu",
+          "Andhra Pradesh",
+          "Maharashtra",
+          "Gujarat"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "குஜராத் மிக நீண்ட கடற்கரையைக் கொண்டுள்ளது (சுமார் 1,214 கி.மீ); ஆந்திரப் பிரதேசம் இரண்டாம் இடத்திலும் உள்ளது.",
+        "en": "Gujarat has the longest coastline among Indian states, followed by Andhra Pradesh."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0059",
+      "subj": "geography",
+      "topic": "geography.rivers",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவின் 'துக்கம்' (Sorrow of Bihar) என அழைக்கப்படும் ஆறு எது?",
+        "en": "Which river is known as the 'Sorrow of Bihar'?"
+      },
+      "opts": {
+        "ta": [
+          "தாமோதர்",
+          "கோசி",
+          "சோன்",
+          "மகாநதி"
+        ],
+        "en": [
+          "Damodar",
+          "Kosi",
+          "Son",
+          "Mahanadi"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "அடிக்கடி பாதை மாறி வெள்ளப்பெருக்கு ஏற்படுத்துவதால் கோசி ஆறு பீகாரின் துக்கம் என அழைக்கப்படுகிறது. தாமோதர் வங்காளத்தின் துக்கம்.",
+        "en": "The Kosi River is called the Sorrow of Bihar for its frequent floods and shifting course; Damodar is the Sorrow of Bengal."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0060",
+      "subj": "geography",
+      "topic": "geography.tn",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டின் மிக உயரமான சிகரம் எது?",
+        "en": "Which is the highest peak in Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "ஆனைமுடி",
+          "தொட்டபெட்டா",
+          "மஹேந்திரகிரி",
+          "சேர்வராயன்"
+        ],
+        "en": [
+          "Anaimudi",
+          "Doddabetta",
+          "Mahendragiri",
+          "Servarayan"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "நீலகிரி மலையில் உள்ள தொட்டபெட்டா (2,637 மீ) தமிழ்நாட்டின் மிக உயரமான சிகரமாகும். ஆனைமுடி (கேரளா) தென்னிந்தியாவின் மிக உயரமான சிகரம்.",
+        "en": "Doddabetta (2,637 m) in the Nilgiris is the highest peak in Tamil Nadu; Anaimudi in Kerala is the highest in South India."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0061",
+      "subj": "geography",
+      "topic": "geography.india",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவையும் இலங்கையையும் பிரிக்கும் நீர்ச்சந்தி எது?",
+        "en": "Which strait separates India and Sri Lanka?"
+      },
+      "opts": {
+        "ta": [
+          "மலாக்கா நீர்ச்சந்தி",
+          "பாக் நீர்ச்சந்தி (Palk Strait)",
+          "ஹார்முஸ் நீர்ச்சந்தி",
+          "பெரிங் நீர்ச்சந்தி"
+        ],
+        "en": [
+          "Strait of Malacca",
+          "Palk Strait",
+          "Strait of Hormuz",
+          "Bering Strait"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "வங்காள விரிகுடாவையும் மன்னார் வளைகுடாவையும் இணைக்கும் பாக் நீர்ச்சந்தி தமிழ்நாட்டையும் இலங்கையையும் பிரிக்கிறது.",
+        "en": "The Palk Strait connects the Bay of Bengal with the Gulf of Mannar and separates Tamil Nadu from Sri Lanka."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0062",
+      "subj": "geography",
+      "topic": "geography.monsoon",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டிற்கு அதிக மழைப்பொழிவைத் தரும் பருவக்காற்று எது?",
+        "en": "Which monsoon brings the maximum rainfall to Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "தென்மேற்குப் பருவக்காற்று",
+          "வடகிழக்குப் பருவக்காற்று",
+          "மேற்கத்திய இடையூறுகள்",
+          "கோடைக்கால மழை"
+        ],
+        "en": [
+          "Southwest Monsoon",
+          "Northeast Monsoon",
+          "Western Disturbances",
+          "Summer Convection"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "அக்டோபர் முதல் டிசம்பர் வரை வீசும் வடகிழக்குப் பருவக்காற்று தமிழ்நாட்டின் ஆண்டு மழையில் சுமார் 48%-ஐ வழங்குகிறது.",
+        "en": "The Northeast Monsoon (Oct-Dec) provides about 48% of Tamil Nadu's annual rainfall."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0063",
+      "subj": "geography",
+      "topic": "geography.resources",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் பழுப்பு நிலக்கரி (Lignite) மிக அதிகமாகக் கிடைக்கும் இடம் எது?",
+        "en": "Where is lignite found in abundance in Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "சேலம்",
+          "நெய்வேலி",
+          "கஞ்சமலை",
+          "தூத்துக்குடி"
+        ],
+        "en": [
+          "Salem",
+          "Neyveli",
+          "Kanjamalai",
+          "Thoothukudi"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "கடலூர் மாவட்டத்தில் உள்ள நெய்வேலி இந்தியாவின் முக்கிய பழுப்பு நிலக்கரிச் சுரங்க மையமாகும்.",
+        "en": "Neyveli in Cuddalore district is a major lignite mining and power generation centre in India."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0064",
+      "subj": "geography",
+      "topic": "geography.tn",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டின் 'நெற்களஞ்சியம்' (Granary of South India) என அழைக்கப்படும் மாவட்டம் எது?",
+        "en": "Which district is famously known as the 'Rice Bowl of Tamil Nadu'?"
+      },
+      "opts": {
+        "ta": [
+          "ஈரோடு",
+          "தஞ்சாவூர்",
+          "சேலம்",
+          "திருநெல்வேலி"
+        ],
+        "en": [
+          "Erode",
+          "Thanjavur",
+          "Salem",
+          "Tirunelveli"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "காவிரி டெல்டா பகுதியில் அமைந்துள்ள தஞ்சாவூர் மாவட்டம் நெல் சாகுபடியில் முதன்மையாக உள்ளதால் 'தமிழ்நாட்டின் நெற்களஞ்சியம்' எனப்படுகிறது.",
+        "en": "Located in the fertile Kaveri Delta, Thanjavur is called the Rice Bowl of Tamil Nadu."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0065",
+      "subj": "geography",
+      "topic": "geography.rivers",
+      "part": "B",
+      "q": {
+        "ta": "மேற்கு நோக்கிப் பாய்ந்து அரபிக்கடலில் கலக்கும் தீபகற்ப இந்திய ஆறுகள் எவை?",
+        "en": "Which pair of peninsular rivers flows westward into the Arabian Sea?"
+      },
+      "opts": {
+        "ta": [
+          "கோதாவரி, கிருஷ்ணா",
+          "காவிரி, மகாநதி",
+          "நர்மதா, தபதி",
+          "பெண்ணாறு, வைகை"
+        ],
+        "en": [
+          "Godavari, Krishna",
+          "Kaveri, Mahanadi",
+          "Narmada, Tapti",
+          "Pennar, Vaigai"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "நர்மதா மற்றும் தபதி ஆறுகள் பிளவுப் பள்ளத்தாக்குகள் வழியாக மேற்கு நோக்கிப் பாய்ந்து அரபிக்கடலில் கலக்கின்றன.",
+        "en": "Narmada and Tapti flow westward through rift valleys and drain into the Arabian Sea."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0066",
+      "subj": "geography",
+      "topic": "geography.tn",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவின் 'மான்செஸ்டர்' என்று அகமதாபாத்தும், 'தென்னிந்தியாவின் மான்செஸ்டர்' என்று எந்த நகரமும் அழைக்கப்படுகின்றன?",
+        "en": "If Ahmedabad is the 'Manchester of India', which city is called the 'Manchester of South India'?"
+      },
+      "opts": {
+        "ta": [
+          "மதுரை",
+          "கோயம்புத்தூர்",
+          "திருப்பூர்",
+          "ஈரோடு"
+        ],
+        "en": [
+          "Madurai",
+          "Coimbatore",
+          "Tiruppur",
+          "Erode"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "நெசவு மற்றும் பருத்தி ஆலைத் தொழில் வளர்ச்சியால் கோயம்புத்தூர் 'தென்னிந்தியாவின் மான்செஸ்டர்' என அழைக்கப்படுகிறது.",
+        "en": "Due to its large textile and cotton mill industry, Coimbatore is known as the Manchester of South India."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "ge-10-0067",
+      "subj": "geography",
+      "topic": "geography.parks",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் உள்ள மன்னார் வளைகுடா உயிர்க்கோளக் காப்பகம் எதற்காகப் புகழ் பெற்றது?",
+        "en": "What is the Gulf of Mannar Biosphere Reserve in Tamil Nadu famous for?"
+      },
+      "opts": {
+        "ta": [
+          "ஆசியச் சிங்கங்கள்",
+          "கடல் வாழ் உயிரினப் பல்லுயிர்மை & பவளப்பாறைகள்",
+          "ஒற்றைக் கொம்புக் காண்டாமிருகம்",
+          "பனிச்சிறுத்தை"
+        ],
+        "en": [
+          "Asiatic Lions",
+          "Marine biodiversity & coral reefs",
+          "One-horned Rhino",
+          "Snow Leopard"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "மன்னார் வளைகுடா உயிர்க்கோளக் காப்பகம் 21 தீவுகளையும், அரிய கடற்பசு (Dugong) மற்றும் பவளப்பாறைகளையும் கொண்டுள்ளது.",
+        "en": "The Gulf of Mannar Biosphere Reserve spans 21 islands and is rich in coral reefs and the endangered Dugong (sea cow)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-10-0072",
+      "subj": "tn",
+      "topic": "tn.social_justice",
+      "part": "B",
+      "q": {
+        "ta": "நீதிக் கட்சி (South Indian Liberal Federation) எந்த ஆண்டு தொடங்கப்பட்டது?",
+        "en": "In which year was the Justice Party (South Indian Liberal Federation) founded?"
+      },
+      "opts": {
+        "ta": [
+          "1912",
+          "1916",
+          "1920",
+          "1925"
+        ],
+        "en": [
+          "1912",
+          "1916",
+          "1920",
+          "1925"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "1916-ல் சி. நடேசனார், டி.எம். நாயர், பி. தியாகராயர் ஆகியோரால் தென்னிந்திய நல உரிமைச் சங்கம் (நீதிக் கட்சி) உருவாக்கப்பட்டது.",
+        "en": "The Justice Party was founded in 1916 by C. Natesan, T.M. Nair, and P. Theagaraya Chetty."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-10-0073",
+      "subj": "tn",
+      "topic": "tn.social_justice",
+      "part": "B",
+      "q": {
+        "ta": "சுயமரியாதை இயக்கத்தை (Self-Respect Movement) 1925-ல் தொடங்கியவர் யார்?",
+        "en": "Who founded the Self-Respect Movement in 1925?"
+      },
+      "opts": {
+        "ta": [
+          "அண்ணாதுரை",
+          "தந்தை பெரியார் ஈ.வெ.ரா.",
+          "ரெட்டைமலை சீனிவாசன்",
+          "ம. சிங்காரவேலர்"
+        ],
+        "en": [
+          "C.N. Annadurai",
+          "Periyar E.V. Ramasamy",
+          "Rettamalai Srinivasan",
+          "M. Singaravelar"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "சாதி வேறுபாடற்ற சமத்துவ சமுதாயத்தை உருவாக்க 1925-ல் தந்தை பெரியார் சுயமரியாதை இயக்கத்தைத் தொடங்கினார்.",
+        "en": "Periyar E.V. Ramasamy launched the Self-Respect Movement in 1925 to promote social equality and rationalism."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-10-0074",
+      "subj": "tn",
+      "topic": "tn.history",
+      "part": "B",
+      "q": {
+        "ta": "மெட்ராஸ் மாநிலத்திற்கு 'தமிழ்நாடு' எனப் பெயர் மாற்றம் செய்யப்பட்ட நாள் எது?",
+        "en": "When was Madras State officially renamed 'Tamil Nadu'?"
+      },
+      "opts": {
+        "ta": [
+          "1956 நவம்பர் 1",
+          "1967 ஜூலை 18",
+          "1969 ஜனவரி 14",
+          "1972 மே 1"
+        ],
+        "en": [
+          "1 November 1956",
+          "18 July 1967",
+          "14 January 1969",
+          "1 May 1972"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "அறிஞர் அண்ணா முதல்வராக இருந்தபோது நிறைவேற்றப்பட்ட தீர்மானத்தின்படி 1969 ஜனவரி 14 அன்று 'தமிழ்நாடு' என்ற பெயர் அதிகாரப்பூர்வமாக நடைமுறைக்கு வந்தது.",
+        "en": "Following the resolution passed under CM C.N. Annadurai, the name 'Tamil Nadu' officially took effect on 14 January 1969."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th History",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-10-0075",
+      "subj": "tn",
+      "topic": "tn.welfare",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் மதிய உணவுத் திட்டத்தை (Mid-day Meal Scheme) விரிவாக அறிமுகப்படுத்திய முதல்வர் யார்?",
+        "en": "Which Chief Minister introduced the wide Mid-day Meal Scheme in Tamil Nadu schools?"
+      },
+      "opts": {
+        "ta": [
+          "கு. காமராஜர்",
+          "எம்.ஜி. ராமச்சந்திரன்",
+          "சி. ராஜகோபாலாச்சாரி",
+          "மு. கருணாநிதி"
+        ],
+        "en": [
+          "K. Kamaraj",
+          "M.G. Ramachandran",
+          "C. Rajagopalachari",
+          "M. Karunanidhi"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "1956-ல் காமராஜர் மதிய உணவுத் திட்டத்தைத் தொடங்கினார். பின்னர் 1982-ல் எம்.ஜி.ஆர் சத்துணவுத் திட்டமாக விரிவுபடுத்தினார்.",
+        "en": "K. Kamaraj introduced the Mid-day Meal Scheme in 1956; M.G. Ramachandran expanded it into the Nutritious Meal Programme in 1982."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-11-0076",
+      "subj": "tn",
+      "topic": "tn.reservation",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் தற்போது நடைமுறையில் உள்ள மொத்த இடஒதுக்கீட்டுச் சதவீதம் என்ன?",
+        "en": "What is the total percentage of reservation currently followed in Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "50%",
+          "60%",
+          "69%",
+          "73%"
+        ],
+        "en": [
+          "50%",
+          "60%",
+          "69%",
+          "73%"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "தமிழ்நாட்டின் 69% இடஒதுக்கீட்டுச் சட்டம் (1994) அரசியலமைப்பின் 9-வது அட்டவணையில் பாதுகாக்கப்பட்டுள்ளது.",
+        "en": "Tamil Nadu's 69% reservation policy (BC, MBC, SC, ST) is protected under the Ninth Schedule of the Constitution (76th Amendment, 1994)."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Political Science",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-10-0077",
+      "subj": "tn",
+      "topic": "tn.welfare",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாடு அரசுப் பணியாளர் தேர்வாணையம் (TNPSC) முன்னோடியாகத் தொடங்கப்பட்ட ஆண்டு எது?",
+        "en": "In which year was the predecessor of TNPSC (Madras Service Commission) established?"
+      },
+      "opts": {
+        "ta": [
+          "1921",
+          "1929",
+          "1935",
+          "1950"
+        ],
+        "en": [
+          "1921",
+          "1929",
+          "1935",
+          "1950"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "இந்தியாவின் முதல் மாநிலப் பணியாளர் தேர்வாணையமான மெட்ராஸ் பணியாளர் தேர்வாணையம் 1929-ல் அமைக்கப்பட்டது.",
+        "en": "The Madras Service Commission, India's first state public service commission, was formed in 1929."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-10-0078",
+      "subj": "tn",
+      "topic": "tn.geography_admin",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் தற்போது உள்ள மொத்த மாவட்டங்களின் எண்ணிக்கை எவ்வளவு?",
+        "en": "How many districts are there currently in Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "32",
+          "36",
+          "38",
+          "40"
+        ],
+        "en": [
+          "32",
+          "36",
+          "38",
+          "40"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "மயிலாடுதுறை மாவட்ட உருவாக்கத்திற்குப் பிறகு (2020) தமிழ்நாட்டில் மொத்தம் 38 மாவட்டங்கள் உள்ளன.",
+        "en": "Since the creation of Mayiladuthurai district in 2020, Tamil Nadu has 38 districts."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Geography",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-11-0079",
+      "subj": "tn",
+      "topic": "tn.economy",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டின் முக்கியத் தகவல் தொழில்நுட்பப் பூங்காவான 'டைடல் பார்க்' (TIDEL Park) சென்னையில் எப்போது தொடங்கப்பட்டது?",
+        "en": "When was TIDEL Park, Chennai's landmark IT park, inaugurated?"
+      },
+      "opts": {
+        "ta": [
+          "1995",
+          "2000",
+          "2004",
+          "2008"
+        ],
+        "en": [
+          "1995",
+          "2000",
+          "2004",
+          "2008"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "தரமணியில் உள்ள டைடல் பார்க் 2000 ஜூலை 4 அன்று தொடங்கப்பட்டு தமிழ்நாட்டின் IT வளர்ச்சிக்கு வித்திட்டது.",
+        "en": "TIDEL Park in Taramani, Chennai was inaugurated on 4 July 2000, spurring Tamil Nadu's IT sector growth."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Economics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-10-0080",
+      "subj": "tn",
+      "topic": "tn.health",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் அரசு மருத்துவக் காப்பீட்டுத் திட்டம் (CMCHIS) முதன்மையாக யாருக்குப் பயன்படுகிறது?",
+        "en": "Who is primarily covered under the Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS) in Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "அரசு ஊழியர்கள் மட்டும்",
+          "ஆண்டு வருமான வரம்புக்கு உட்பட்ட குடும்பங்கள்",
+          "வெளிநாட்டுக் குடிமக்கள்",
+          "தனியார் நிறுவன உரிமையாளர்கள்"
+        ],
+        "en": [
+          "Government employees only",
+          "Eligible low-income families",
+          "Foreign nationals",
+          "Private company owners"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "தமிழ்நாடு முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் (CMCHIS) தகுதியான குறைந்த வருமானக் குடும்பங்களுக்குக் கட்டணமில்லா உயர்தர சிகிச்சை வழங்குகிறது.",
+        "en": "CMCHIS provides cashless tertiary medical care at empanelled hospitals to eligible low-income families in Tamil Nadu."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    },
+    {
+      "id": "tn-10-0081",
+      "subj": "tn",
+      "topic": "tn.schemes",
+      "part": "B",
+      "q": {
+        "ta": "தமிழ்நாட்டில் உள்ளாட்சி அமைப்புகளில் பெண்களுக்கான இடஒதுக்கீடு தற்போது எத்தனை சதவீதம்?",
+        "en": "What is the current percentage of reservation for women in local bodies of Tamil Nadu?"
+      },
+      "opts": {
+        "ta": [
+          "33%",
+          "40%",
+          "50%",
+          "60%"
+        ],
+        "en": [
+          "33%",
+          "40%",
+          "50%",
+          "60%"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "2016-ஆம் ஆண்டு சட்டத் திருத்தத்தின் மூலம் தமிழ்நாட்டில் உள்ளாட்சி அமைப்புகளில் பெண்களுக்கு 50% இடஒதுக்கீடு வழங்கப்படுகிறது.",
+        "en": "Through the 2016 amendment, Tamil Nadu provides 50% reservation for women in urban and rural local bodies."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Civics",
+        "ch": null,
+        "page": null,
+        "zone": "main_text"
+      },
+      "pyq": null,
+      "diff": 1,
+      "verified": "samacheer",
+      "rev": 1
+    }
+  ]
+}
