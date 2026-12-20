@@ -21,6 +21,7 @@
 - **Daily Current Affairs & News Alerts:** Automated daily pipelines deliver verified current affairs and exam notices without requiring an app store update
 
 ## Important URLs
+- Quick Revision Notes & Live Q&A: https://vetri-tnpsc-content.vercel.app/revision.html
 - Privacy Policy: https://vetri-tnpsc-content.vercel.app/privacy-policy.html
 - Account Deletion: https://vetri-tnpsc-content.vercel.app/delete-account.html
 - App-Ads Verification: https://vetri-tnpsc-content.vercel.app/app-ads.txt
