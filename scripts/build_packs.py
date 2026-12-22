@@ -14,7 +14,8 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(r"c:\Moved_From_E\Projects\vetri-tnpsc-content")
+# Relative to this file, so it also works on GitHub (Linux).
+ROOT = Path(__file__).resolve().parent.parent
 BANK_DIR = ROOT / "bank"
 PACKS_DIR = ROOT / "packs"
 MANIFEST_PATH = ROOT / "manifest.json"
@@ -35,6 +36,9 @@ def load_bank() -> list[dict]:
 
 def main() -> None:
     questions = load_bank()
+    if not questions:
+        # Stop before the old packs are deleted.
+        raise SystemExit(f"No questions found in {BANK_DIR}")
     by_subj: dict[str, list[dict]] = defaultdict(list)
     for q in questions:
         by_subj[q["subj"]].append(q)
