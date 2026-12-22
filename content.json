@@ -1,6 +1,6 @@
 {
-  "version": 37,
-  "updated": "2026-12-21",
+  "version": 38,
+  "updated": "2026-12-22",
   "exam": {
     "name": "TNPSC Group 4",
     "date": "2027-01-10"
@@ -6134,6 +6134,844 @@
       ],
       "a": 0,
       "e": "மாநிலத்தில் அரசியலமைப்பு இயந்திரம் செயலிழந்தால் சட்டப்பிரிவு 356-ன் கீழ் குடியரசுத் தலைவர் ஆட்சி விதிக்கப்படும். நீதிபதியின் கருத்து வாய்மொழியானது மட்டுமே."
+    },
+    {
+      "id": "pyq25g4t156",
+      "s": "tn",
+      "t": "PYQ 2025 · சமூக நலத் திட்டங்கள்",
+      "q": "கூற்று [A]: கோவிட்-19 பெருந்தொற்றால் பள்ளி மாணவர்களிடையே ஏற்படும் கற்றல் இடைவெளிகளைக் குறைப்பதை நோக்கமாகக் கொண்டு தமிழ்நாட்டில் \"இல்லம் தேடிக் கல்வி\" திட்டம் செயல்படுத்தப்படுகிறது.\nகாரணம் [R]: இந்தத் திட்டத்தில், தன்னார்வலர்கள் மாணவர்களின் வீடுகளுக்குச் சென்று மாற்றுவழிகள் கொண்ட கல்வியை வழங்குகிறார்கள்.",
+      "o": [
+        "[A] மற்றும் [R] இரண்டும் உண்மை, மற்றும் [R] என்பது [A] க்கு சரியான விளக்கம்",
+        "[A] மற்றும் [R] இரண்டும் உண்மை, ஆனால் [R] என்பது [A] க்கு சரியான விளக்கமில்லை",
+        "[A] உண்மை ஆனால் [R] தவறானது",
+        "[A] தவறானது ஆனால் [R] சரியானது"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 156 – அதிகாரப்பூர்வ இறுதி விடை: [A] மற்றும் [R] இரண்டும் உண்மை, மற்றும் [R] என்பது [A] க்கு சரியான விளக்கம்.",
+      "src": "Group 4 2025 · Q156",
+      "qe": "Assertion [A]: The \"Illam Thedi Kalvi\" scheme in Tamilnadu aims to bridge learning gaps among school students caused by the Covid-19 Pandemic.\nReason [R]: The scheme involves volunteers providing remedial education to students at their homes.",
+      "oe": [
+        "Both [A] and [R] are true and [R] is the correct explanation of [A]",
+        "Both [A] and [R] are true but [R] is not the correct explanation of [A]",
+        "[A] is true but [R] is false",
+        "[A] is false but [R] is true"
+      ]
+    },
+    {
+      "id": "pyq25g4t157",
+      "s": "polity",
+      "t": "PYQ 2025 · அரசியலமைப்பு",
+      "q": "பின்வருவனவற்றுள் மண்டல் கமிஷன் அறிக்கையோடு தொடர்புடைய சரியான கூற்று(க்கள்) எது/யாவை?\n(i) இந்த ஆணையமானது சமூகம், கல்வி மற்றும் பொருளாதாரம் என்ற மூன்று குறிகாட்டிகளை பயன்படுத்தியுள்ளது.\n(ii) சமூக குறிகாட்டியில் ஐந்து அளவுகோல்களும் மற்றும் கல்வி குறிகாட்டியில் இரண்டு அளவுகோல்களும் பயன்படுத்தப் பெற்றன.\n(iii) பொருளாதார குறிகாட்டியில் நான்கு அளவுகோல்கள்; ஆக மொத்தம் 11 அளவுகோல்கள் பயன்படுத்தப்பட்டுள்ளன.",
+      "o": [
+        "(i) மட்டும்",
+        "(i) மற்றும் (iii) மட்டும்",
+        "(i) மற்றும் (ii) மட்டும்",
+        "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 157 – அதிகாரப்பூர்வ இறுதி விடை: (i) மற்றும் (iii) மட்டும்.",
+      "src": "Group 4 2025 · Q157",
+      "qe": "Which of the following statement(s) is/are true about \"The Mandal Commission Report\"?\n(i) The commission used Three indicators i.e. Social, Educational and Economic.\n(ii) In social indicator there were five criteria and educational indicators there were two criteria.\n(iii) In economic indicator there were four criteria. Thus there were 11 criteria used in the Mandal Commission Report.",
+      "oe": [
+        "(i) only",
+        "(i) and (iii) only",
+        "(i) and (ii) only",
+        "(ii) and (iii) only"
+      ]
+    },
+    {
+      "id": "pyq25g4t158",
+      "s": "polity",
+      "t": "PYQ 2025 · இந்தியப் பொருளாதாரம்",
+      "q": "இந்தியாவின் பணவீக்கம் அதிகமாக இருப்பதற்கான காரணம்",
+      "o": [
+        "அதிக தேவை",
+        "டாலருக்கு எதிரான ரூபாய் மதிப்பு குறைவு",
+        "குறைவான உற்பத்தி",
+        "குறைவான பண அளிப்பு"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 158 – அதிகாரப்பூர்வ இறுதி விடை: டாலருக்கு எதிரான ரூபாய் மதிப்பு குறைவு.",
+      "src": "Group 4 2025 · Q158",
+      "qe": "What was the cause for high inflation in India?",
+      "oe": [
+        "High demand",
+        "Weaken rupee against the dollar",
+        "Low production",
+        "Low money supply"
+      ]
+    },
+    {
+      "id": "pyq25g4t159",
+      "s": "polity",
+      "t": "PYQ 2025 · இந்தியப் பொருளாதாரம்",
+      "q": "வறுமை ஒழிப்பு திட்டங்களை கால வரிசைப்படுத்தி எழுதுக.\n1. தேசிய ஊரக வாழ்வாதார திட்டம்\n2. ராஜீவ் ஆவாஸ் யோஜனா\n3. பாரத் நிர்மான் யோஜனா\n4. தேசிய உணவு பாதுகாப்புத் திட்டம்",
+      "o": [
+        "1, 2, 4, 3",
+        "3, 1, 4, 2",
+        "3, 2, 1, 4",
+        "2, 3, 4, 1"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 159 – அதிகாரப்பூர்வ இறுதி விடை: 3, 2, 1, 4.",
+      "src": "Group 4 2025 · Q159",
+      "qe": "Arrange poverty eradication schemes in chronological order.\n1. National Rural Livelihood Mission\n2. Rajiv Awas Yojana\n3. Bharat Nirman Yojana\n4. National Food Security Scheme"
+    },
+    {
+      "id": "pyq25g4t160",
+      "s": "polity",
+      "t": "PYQ 2025 · இந்தியப் பொருளாதாரம்",
+      "q": "பொருந்தாத ஒன்றை தேர்ந்தெடுத்து எழுதுக.\n(1) MFAL – இறுதிநிலை விவசாயி மற்றும் விவசாயக் கூலி தொழிலாளி முன்னேற்றத் திட்டம்\n(2) DPAP – வறட்சியால் பாதிக்கப்பட்ட பகுதிக்கான திட்டம்\n(3) DDP – மாவட்ட வளர்ச்சித் திட்டம்\n(4) HDA – மலைப் பகுதிக்கான முன்னேற்றத் திட்டம்",
+      "o": [
+        "(1) மற்றும் (2)",
+        "(1) மற்றும் (3)",
+        "(3) மற்றும் (4)",
+        "(2) மற்றும் (3)"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 160 – அதிகாரப்பூர்வ இறுதி விடை: (3) மற்றும் (4).",
+      "src": "Group 4 2025 · Q160",
+      "qe": "Which of the following is incorrectly paired?\n(1) MFAL – Marginal Farmers and Agricultural Labourer Development Agency\n(2) DPAP – Drought Prone Area Programme\n(3) DDP – District Development Programme\n(4) HDA – Hills Development Agencies",
+      "oe": [
+        "(1) and (2)",
+        "(1) and (3)",
+        "(3) and (4)",
+        "(2) and (3)"
+      ]
+    },
+    {
+      "id": "pyq25g4t163",
+      "s": "kural",
+      "t": "PYQ 2025 · திருக்குறள்",
+      "q": "கொக்கொக்க கூம்பும் பருவத்து மற்றதன்\nகுத்தொக்க சீர்த்த விடத்து\nஇக்குறட்பாவின் கருத்து\n(1) கொக்கைப் போன்று செயல்படுவது தவறு.\n(2) காலம் கைகூடுவதற்குக் காத்திருக்க வேண்டும்.\n(3) இக்குறள் தெரிந்துதெளிதல் என்னும் அதிகாரத்தில் இடம் பெற்றுள்ளது.\n(4) 'வாடியிருக்குமாம் கொக்கு' என்ற சொல் இக்குறட்பாவிற்குப் பொருத்தமான விளக்கம் தரும்.",
+      "o": [
+        "(1) சரி, (2) தவறு, (3) தவறு, (4) தவறு",
+        "(1) தவறு, (2) சரி, (3) சரி, (4) தவறு",
+        "(1) தவறு, (2) சரி, (3) தவறு, (4) சரி",
+        "(1) சரி, (2) தவறு, (3) சரி, (4) சரி"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 163 – அதிகாரப்பூர்வ இறுதி விடை: (1) தவறு, (2) சரி, (3) தவறு, (4) சரி.",
+      "src": "Group 4 2025 · Q163",
+      "qe": "Kokkokka Koompum Paruvaththu Matradhan\nKuththokka Seerththa Itaththu - Denotes\n(1) To act like a Heron is incorrect.\n(2) You must wait till the Time Ripens.\n(3) This Kural appears in the Chapter titled \"Therinthu Thelithal\".\n(4) \"Vaadiyirukkumaam Kokku\" is the phrase best suited to this Thirukkural.",
+      "oe": [
+        "(1) Right, (2) Wrong, (3) Wrong, (4) Wrong",
+        "(1) Wrong, (2) Right, (3) Right, (4) Wrong",
+        "(1) Wrong, (2) Right, (3) Wrong, (4) Right",
+        "(1) Right, (2) Wrong, (3) Right, (4) Right"
+      ]
+    },
+    {
+      "id": "pyq25g4t164",
+      "s": "kural",
+      "t": "PYQ 2025 · திருக்குறள்",
+      "q": "\"மனத்தொடு வாய்மை மொழியின் தவத்தொடு\nதானஞ்செய் வாரின் தலை\"\nகூற்று 1: வாய்மை பேசுபவர்கள் தானம், தவம் செய்பவர்களை விட சிறந்தவர்கள்.\nகூற்று 2: வாய்மையே பேசினாலும் தானம், தவம் செய்பவரே சிறந்தவர்.",
+      "o": [
+        "கூற்று 1 – சரி",
+        "கூற்று 2 – சரி",
+        "கூற்று 1, 2 – சரி",
+        "கூற்று 1, 2 – தவறு"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 164 – அதிகாரப்பூர்வ இறுதி விடை: கூற்று 1 – சரி.",
+      "src": "Group 4 2025 · Q164",
+      "qe": "\"Manaththodu vaiymai mozhiyin thavaththodu\nThaananj Seiyvaarin Thalai\"\nStatement 1: Those who speak the TRUTH are always more superior than those who practice charity or penance.\nStatement 2: Those who practice charity and penance are far better than who speak the TRUTH.",
+      "oe": [
+        "Statement 1 – Correct",
+        "Statement 2 – Correct",
+        "Statement 1 and 2 – Correct",
+        "Statement 1 and 2 – Incorrect"
+      ]
+    },
+    {
+      "id": "pyq25g4t165",
+      "s": "history",
+      "t": "PYQ 2025 · சமூக சீர்திருத்தம்",
+      "q": "பொருத்துக.\n(a) அயோத்திதாசப் பண்டிதர்\n(b) இராமலிங்க அடிகள்\n(c) ஜோதிபா பூலே\n(d) சையது அகமது கான்\n1. தத்கிப்-ஒல்-அக்லுக்\n2. குலாம்கிரி\n3. திருவருட்பா\n4. ஒரு பைசாத் தமிழன்",
+      "o": [
+        "a-1, b-2, c-3, d-4",
+        "a-4, b-3, c-2, d-1",
+        "a-4, b-3, c-1, d-2",
+        "a-1, b-2, c-4, d-3"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 165 – அதிகாரப்பூர்வ இறுதி விடை: a-4, b-3, c-2, d-1.",
+      "src": "Group 4 2025 · Q165",
+      "qe": "Match the following.\n(a) Iyotheethass Pandithar\n(b) Ramalinga Adigal\n(c) Jotiba Phule\n(d) Syed Ahmed Khan\n1. Tahdhip-ul-Akhluq\n2. Gulamgiri\n3. Thiruvarutpa\n4. Oru Paisa Tamilan"
+    },
+    {
+      "id": "pyq25g4t166",
+      "s": "history",
+      "t": "PYQ 2025 · நீதிக்கட்சி",
+      "q": "கூற்று [A]: தென்னிந்திய பிரபலங்கள் (South Indian Celebrities) என்ற நூலின் ஆசிரியர் K.M. பாலசுப்பிரமணியன், டாக்டர். சி. நடேச முதலியாரை மகாத்மா காந்தியுடன் ஒப்பிட்டு எழுதினார்.\nகாரணம் [R]: நீதிக்கட்சியின் இதயமாகத் திகழ்ந்த நடேச முதலியார் அன்புக்கும், பண்புக்கும், பொறையுடைமைக்கும், சமரச மனப்பான்மைக்கும் எடுத்துக்காட்டாக விளங்கினார்.",
+      "o": [
+        "கூற்று [A] சரி ஆனால் காரணம் [R] தவறு",
+        "கூற்று [A], காரணம் [R] இரண்டும் சரி மேலும் காரணம் [R] கூற்று [A] ன் சரியான விளக்கம் ஆகும்",
+        "கூற்று [A] தவறு காரணம் [R] சரி",
+        "கூற்று [A] காரணம் [R] இரண்டும் சரி, ஆனால் காரணம் [R] கூற்று [A] வை விளக்கவில்லை"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 166 – அதிகாரப்பூர்வ இறுதி விடை: கூற்று [A], காரணம் [R] இரண்டும் சரி மேலும் காரணம் [R] கூற்று [A] ன் சரியான விளக்கம் ஆகும்.",
+      "src": "Group 4 2025 · Q166",
+      "qe": "Assertion [A]: K.M. Balasubramanian, author of South Indian Celebrities compared Dr. C. Natesa Mudaliyar to Mahathma Gandhi.\nReason [R]: He was the epitome of love, character, tolerance, compromise and he was the heart of Justice Party.",
+      "oe": [
+        "[A] is true but [R] is false",
+        "Both [A] and [R] are true and [R] is the correct explanation of [A]",
+        "[A] is false [R] is true",
+        "Both [A] and [R] are true but [R] is not the correct explanation of [A]"
+      ]
+    },
+    {
+      "id": "pyq25g4t167",
+      "s": "history",
+      "t": "PYQ 2025 · சமூக சீர்திருத்தம்",
+      "q": "இராமலிங்க அடிகளாரைப் பற்றிய எந்தக் கருத்து சரியானது?\n(i) இசைக் கருவிகள் தவிர்த்து மனம் ஒன்றிடல் வேண்டும் என்றார்.\n(ii) விவசாயிகளுக்காக இரவு நேரப் பள்ளியைத் தொடங்கினார்.\n(iii) மனிதத் தொண்டாற்றல் மூலம் வாழ்வில் முழுப் பயனைப் பெற்று இறையோடு ஒன்ற வேண்டும் என்றார்.",
+      "o": [
+        "(i) மட்டும்",
+        "(i) மற்றும் (iii) மட்டும்",
+        "(i) மற்றும் (ii) மட்டும்",
+        "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 167 – அதிகாரப்பூர்வ இறுதி விடை: (i) மற்றும் (iii) மட்டும்.",
+      "src": "Group 4 2025 · Q167",
+      "qe": "Which of the following statements are true about Ramalinga Adigal?\n(i) He said that apart from musical Instruments the mind should unite.\n(ii) He started night schools for farmers.\n(iii) He said that through human charity one should get full benefit in life and be one with God.",
+      "oe": [
+        "(i) only",
+        "(i) and (iii) only",
+        "(i) and (ii) only",
+        "(ii) and (iii) only"
+      ]
+    },
+    {
+      "id": "pyq25g4t168",
+      "s": "history",
+      "t": "PYQ 2025 · சமூக சீர்திருத்தம்",
+      "q": "கூற்று [A]: 1930-ல் சென்னை சட்டமன்றத்தில் முத்துலட்சுமி அம்மையார் சென்னை மாகாணத்தில் இந்து கோவில்களுக்குப் பெண்கள் \"அர்ப்பணிக்கப்படுவதை தடுப்பது\" எனும் மசோதாவை அறிமுகப்படுத்தினார்.\nகாரணம் [R]: பின்னர் தேவதாசி ஒழிப்புச் சட்டமாக மாறிய இம்மசோதா \"பொட்டுக் கட்டும் சடங்கு\" நடத்துவது சட்டத்திற்குப் புறம்பானது என அறிவித்தது.",
+      "o": [
+        "[A] சரி ஆனால் [R] தவறு",
+        "[A] தவறு ஆனால் [R] சரி",
+        "[A] மற்றும் [R] சரி மேலும் [R], [A] யின் சரியான விளக்கம்",
+        "[A] மற்றும் [R] சரி ஆனால் [R], [A] யின் சரியான விளக்கமல்ல"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 168 – அதிகாரப்பூர்வ இறுதி விடை: [A] மற்றும் [R] சரி மேலும் [R], [A] யின் சரியான விளக்கம்.",
+      "src": "Group 4 2025 · Q168",
+      "qe": "Assertion [A]: In 1930 Muthulakshmi Ammaiyar introduced in the Madras Legislative Council a Bill on the prevention of the dedication of woman of Hindu temples in the 'Presidency of Madras'.\nReason [R]: The Bill which later became the Devadasi Abolition Act, declared the \"Pottukattu Ceremony\" Illegal.",
+      "oe": [
+        "[A] is true but [R] is false",
+        "[A] is false but [R] is true",
+        "Both [A] and [R] are true and [R] is the correct explanation of [A]",
+        "Both [A] and [R] are true but [R] is not the correct explanation of [A]"
+      ]
+    },
+    {
+      "id": "pyq25g4t169",
+      "s": "history",
+      "t": "PYQ 2025 · விடுதலைப் போராட்டம்",
+      "q": "கூற்று [A]: சென்னையில் இராஜாஜி தலைமையில் சைமன் புறக்கணிப்புப் போராட்டத்தை நடத்த முடிவு செய்யப்பட்டது.\nகாரணம் [R]: சைமன் குழுவில் உறுப்பினர் அனைவரும் வெள்ளையரே, அதாவது குழுவில் இந்தியரே இல்லை.",
+      "o": [
+        "[A] சரி, [R] தவறு",
+        "[A] மற்றும் [R] இரண்டும் சரி, மேலும் [R], [A] -ன் சரியான விளக்கம் ஆகும்",
+        "[A] தவறு, [R] சரி",
+        "[A] மற்றும் [R] இரண்டும் சரி, மேலும் [R], [A] -ன் சரியான விளக்கமல்ல"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 169 – அதிகாரப்பூர்வ இறுதி விடை: [A] தவறு, [R] சரி.",
+      "src": "Group 4 2025 · Q169",
+      "qe": "Assertion [A]: Under the leadership of Rajaji, Congress decided to boycott Simon Commission in Chennai.\nReason [R]: The Simon Commission had only Whitemen as members that is no Indians.",
+      "oe": [
+        "[A] is true, [R] is false",
+        "Both [A] and [R] are true, and [R] is the correct explanation of [A]",
+        "[A] is false, [R] is true",
+        "Both [A] and [R] are true, and [R] is not the correct explanation of [A]"
+      ]
+    },
+    {
+      "id": "pyq25g4t170",
+      "s": "tamil",
+      "t": "PYQ 2025 · இலக்கியம்",
+      "q": "கீழ்கண்ட நூல்களை ஆசிரியர்களோடு பொருத்தவும்.\n(a) வெற்றிவேற்கை\n(b) நன்னெறி\n(c) நீதிநெறி விளக்கம்\n(d) நல்வழி\n1. ஔவையார்\n2. குமரகுருபரர்\n3. அதிவீரராம பாண்டியர்\n4. துறைமங்கலம் சிவப்பிரகாசர்",
+      "o": [
+        "a-1, b-3, c-4, d-2",
+        "a-1, b-4, c-2, d-3",
+        "a-3, b-4, c-2, d-1",
+        "a-3, b-4, c-1, d-2"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 170 – அதிகாரப்பூர்வ இறுதி விடை: a-3, b-4, c-2, d-1.",
+      "src": "Group 4 2025 · Q170",
+      "qe": "Match the Works/Books with the author's:\n(a) Vetriverkai\n(b) Nanneri\n(c) Neethinerivilakam\n(d) Nalvazhi\n1. Avaiyar\n2. Kumara Kurubarar\n3. Athiveerarama Pandiyar\n4. Duraimangalam Sivaprakasar"
+    },
+    {
+      "id": "pyq25g4t171",
+      "s": "history",
+      "t": "PYQ 2025 · தொல்லியல்",
+      "q": "பின்வருவனவற்றுள் அகழ்வாராய்ச்சி நடைபெற்ற ஊர்களை அவ்வூர் அமைந்துள்ள மாவட்டத்துடன் பொருத்திக் காட்டுக.\n(a) அழகன்குளம்\n(b) வசவசமுத்திரம்\n(c) கொடுமணல்\n(d) கீழடி\n1. சிவகங்கை\n2. ஈரோடு\n3. காஞ்சிபுரம்\n4. இராமநாதபுரம்",
+      "o": [
+        "a-1, b-4, c-3, d-2",
+        "a-4, b-2, c-3, d-1",
+        "a-3, b-1, c-2, d-4",
+        "a-4, b-3, c-2, d-1"
+      ],
+      "a": 3,
+      "e": "TNPSC Group 4 (2025) வினா 171 – அதிகாரப்பூர்வ இறுதி விடை: a-4, b-3, c-2, d-1.",
+      "src": "Group 4 2025 · Q171",
+      "qe": "Match correctly the Excavated places with their corresponding Districts.\n(a) Azhagankulam\n(b) Vasavasamudram\n(c) Kodumanal\n(d) Keezhadi\n1. Sivagangai\n2. Erode\n3. Kanchipuram\n4. Ramanathapuram"
+    },
+    {
+      "id": "pyq25g4t172",
+      "s": "science",
+      "t": "PYQ 2025 · உயிரியல்",
+      "q": "கீழ்க்காணும் நோய்களும் (Column I) அதனால் ஏற்படும் பாதிப்புகளையும் (Column II) பொருத்துக:\n(a) டெங்கு\n(b) இளம்பிள்ளை வாதம்\n(c) தட்டம்மை\n(d) சின்னம்மை\n1. குடல், மூளை\n2. தோல், இரத்தம்\n3. சுவாசப்பாதை, நரம்பு மண்டலம்\n4. தோல், சுவாசப்பாதை",
+      "o": [
+        "a-2, b-1, c-4, d-3",
+        "a-2, b-1, c-3, d-4",
+        "a-2, b-4, c-3, d-1",
+        "a-1, b-3, c-2, d-4"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 172 – அதிகாரப்பூர்வ இறுதி விடை: a-2, b-1, c-4, d-3.",
+      "src": "Group 4 2025 · Q172",
+      "qe": "Match the diseases in Column I with the site of infectious in Column II:\n(a) Dengue\n(b) Polio myelitis\n(c) Measels\n(d) Chicken Pox\n1. Intestine, Brain\n2. Skin and Blood\n3. Respiratory tract and Nervous system\n4. Skin and Respiratory tract"
+    },
+    {
+      "id": "pyq25g4t173",
+      "s": "science",
+      "t": "PYQ 2025 · இயற்பியல்",
+      "q": "கூற்று [A]: கோபால்ட்–60 புற்றுநோய் சிகிச்சையில் பயன்படுகிறது.\nகாரணம் [R]: கோபால்ட்–60 காமா-கதிர்களின் மூலமாக செயல்பட்டு புற்றுநோய் செல்களை அழிக்க வல்லது.",
+      "o": [
+        "[A] மற்றும் [R] சரி மேலும் [R] என்பது [A] க்கான சரியான விளக்கம்",
+        "[A] மற்றும் [R] சரி ஆனால் [R] என்பது [A] க்கான சரியான விளக்கம் இல்லை",
+        "[A] சரி ஆனால் [R] தவறு",
+        "[A] மற்றும் [R] இரண்டும் தவறு"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 173 – அதிகாரப்பூர்வ இறுதி விடை: [A] மற்றும் [R] சரி மேலும் [R] என்பது [A] க்கான சரியான விளக்கம்.",
+      "src": "Group 4 2025 · Q173",
+      "qe": "Assertion [A]: Cobalt-60 is useful in Cancer therapy.\nReason [R]: Cobalt-60 is source of γ - radiations capable of killing cancerous cells.",
+      "oe": [
+        "Both [A] and [R] are correct and the [R] is a correct explanation of the [A]",
+        "Both [A] and [R] are correct but the [R] is not a correct explanation of the [A]",
+        "[A] is correct but [R] is incorrect",
+        "Both [A] and [R] are incorrect"
+      ]
+    },
+    {
+      "id": "pyq25g4t174",
+      "s": "tn",
+      "t": "PYQ 2025 · சமூக நலத் திட்டங்கள்",
+      "q": "தமிழ்நாட்டில், விடியல் பயணம் திட்டம் எப்போது அறிமுகப்படுத்தப்பட்டது?",
+      "o": [
+        "மே, 2021",
+        "டிசம்பர், 2021",
+        "மார்ச், 2022",
+        "அக்டோபர், 2021"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 174 – அதிகாரப்பூர்வ இறுதி விடை: மே, 2021.",
+      "src": "Group 4 2025 · Q174",
+      "qe": "In Tamil Nadu, Vidiyal Payanam Scheme introduced in the month of",
+      "oe": [
+        "May, 2021",
+        "December, 2021",
+        "March, 2022",
+        "October, 2021"
+      ]
+    },
+    {
+      "id": "pyq25g4t175",
+      "s": "geography",
+      "t": "PYQ 2025 · மக்கள் தொகை",
+      "q": "கூற்று [A]: காலநிலை, நிலத்தோற்றம், மண் மற்றும் இயற்கை வளங்கள் போன்றவை மக்கள் தொகைப் பரவலைக் கட்டுப்படுத்துகின்றன.\nகாரணம் [R]: பிறப்பு, இறப்பு விகிதங்கள் மக்கள் தொகைப் பரவலை பாதிக்கவில்லை.",
+      "o": [
+        "[A] சரி, ஆனால் [R] தவறு",
+        "[A] தவறு, ஆனால் [R] சரி",
+        "[A] மற்றும் [R] இரண்டும் சரி, மற்றும் [R] என்பது [A] க்கான சரியான விளக்கம்",
+        "[A] மற்றும் [R] இரண்டும் சரி, ஆனால் [R] என்பது [A] யின் சரியான விளக்கம் இல்லை"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 175 – அதிகாரப்பூர்வ இறுதி விடை: [A] சரி, ஆனால் [R] தவறு.",
+      "src": "Group 4 2025 · Q175",
+      "qe": "Assertion [A]: Climate, Relief, Soil and Natural resources are influencing the distribution of population.\nReason [R]: Birth and death rate does not affect the distribution of population.",
+      "oe": [
+        "[A] is true, but [R] is false",
+        "[A] is false, but [R] is true",
+        "Both [A] and [R] are true, and [R] is the correct explanation of [A]",
+        "Both [A] and [R] are true, but [R] is not the correct explanation of [A]"
+      ]
+    },
+    {
+      "id": "pyq25g4t176",
+      "s": "geography",
+      "t": "PYQ 2025 · வேளாண்மை",
+      "q": "கீழ்கண்டவற்றை பொருத்துக (இடப்பெயர்வு வேளாண்மை – பகுதி):\n(a) லடாங்\n(b) மில்பா\n(c) ரோக்கா\n(d) ரே\n1. மலேசியா\n2. வியட்நாம்\n3. பிரேசில்\n4. மெக்ஸிகோ",
+      "o": [
+        "a-1, b-4, c-3, d-2",
+        "a-3, b-4, c-1, d-2",
+        "a-4, b-2, c-3, d-1",
+        "a-2, b-3, c-4, d-1"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 176 – அதிகாரப்பூர்வ இறுதி விடை: a-1, b-4, c-3, d-2.",
+      "src": "Group 4 2025 · Q176",
+      "qe": "Match the following (Shifting cultivation – Region):\n(a) Ladang\n(b) Milpa\n(c) Roca\n(d) Ray\n1. Malaysia\n2. Vietnam\n3. Brazil\n4. Mexico"
+    },
+    {
+      "id": "pyq25g4t177",
+      "s": "history",
+      "t": "PYQ 2025 · நூல்களும் ஆசிரியர்களும்",
+      "q": "கீழ்க்கண்டவற்றைப் பொருத்துக (ஆசிரியர் – நூல்).\n(a) அமோகவர்ஷர்\n(b) ஜீனசேனர்\n(c) குணபத்ரர்\n(d) பாணர்\n1. மகாபுராணம்\n2. கவிராஜமார்க்கம்\n3. காதம்பரி\n4. ஆதிபுராணம்",
+      "o": [
+        "a-2, b-4, c-3, d-1",
+        "a-2, b-4, c-1, d-3",
+        "a-2, b-3, c-4, d-1",
+        "a-2, b-3, c-1, d-4"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 177 – அதிகாரப்பூர்வ இறுதி விடை: a-2, b-4, c-1, d-3.",
+      "src": "Group 4 2025 · Q177",
+      "qe": "Match the following (Author – Work):\n(a) Amoghavarsha\n(b) Jinasena\n(c) Gunabhadra\n(d) Bana\n1. Mahapurana\n2. Kavirajamarga\n3. Kadambari\n4. Adipurana"
+    },
+    {
+      "id": "pyq25g4t178",
+      "s": "history",
+      "t": "PYQ 2025 · விடுதலைப் போராட்டம்",
+      "q": "கீழ்க்கண்ட கூற்றுகளில் வேலுநாச்சியார் பற்றி எது/எவை சரியானவை?\n(i) வேலுநாச்சியார் சிவகங்கை அரசரான செல்லமுத்து சேதுபதியின் மகள் ஆவார்.\n(ii) வேலுநாச்சியாரின் கணவர் நவாபின் படைகளால் கொல்லப்பட்டதால் ஆங்கிலேயரைத் தாக்கும் நோக்கத்துடன் கோபால் நாயக்கர், ஹைதர் அலி ஆகியோருடன் கூட்டணி அமைத்தார்.\n(iii) வேலுநாச்சியார் நோயுற்று 1790-இல் இறந்தார்.",
+      "o": [
+        "(ii) மட்டும்",
+        "(i) மற்றும் (iii)",
+        "(i) மற்றும் (ii)",
+        "(ii) மற்றும் (iii)"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 178 – அதிகாரப்பூர்வ இறுதி விடை: (ii) மட்டும்.",
+      "src": "Group 4 2025 · Q178",
+      "qe": "Which of the following statements are true about Velu Nachiyar?\n(i) Velu Nachiyar was the daughter of Chellamuthu Sethupathi, King of Sivagangai.\n(ii) Velu Nachiyar's husband was assassinated by the Nawab Army and to attack the Nawab and British, she joined with Gopal Naicker and Hyder Ali.\n(iii) In 1790, she died due to illness.",
+      "oe": [
+        "(ii) only",
+        "(i) and (iii)",
+        "(i) and (ii)",
+        "(ii) and (iii)"
+      ]
+    },
+    {
+      "id": "pyq25g4t179",
+      "s": "history",
+      "t": "PYQ 2025 · விடுதலைப் போராட்டம்",
+      "q": "கீழ்கண்டவற்றில் காந்தி-இர்வின் ஒப்பந்தத்தில் ஏற்றுக்கொள்ளப்பட்ட அம்சங்கள் எவை?\n(i) உப்பை சுய பயன்பாட்டுக்கு உற்பத்தி செய்ய அனுமதிப்பது.\n(ii) வன்முறையில் ஈடுபடாத அரசியல் கைதிகளை தொடர்ந்து சிறையில் வைப்பது.\n(iii) அந்நியத் துணிகளை விற்கும் கடைகளின் முன் ஆர்ப்பாட்டங்களை நடத்த அனுமதிப்பது.\n(iv) பகத்சிங் மற்றும் அவரது தோழர்களுக்கு விதிக்கப்பட்ட மரண தண்டனையைக் குறைப்பது.",
+      "o": [
+        "(i) மற்றும் (ii) மட்டும்",
+        "(i) மற்றும் (iii) மட்டும்",
+        "(ii) மற்றும் (iii) மட்டும்",
+        "(ii) மற்றும் (iv) மட்டும்"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 179 – அதிகாரப்பூர்வ இறுதி விடை: (i) மற்றும் (iii) மட்டும்.",
+      "src": "Group 4 2025 · Q179",
+      "qe": "Which of the following points were accepted in Gandhi-Irwin Pact?\n(i) People allowed to make salt for their consumption.\n(ii) Not releasing the political prisoners who had not indulged in violence.\n(iii) Permitted picketing of foreign cloth shops.\n(iv) Reduced the death sentence of Bhagat Singh and his Comrades.",
+      "oe": [
+        "(i) and (ii) only",
+        "(i) and (iii) only",
+        "(ii) and (iii) only",
+        "(ii) and (iv) only"
+      ]
+    },
+    {
+      "id": "pyq25g4t180",
+      "s": "history",
+      "t": "PYQ 2025 · விடுதலைப் போராட்டம்",
+      "q": "பின்வருவனவற்றுள் எவை சரியானவை?\n(1) மதுரையில் ஹார்வி மில் தொழிலாளர்கள் 1918-இல் வேலை நிறுத்தத்தில் ஈடுபட்டனர்.\n(2) மதுரை ஹார்வி மில் தொழிற்சங்கத் தலைவராக பி.பி. வாடியா இருந்தார்.\n(3) டாக்டர். பி. வரதராசுலு அவர்களின் தொழிலாளர் ஆதரவு பேச்சு அரசாங்கத்தின் கண்களைத் திறக்கக் காரணமாயிற்று.\n(4) டாக்டர். பி. வரதராசுலு \"பிரபஞ்ச மித்திரன்\" என்ற பத்திரிக்கையை நடத்தினார்.",
+      "o": [
+        "(1) மட்டும்",
+        "(2) மட்டும்",
+        "(1), (3) மற்றும் (4) மட்டும்",
+        "(1), (2) மற்றும் (3) மட்டும்"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 180 – அதிகாரப்பூர்வ இறுதி விடை: (1), (3) மற்றும் (4) மட்டும்.",
+      "src": "Group 4 2025 · Q180",
+      "qe": "Consider the following statements and identify the correct answer:\n(1) In 1918, Madurai Harvi Mill labours strike happened.\n(2) B.B. Wadhiya was the labour union leader of Madurai Harvi Mill.\n(3) Dr. P. Varadharajulu's speech was an eye opener to the government.\n(4) Dr. P. Varadharajulu was the Author of \"Prabanja Mitran\" Magazine.",
+      "oe": [
+        "(1) only",
+        "(2) only",
+        "(1), (3) and (4) only",
+        "(1), (2) and (3) only"
+      ]
+    },
+    {
+      "id": "pyq25g4t181",
+      "s": "history",
+      "t": "PYQ 2025 · விடுதலைப் போராட்டம்",
+      "q": "சுபாஷ் சந்திர போஸைப் பற்றி பின்வரும் கூற்றுகளில் தவறானது:\n(i) சுபாஷ் சந்திர போஸ் ஜனவரி 23, 1897 அன்று மேற்கு வங்காளத்தின் கல்கத்தாவில் பிறந்தார்.\n(ii) இந்திய அரசு அவரது பிறந்த நாளான ஜனவரி 23 ஆம் தேதியை \"தைரிய நாள்\" என்று அறிவித்துள்ளது.\n(iii) சுபாஷ் சந்திர போஸின் பாரம்பரியத்தை போற்றும் வகையில் ஜனவரி 23 ஆம் தேதி தேசிய விடுமுறை நாளாகும்.",
+      "o": [
+        "(iii) மட்டும்",
+        "(i) மற்றும் (ii) மட்டும்",
+        "(ii) மற்றும் (iii) மட்டும்",
+        "(i) மற்றும் (iii) மட்டும்"
+      ],
+      "a": 3,
+      "e": "TNPSC Group 4 (2025) வினா 181 – அதிகாரப்பூர்வ இறுதி விடை: (i) மற்றும் (iii) மட்டும்.",
+      "src": "Group 4 2025 · Q181",
+      "qe": "False statements about Subhas Chandra Bose are:\n(i) Subhas Chandra Bose was born on 23rd January 1897, in Calcutta, West Bengal.\n(ii) The Government of India has declared his birthday, 23rd January as \"Parakram Diwas\".\n(iii) To honour of Subhas Chandra Bose's legacy, 23rd January is a National holiday.",
+      "oe": [
+        "(iii) only",
+        "(i) and (ii) only",
+        "(ii) and (iii) only",
+        "(i) and (iii) only"
+      ]
+    },
+    {
+      "id": "pyq25g4t182",
+      "s": "polity",
+      "t": "PYQ 2025 · குடியரசுத் தலைவர்",
+      "q": "குடியரசு தின விழாவிற்கு தலைமை வகித்தக் குடியரசுத் தலைவரையும் அவருடன் சிறப்பு விருந்தினராகக் கலந்து கொண்ட விருந்தினரையும் பொருத்திக் காட்டுக.\n(a) திரௌபதி முர்மு\n(b) ஏ.பி.ஜே. அப்துல்கலாம்\n(c) பிரணாப் முகர்ஜி\n(d) ராம் நாத் கோவிந்த்\n1. சிரில் ராமபோசா\n2. பிரபோவா சுபியாண்டோ\n3. விளாடிமிர் புடின்\n4. பராக் ஒபாமா",
+      "o": [
+        "a-1, b-4, c-3, d-2",
+        "a-2, b-3, c-4, d-1",
+        "a-3, b-4, c-1, d-2",
+        "a-4, b-2, c-3, d-1"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 182 – அதிகாரப்பூர்வ இறுதி விடை: a-2, b-3, c-4, d-1.",
+      "src": "Group 4 2025 · Q182",
+      "qe": "Match the Presidents listed below with the distinguished guests who attended the Republic Day celebrations held under their leadership.\n(a) Droupadi Murmu\n(b) A.P.J. Abdul Kalam\n(c) Pranab Mukherjee\n(d) Ram Nath Kovind\n1. Cyril Ramaphosa\n2. Prabowo Subianto\n3. Vladimir Putin\n4. Barack Obama"
+    },
+    {
+      "id": "pyq25g4t183",
+      "s": "tn",
+      "t": "PYQ 2025 · தமிழ்நாடு அரசு",
+      "q": "தமிழ்நாடு ஊழல் தடுப்பு மற்றும் கண்காணிப்புத் துறை இயக்குனரகத்தின் இலவச அழைப்பு எண்",
+      "o": [
+        "1068 மற்றும் 1969",
+        "1064 மற்றும் 1965",
+        "1062 மற்றும் 1963",
+        "1066 மற்றும் 1967"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 183 – அதிகாரப்பூர்வ இறுதி விடை: 1064 மற்றும் 1965.",
+      "src": "Group 4 2025 · Q183",
+      "qe": "Directorate of Vigilance and Anti-corruption Tamil Nadu Toll free No. is:",
+      "oe": [
+        "1068 and 1969",
+        "1064 and 1965",
+        "1062 and 1963",
+        "1066 and 1967"
+      ]
+    },
+    {
+      "id": "pyq25g4t184",
+      "s": "polity",
+      "t": "PYQ 2025 · தேர்தல்",
+      "q": "தேர்தல் பற்றிய சரியான கூற்றுகளைக் கண்டறிக.\n(i) 2003ல் எல்லா மாநில தேர்தலில் வாக்குப் பதிவு இயந்திரம் பயன்படுத்தப்பட்டது.\n(ii) மக்களவைத் தேர்தல் 2004ல் வாக்குப் பதிவு இயந்திரம் மட்டும் பயன்படுத்தப்படும் என்றும் வரலாற்று முடிவை எடுத்துள்ளது ஆணையம்.\n(iii) இரண்டு மில்லியன் வாக்குப் பதிவு இயந்திரம் இந்தத் தேர்தலில் பயன்படுத்தப்பட்டது.",
+      "o": [
+        "(i) மட்டும்",
+        "(i) மற்றும் (iii) மட்டும்",
+        "(i) மற்றும் (ii) மட்டும்",
+        "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 184 – அதிகாரப்பூர்வ இறுதி விடை: (i) மற்றும் (ii) மட்டும்.",
+      "src": "Group 4 2025 · Q184",
+      "qe": "Find out the correct statements on election\n(i) In all the states elections EVMS were used in 2003.\n(ii) The commission took a historic decision to use only EVMS for the Lok Sabha election in 2004.\n(iii) Two million EVMS were used in this elections.",
+      "oe": [
+        "(i) only",
+        "(i) and (iii) only",
+        "(i) and (ii) only",
+        "(ii) and (iii) only"
+      ]
+    },
+    {
+      "id": "pyq25g4t185",
+      "s": "polity",
+      "t": "PYQ 2025 · பஞ்சாயத்து ராஜ்",
+      "q": "சரியானவற்றோடு பொருத்துக (குழுக்கள் – தலைவர்):\n(1) பஞ்சாயத்து ராஜ் தேர்தல் குழு – K. சந்தானம்\n(2) பஞ்சாயத்து ராஜ் பகுப்பாய்வு மற்றும் புள்ளியல் குழு – G. ராமச்சந்திரன்\n(3) பஞ்சாயத்து ராஜ் பயிற்சி குழு – V.K. ராவ்\n(4) பஞ்சாயத்து ராஜ் நிர்வாகக் குழு – V. ஈஸ்வரன்",
+      "o": [
+        "(1) மற்றும் (3) மட்டும் சரி",
+        "(1) மற்றும் (4) மட்டும் சரி",
+        "(2) மற்றும் (3) மட்டும் சரி",
+        "(3) மற்றும் (4) மட்டும் சரி"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 185 – அதிகாரப்பூர்வ இறுதி விடை: (1) மற்றும் (4) மட்டும் சரி.",
+      "src": "Group 4 2025 · Q185",
+      "qe": "Choose the right matches (Committees – Chairman):\n(1) Committee on Panchayat Raj Election – K. Shanthanam\n(2) Committee on Rationalisation of Panchayat statistics – G. Ramachandran\n(3) Committee on Panchayat Raj Training centres – V.K. Rao\n(4) Study team on Panchayat Raj Administration – V. Iswaran",
+      "oe": [
+        "(1) and (3) are correct",
+        "(1) and (4) are correct",
+        "(2) and (3) are correct",
+        "(3) and (4) are correct"
+      ]
+    },
+    {
+      "id": "pyq25g4t186",
+      "s": "polity",
+      "t": "PYQ 2025 · அரசியலமைப்பு",
+      "q": "அரசு வழிகாட்டும் நெறிமுறைகள் மீதான சரியான கூற்றானது.\n(i) அரசு வழிகாட்டும் நெறிமுறைகள் உறுப்பு 36 முதல் 51 வரை அரசமைப்பில் கொடுக்கப்பட்டுள்ளது.\n(ii) அரசமைப்பை உருவாக்கியவர்கள் இந்த சிந்தனையை ஸ்பானிஷ் அரசமைப்பிடம் பெற்றனர்.\n(iii) அரசு வழிகாட்டும் நெறிமுறைகள் என்பது அரசமைப்பின் ஆன்மாவாகும்.",
+      "o": [
+        "(i) மட்டும்",
+        "(i) மற்றும் (iii) மட்டும்",
+        "(i) மற்றும் (ii) மட்டும்",
+        "(ii) மற்றும் (iii) மட்டும்"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 186 – அதிகாரப்பூர்வ இறுதி விடை: (i) மட்டும்.",
+      "src": "Group 4 2025 · Q186",
+      "qe": "The correct statements on the Directive principles of state policy are\n(i) The Directive principles of the state policy are provided in Article 36 to 51 of the constitution.\n(ii) The framers of the constitution borrowed this idea from the Spanish constitution.\n(iii) The Directive principles form the soul of the constitution.",
+      "oe": [
+        "(i) only",
+        "(i) and (iii) only",
+        "(i) and (ii) only",
+        "(ii) and (iii) only"
+      ]
+    },
+    {
+      "id": "pyq25g4t187",
+      "s": "polity",
+      "t": "PYQ 2025 · அரசியலமைப்பு",
+      "q": "கூற்று [A]: இந்திய அரசியலமைப்பு உள்ளடக்கம் கூட்டாட்சி அரசியலமைப்பு ஆகும்.\nகாரணம் [R]: இந்திய அரசியலமைப்பு ஐக்கிய அமெரிக்க நாடுகள் (USA) போல் இரட்டைக் குடியுரிமையை வழங்கியுள்ளது.",
+      "o": [
+        "கூற்று [A] தவறு காரணம் [R] சரி",
+        "கூற்று [A] மற்றும் காரணம் [R] சரியானவை ஆகும், மற்றும் காரணம் [R] கூற்று [A] க்கான சரியான விளக்கமாகும்",
+        "கூற்று [A] சரி காரணம் [R] தவறு",
+        "கூற்று [A] மற்றும் காரணம் [R] சரியானவை ஆகும், ஆனால் காரணம் [R] கூற்று [A] ஐ சரியாக விளக்கவில்லை"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 187 – அதிகாரப்பூர்வ இறுதி விடை: கூற்று [A] சரி காரணம் [R] தவறு.",
+      "src": "Group 4 2025 · Q187",
+      "qe": "Assertion [A]: Indian constitution is federal in nature.\nReason [R]: Indian constitution provides dual citizenship like United States of America.",
+      "oe": [
+        "[A] is false [R] is true",
+        "Both [A] and [R] are true; and [R] is the correct explanation of [A]",
+        "[A] is true [R] is false",
+        "Both [A] and [R] are true but [R] is not the correct explanation of [A]"
+      ]
+    },
+    {
+      "id": "pyq25g4t188",
+      "s": "polity",
+      "t": "PYQ 2025 · அரசியலமைப்பு",
+      "q": "கூற்று [A]: இந்திய அரசமைப்பு நெகிழும் மற்றும் நெகிழாத் தன்மைகளை கொண்டுள்ளது.\nகாரணம் [R]: இந்திய அரசமைப்பின் அடிப்படையை மாற்றாமல் இதுவரை 100 க்கும் மேற்பட்ட மாற்றங்கள் கொண்டுவரப்பட்டுள்ளன.",
+      "o": [
+        "கூற்று [A] சரி ஆனால் காரணம் [R] தவறு",
+        "கூற்று [A] காரணம் [R] இரண்டும் சரியானவைகள் ஆகும் மற்றும் காரணம் [R] கூற்று [A] க்கான சரியான விளக்கமாகும்",
+        "கூற்று [A] தவறு ஆனால் காரணம் [R] சரி",
+        "கூற்று [A] காரணம் [R] இரண்டும் சரியானவைகள் ஆகும், ஆனால் காரணம் [R] கூற்று [A] க்கான சரியான விளக்கம் இல்லை"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 188 – அதிகாரப்பூர்வ இறுதி விடை: கூற்று [A] காரணம் [R] இரண்டும் சரியானவைகள் ஆகும் மற்றும் காரணம் [R] கூற்று [A] க்கான சரியான விளக்கமாகும்.",
+      "src": "Group 4 2025 · Q188",
+      "qe": "Assertion [A]: Indian constitution has the qualities of both rigid and flexible.\nReason [R]: The constitution was amended more than 100 times without changing the foundations of the constitution.",
+      "oe": [
+        "[A] is true but [R] is false",
+        "Both [A] and [R] are true; and [R] is the correct explanation of [A]",
+        "[A] is false, but [R] is true",
+        "Both [A] and [R] are true, but [R] is not the correct explanation of [A]"
+      ]
+    },
+    {
+      "id": "pyq25g4t189",
+      "s": "aptitude",
+      "t": "PYQ 2025 · பரப்பளவு",
+      "q": "நில அளவை புத்தகத்தில் நிலமானது பின்வருமாறு மதிப்புகள் குறிக்கப்பட்டுள்ளன (A யிலிருந்து C வரை, மீட்டர்):\nC வரை 150\n120 – இடதுபுறம் D க்கு 20\n80 – வலதுபுறம் B க்கு 50\n50 – இடதுபுறம் E க்கு 30\nநிலத்தின் பரப்பளவு என்பது",
+      "o": [
+        "6550 மீ²",
+        "7550 மீ²",
+        "5750 மீ²",
+        "5650 மீ²"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 189 – அதிகாரப்பூர்வ இறுதி விடை: 6550 மீ². இடதுபுறம்: ½×50×30 + ½×(30+20)×70 + ½×30×20 = 750 + 1750 + 300 = 2800. வலதுபுறம்: ½×150×50 = 3750. மொத்தம் 6550 மீ².",
+      "src": "Group 4 2025 · Q189",
+      "qe": "The reading in a field book are as given below (from A to C, in meters):\nTo C 150\n120 – 20 to D on the left\n80 – 50 to B on the right\n50 – 30 to E on the left\nThe area of the field is",
+      "oe": [
+        "6550 m²",
+        "7550 m²",
+        "5750 m²",
+        "5650 m²"
+      ]
+    },
+    {
+      "id": "pyq25g4t190",
+      "s": "aptitude",
+      "t": "PYQ 2025 · விகிதம்",
+      "q": "ஒருவர் தன்னுடைய நான்கு நண்பர்கள் A, B, C மற்றும் D ஆகியவர்க்கு தனது பேனாக்களை 1/3 : 1/4 : 1/5 : 1/6 ஆகிய விகிதங்களில் விநியோகிக்கிறார் எனில் அவர் வைத்திருக்க வேண்டிய பேனாக்களின் குறைந்தபட்ச எண்ணிக்கை ______.",
+      "o": [
+        "23",
+        "55",
+        "57",
+        "65"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 190 – அதிகாரப்பூர்வ இறுதி விடை: 57. மீ.சி.ம 60 ஆல் பெருக்க 20 : 15 : 12 : 10; கூடுதல் 20+15+12+10 = 57.",
+      "src": "Group 4 2025 · Q190",
+      "qe": "A person distributes his pens among four friends A, B, C and D in the ratio 1/3 : 1/4 : 1/5 : 1/6 then the minimum number of pens that the person should have is ______."
+    },
+    {
+      "id": "pyq25g4t191",
+      "s": "aptitude",
+      "t": "PYQ 2025 · விகிதம்",
+      "q": "2, 5, x, 20 ஆகிய எண்களை அதே வரிசையில் பயன்படுத்தி அமையும் விகிதங்கள் விகித சமமாக இருப்பின், 'x' ன் மதிப்பு",
+      "o": [
+        "50",
+        "10",
+        "8",
+        "4"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 191 – அதிகாரப்பூர்வ இறுதி விடை: 8. 2/5 = x/20; x = 40/5 = 8.",
+      "src": "Group 4 2025 · Q191",
+      "qe": "If the ratios formed using the numbers 2, 5, x, 20 are in the same order of proportion, then the value of x is"
+    },
+    {
+      "id": "pyq25g4t192",
+      "s": "aptitude",
+      "t": "PYQ 2025 · மீ.பொ.வ, மீ.சி.ம",
+      "q": "108 மற்றும் 234 ஆகியவற்றின் மீப்பெரு பொது வகுத்தியை 23x – 51, என்ற வடிவில் எழுதினால் x-ன் மதிப்பு யாது?",
+      "o": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 192 – அதிகாரப்பூர்வ இறுதி விடை: 3. மீ.பொ.வ = 18; 23x – 51 = 18, 23x = 69, x = 3.",
+      "src": "Group 4 2025 · Q192",
+      "qe": "If the HCF of 108 and 234 is expressible of the form 23x – 51 then what is the value of x?"
+    },
+    {
+      "id": "pyq25g4t193",
+      "s": "aptitude",
+      "t": "PYQ 2025 · மீ.பொ.வ, மீ.சி.ம",
+      "q": "x³ + x² – x + 2 மற்றும் 2x³ – 5x² + 5x – 3 ஆகிய பல்லுறுப்புக் கோவைகளின் மீ.பொ.கா. காண்க.",
+      "o": [
+        "x² – x + 1",
+        "x² + x – 1",
+        "–7x² + 7x – 7",
+        "7x² – 7x + 7"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 193 – அதிகாரப்பூர்வ இறுதி விடை: x² – x + 1. x³ + x² – x + 2 = (x + 2)(x² – x + 1); 2x³ – 5x² + 5x – 3 = (2x – 3)(x² – x + 1).",
+      "src": "Group 4 2025 · Q193",
+      "qe": "Find the HCF of the polynomials x³ + x² – x + 2 and 2x³ – 5x² + 5x – 3."
+    },
+    {
+      "id": "pyq25g4t194",
+      "s": "aptitude",
+      "t": "PYQ 2025 · சுருக்குதல்",
+      "q": "சுருக்குக: (4⁻¹ + 4⁻² + 4⁻³)⁰ × (4⁻¹ + 4⁻² + 4⁻³)¹",
+      "o": [
+        "63/19",
+        "19/63",
+        "21/64",
+        "64/21"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 194 – அதிகாரப்பூர்வ இறுதி விடை: 21/64. 1 × (1/4 + 1/16 + 1/64) = (16 + 4 + 1)/64 = 21/64.",
+      "src": "Group 4 2025 · Q194",
+      "qe": "Simplify: (4⁻¹ + 4⁻² + 4⁻³)⁰ × (4⁻¹ + 4⁻² + 4⁻³)¹"
+    },
+    {
+      "id": "pyq25g4t195",
+      "s": "aptitude",
+      "t": "PYQ 2025 · சராசரி",
+      "q": "25 மாணவர்களின் சராசரி மதிப்பெண் 78.4. இங்கு 96 என்ற மதிப்பானது 69 எனத் தவறுதலாக எடுக்கப்பட்டது கண்டறியப்பட்டது எனில், மதிப்பெண்களுக்கான சரியான சராசரியைக் காண்க.",
+      "o": [
+        "77.32",
+        "79.48",
+        "78.42",
+        "78.24"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 195 – அதிகாரப்பூர்வ இறுதி விடை: 79.48. 78.4 + (96 – 69)/25 = 78.4 + 1.08 = 79.48.",
+      "src": "Group 4 2025 · Q195",
+      "qe": "The average mark of 25 students was found to be 78.4. Later on, it was found that score of 96 was misread as 69. Find the correct mean of the marks."
+    },
+    {
+      "id": "pyq25g4t196",
+      "s": "aptitude",
+      "t": "PYQ 2025 · தர்க்க அறிவு",
+      "q": "D, F, G, H, I மற்றும் M ஆகியோர் வரிசையாக அமர்ந்துள்ளனர். I மற்றும் M ஆகியோர் மையத்திலும், F மற்றும் D ஆகியோர் முதலிலும், இறுதியாகவும் அமர்ந்துள்ளனர். G என்பவர் D-யின் இடதுபுறத்தில் அமர்ந்துள்ளார். அப்படியானால் F-ன் வலதுபுறத்தில் அமர்ந்திருப்பது யார்?",
+      "o": [
+        "H",
+        "I",
+        "M",
+        "G"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 196 – அதிகாரப்பூர்வ இறுதி விடை: H. வரிசை: F, H, (I, M), G, D.",
+      "src": "Group 4 2025 · Q196",
+      "qe": "D, F, G, H, I and M are sitting in a row. I and M are in the centre, and F and D are at the beginning and at the end. G is sitting on the left of D. Then who is sitting on the right of F?"
+    },
+    {
+      "id": "pyq25g4t197",
+      "s": "aptitude",
+      "t": "PYQ 2025 · தர்க்க அறிவு",
+      "q": "A = 26, SUN = 27, எனில் CAT = ?",
+      "o": [
+        "24",
+        "27",
+        "57",
+        "58"
+      ],
+      "a": 2,
+      "e": "TNPSC Group 4 (2025) வினா 197 – அதிகாரப்பூர்வ இறுதி விடை: 57. எழுத்துகளின் தலைகீழ் மதிப்பு (A = 26, Z = 1): C 24 + A 26 + T 7 = 57.",
+      "src": "Group 4 2025 · Q197",
+      "qe": "If A = 26, SUN = 27, then CAT = ?"
+    },
+    {
+      "id": "pyq25g4t198",
+      "s": "aptitude",
+      "t": "PYQ 2025 · தர்க்க அறிவு",
+      "q": "a ≠ b ≠ c எனக் கொடுக்கப்பட்டிருந்தால் பின்வருவனவற்றுள் எது சரி?",
+      "o": [
+        "b ≠ a ≠ c",
+        "a, b, c ஆகியவை வெவ்வேறானவை",
+        "a = b = c",
+        "a ≠ c அல்லது a = c"
+      ],
+      "a": 3,
+      "e": "TNPSC Group 4 (2025) வினா 198 – அதிகாரப்பூர்வ இறுதி விடை: a ≠ c அல்லது a = c. a ≠ b, b ≠ c என்பதிலிருந்து a, c இடையிலான தொடர்பை உறுதியாகக் கூற முடியாது.",
+      "src": "Group 4 2025 · Q198",
+      "qe": "If a ≠ b ≠ c is given, which one of the following is correct?",
+      "oe": [
+        "b ≠ a ≠ c",
+        "a, b, c are distinct",
+        "a = b = c",
+        "a ≠ c or a = c"
+      ]
+    },
+    {
+      "id": "pyq25g4t199",
+      "s": "aptitude",
+      "t": "PYQ 2025 · எண் தொடர்",
+      "q": "கீழே கொடுக்கப்பட்டுள்ள எண் எழுத்து தொடரின் விடுபட்ட உறுப்பு\n2 X 2, 7 T 4, 14 P 12, 23 L 48, ______",
+      "o": [
+        "34 H 240",
+        "34 H 144",
+        "30 H 100",
+        "30 H 120"
+      ],
+      "a": 0,
+      "e": "TNPSC Group 4 (2025) வினா 199 – அதிகாரப்பூர்வ இறுதி விடை: 34 H 240. முதல் எண்: +5, +7, +9, +11 = 34; எழுத்து 4 இடம் பின்னோக்கி: H; கடைசி எண்: ×2, ×3, ×4, ×5 = 240.",
+      "src": "Group 4 2025 · Q199",
+      "qe": "The missing term in the given alpha-numeric series is\n2 X 2, 7 T 4, 14 P 12, 23 L 48, ______"
+    },
+    {
+      "id": "pyq25g4t200",
+      "s": "aptitude",
+      "t": "PYQ 2025 · நிகழ்தகவு",
+      "q": "இரண்டு முறையான பகடைகள் உருட்டப்படும் பொழுது முகமதிப்புகளின் பெருக்கல் பலன் 4 அல்லது முக மதிப்புகளின் வித்தியாசம் 5 ஆக இருக்க நிகழ்தகவு?",
+      "o": [
+        "1/12",
+        "5/36",
+        "1/9",
+        "7/36"
+      ],
+      "a": 1,
+      "e": "TNPSC Group 4 (2025) வினா 200 – அதிகாரப்பூர்வ இறுதி விடை: 5/36. பெருக்கல் பலன் 4: (1,4), (2,2), (4,1); வித்தியாசம் 5: (1,6), (6,1). மொத்தம் 5/36.",
+      "src": "Group 4 2025 · Q200",
+      "qe": "Two unbiased dice are rolled once. Find the probability of getting the product of face value is 4 or the difference of the face value is 5."
     }
   ]
 }
