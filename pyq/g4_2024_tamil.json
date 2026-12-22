@@ -19,7 +19,7 @@
     "151": "final key B/C",
     "154": "final key ALL"
   },
-  "verification": "22 Dec 2026: Q1-Q200 typed from the page images of the official question paper (Part A in Tamil, Part B in Tamil and English); answers taken from the official FINAL key in code. Skipped nine questions whose final key is ALL or more than one option. 22 Dec 2026 (second pass): all 191 questions compared side by side with the page images; text, options and answers match, and the paper's tick marks agree with the FINAL key. Aptitude answers were worked out by hand and agree with the key. Small text changes: Q13, Q58, Q59 and Q60 have a short hint in brackets because their question text is otherwise repeated; Q15, Q56, Q66 and Q71 question lines are slightly tidied; Q84 option B is spelled 'மான்மியம்' (the paper prints 'மாண்மியம்'); Q110 Tamil statement (ii) names 'பெரிய இமயமலை' where the paper says 'இப்பகுதி'; Q120 English option B 'does not explains' is corrected. Q104 is kept as printed: the English says Municipal Corporation, the Tamil says நகராட்சி. Q158 options are kept as printed. Status set to verified.",
+  "verification": "22 Dec 2026: Q1-Q200 typed from the page images of the official question paper (Part A in Tamil, Part B in Tamil and English); answers taken from the official FINAL key in code. Skipped nine questions whose final key is ALL or more than one option. 22 Dec 2026 (second pass): all 191 questions compared side by side with the page images; text, options and answers match, and the paper's tick marks agree with the FINAL key. Aptitude answers were worked out by hand and agree with the key. Small text changes: Q13, Q58, Q59 and Q60 have a short hint in brackets because their question text is otherwise repeated; Q15, Q56, Q66 and Q71 question lines are slightly tidied; Q84 option B is spelled 'மான்மியம்' (the paper prints 'மாண்மியம்'); Q110 Tamil statement (ii) names 'பெரிய இமயமலை' where the paper says 'இப்பகுதி'; Q120 English option B 'does not explains' is corrected. Q104 is kept as printed: the English says Municipal Corporation, the Tamil says நகராட்சி. Q158 options are kept as printed. Q190 is kept as printed although no whole number K gives 72900; the explanation says so. Status set to verified.",
   "questions": [
     {
       "id": "pyq24g4t001",
@@ -2521,7 +2521,7 @@
         "Incisors"
       ],
       "a": 1,
-      "e": "TNPSC Group 4 (2024) வினா 148 – அதிகாரப்பூர்வ இறுதி விடை: பின்கடைவாய் பற்கள். பின்கடைவாய்ப் பற்கள் நிலையான பற்களாக மட்டுமே முளைக்கும்; மனிதரில் பால்பற்கள் 20, நிலையான பற்கள் 32."
+      "e": "TNPSC Group 4 (2024) வினா 148 – அதிகாரப்பூர்வ இறுதி விடை: பின்கடைவாய் பற்கள். பின்கடைவாய்ப் பற்கள் (molars) பால்பற்களுக்குப் பதிலாக முளைப்பதில்லை; நிலையான பற்களாக ஒரே முறை முளைக்கும். குறிப்பு: மனிதரின் பால்பற்களிலும் 8 கடைவாய்ப் பற்கள் உண்டு; அவை உதிர்ந்த இடத்தில் நிலையான முன்கடைவாய்ப் பற்கள் முளைக்கும்."
     },
     {
       "id": "pyq24g4t149",
@@ -3411,7 +3411,7 @@
         "170"
       ],
       "a": 2,
-      "e": "TNPSC Group 4 (2024) வினா 190 – அதிகாரப்பூர்வ இறுதி விடை: 270. கனங்களின் கூடுதல் = (1 + 2 + ... + K)²; எனவே விடை √72900 = 270."
+      "e": "TNPSC Group 4 (2024) வினா 190 – அதிகாரப்பூர்வ இறுதி விடை: 270. கனங்களின் கூடுதல் = (1 + 2 + ... + K)²; எனவே விடை √72900 = 270. குறிப்பு: இந்தக் கூடுதலைத் தரும் முழு எண் K இல்லை; வினா தேர்வுத்தாளில் உள்ளபடியே தரப்பட்டுள்ளது."
     },
     {
       "id": "pyq24g4t191",

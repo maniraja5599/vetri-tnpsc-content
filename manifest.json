@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "generated_at": "2026-12-22T11:27:44.443592+00:00",
+  "generated_at": "2026-12-22T13:19:30.053809+00:00",
   "total_questions": 2627,
   "packs": [
     {
       "id": "aptitude",
-      "file": "packs/aptitude-e443179f.json.gz",
+      "file": "packs/aptitude-8b6df57e.json.gz",
       "count": 1276,
-      "bytes_gz": 70700,
-      "bytes_raw": 949039,
-      "sha256": "e443179f344f6f67628585f7b8cf02309f9b91f474bce3b147d8a0262e4e9d84",
+      "bytes_gz": 70754,
+      "bytes_raw": 949298,
+      "sha256": "8b6df57e9ce2118faf6077b500e5813ba7caebb4b54d442001c9a96275ac2c7d",
       "priority": "core"
     },
     {
@@ -68,11 +68,11 @@
     },
     {
       "id": "science",
-      "file": "packs/science-cdf91d06.json.gz",
+      "file": "packs/science-1ca383fc.json.gz",
       "count": 87,
-      "bytes_gz": 14525,
-      "bytes_raw": 82324,
-      "sha256": "cdf91d06d576ae1da65f44593add67bb9ded98594d75520b93bdf998b18b8477",
+      "bytes_gz": 14587,
+      "bytes_raw": 82671,
+      "sha256": "1ca383fcfb11ec66de663891fbb7b9c2b84bfd0931a1347020707c9ed07f3218",
       "priority": "standard"
     },
     {
