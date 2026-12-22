@@ -7,7 +7,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-BANK_DIR = Path(r"c:\Moved_From_E\Projects\vetri-tnpsc-content\bank")
+# Relative to this file, so it also works on GitHub (Linux).
+BANK_DIR = Path(__file__).resolve().parent.parent / "bank"
 VALID_SUBJ = {
     "tamil", "ta", "kural", "history", "polity",
     "geography", "science", "economy", "tn", "aptitude", "ca",
@@ -76,6 +77,9 @@ def main() -> int:
 
             subj_counts[subj] += 1
             part_counts[part] += 1
+
+    if not seen_ids:
+        errors.append(f"No questions found in {BANK_DIR}")
 
     print(f"Total v2 questions: {len(seen_ids)}")
     print(f"By part: {dict(sorted(part_counts.items()))}")
