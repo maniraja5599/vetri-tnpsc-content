@@ -821,58 +821,107 @@
   .sticky-bar {
     display: none;
     position: fixed;
-    left: 12px;
-    right: 12px;
-    bottom: 12px;
+    left: 10px;
+    right: 10px;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
     z-index: 60;
-    background: rgba(255, 255, 255, 0.97);
-    border: 1px solid var(--border);
-    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid #CBD5E1;
+    border-radius: 16px;
     padding: 10px 12px;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
-    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+    backdrop-filter: blur(12px);
   }
-  .sticky-bar .sb-l { display: flex; align-items: center; gap: 9px; }
-  .sticky-bar img { width: 34px; height: 34px; border-radius: 9px; }
-  .sticky-bar b { display: block; font-size: 0.86rem; color: var(--text); }
-  .sticky-bar span { display: block; font-size: 0.74rem; color: var(--muted); }
+  .sticky-bar .sb-l { display: flex; align-items: center; gap: 9px; min-width: 0; }
+  .sticky-bar img { width: 36px; height: 36px; border-radius: 10px; flex-shrink: 0; }
+  .sticky-bar b { display: block; font-size: 0.88rem; color: var(--text); white-space: nowrap; }
+  .sticky-bar span { display: block; font-size: 0.74rem; color: var(--muted); white-space: nowrap; }
   .sticky-bar .sb-btn {
     background: var(--indigo);
     color: #fff;
-    padding: 8px 13px;
-    border-radius: 9px;
-    font-size: 0.8rem;
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 0.82rem;
     font-weight: 700;
     white-space: nowrap;
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.28);
   }
   .sticky-bar .sb-x {
     border: 0;
     background: transparent;
     color: var(--muted);
-    font-size: 1.15rem;
+    font-size: 1.25rem;
     cursor: pointer;
-    padding: 2px 4px;
+    padding: 4px 6px;
+    line-height: 1;
   }
 
   /* Responsive */
   @media (max-width: 920px) {
-    .hero { grid-template-columns: 1fr; padding: 36px 0 24px; gap: 28px; }
+    .hero { grid-template-columns: 1fr; padding: 28px 0 20px; gap: 22px; }
     .hero-visual { min-height: auto; }
     .p-card.shift { transform: none; }
     .feat-grid { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 680px) {
+    .container { padding: 0 14px; }
+    .nav-inner { padding: 10px 14px; gap: 10px; }
+    .brand img { width: 34px; height: 34px; border-radius: 9px; }
+    .brand-name { font-size: 0.94rem; }
+    .brand-sub { font-size: 0.68rem; }
     .nav-links { display: none; }
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .opts { grid-template-columns: 1fr; }
-    .feat-grid { grid-template-columns: 1fr; }
-    .quiz-wrap { padding: 18px; }
-    .quiz-foot { flex-direction: column; align-items: stretch; }
+    .nav-cta { padding: 8px 13px; font-size: 0.82rem; border-radius: 9px; }
+
+    /* Compact, high-converting mobile hero */
+    .hero { padding: 20px 0 16px; gap: 0; text-align: center; }
+    .amber-pill { font-size: 0.74rem; padding: 5px 11px; margin-bottom: 12px; }
+    h1 { font-size: 1.88rem; line-height: 1.16; margin-bottom: 10px; }
+    .hero-sub { font-size: 0.92rem; margin: 0 auto 18px; line-height: 1.5; }
+    .cta-row { flex-direction: column; width: 100%; gap: 9px; }
+    .cta-row .btn { width: 100%; min-height: 48px; font-size: 0.93rem; padding: 12px 16px; }
+    .hero-visual { display: none; }
+
+    /* Tight 2x2 stats right above first scroll */
+    .stats { grid-template-columns: repeat(2, 1fr); gap: 9px; margin: 14px 0 28px; }
+    .stat { padding: 13px 10px; border-radius: 13px; }
+    .stat b { font-size: 1.18rem; }
+    .stat span { font-size: 0.74rem; }
+
+    /* Thumb-friendly mobile quiz */
+    .sec { margin: 34px 0; }
+    .sec-center { margin-bottom: 18px; }
+    .sec-center h2 { font-size: 1.32rem; }
+    .sec-center p { font-size: 0.86rem; }
+    .quiz-wrap { padding: 16px 14px; border-radius: 16px; }
+    .quiz-head { gap: 10px; padding-bottom: 12px; margin-bottom: 14px; }
+    .quiz-head h2 { font-size: 1.12rem; }
+    .quiz-head p { font-size: 0.8rem; }
+    .quiz-meta-right { width: 100%; justify-content: space-between; gap: 6px; }
+    .q-ta { font-size: 1.02rem; line-height: 1.5; }
+    .q-en { font-size: 0.86rem; margin-bottom: 14px; }
+    .opts { grid-template-columns: 1fr; gap: 9px; }
+    .opt { min-height: 50px; padding: 12px 13px; font-size: 0.9rem; align-items: center; }
+    .quiz-foot { flex-direction: column; align-items: stretch; gap: 10px; margin-top: 14px; padding-top: 12px; }
+    .quiz-foot .btn { width: 100%; min-height: 46px; }
+
+    /* Clean compact feature cards */
+    .feat-grid { grid-template-columns: 1fr; gap: 10px; }
+    .feat-card { padding: 16px; border-radius: 14px; }
+    .feat-top { margin-bottom: 10px; }
+    .feat-ico { width: 38px; height: 38px; font-size: 1.05rem; }
+
+    /* Tighter subject pills & CTA */
+    .sub-grid { gap: 7px; }
+    .sub-pill { font-size: 0.78rem; padding: 6px 11px; }
+    .cta-banner { padding: 26px 16px; border-radius: 18px; }
+    .cta-banner h2 { font-size: 1.32rem; }
+    .cta-banner p { font-size: 0.88rem; }
+
     .sticky-bar.show { display: flex; }
-    footer { padding-bottom: 84px; }
+    footer { padding-bottom: 94px; font-size: 0.78rem; }
   }
 </style>
 </head>
@@ -919,6 +968,7 @@
           </svg>
           <span>Get it on Google Play</span>
         </a>
+        <a href="#daily-quiz" class="btn btn-indigo">Try 1-Min Quiz ↓</a>
         <a href="revision.html" class="btn btn-outline">Quick Revision Notes</a>
         <a href="https://t.me/VetriTNPSCApp" class="btn btn-tg" target="_blank" rel="noopener">Daily Telegram Quiz</a>
       </div>
