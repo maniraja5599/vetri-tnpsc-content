@@ -10,7 +10,7 @@
 - **Telegram Community:** https://t.me/VetriTNPSCApp (daily quiz polls)
 - **Platform:** Android (Google Play, package ID `com.vetritnpsc.app`)
 - **Price:** Free (ad-supported; no fake paywalls or paid VIP required)
-- **Rating:** 4.8 / 5.0 stars on Google Play (lightweight ~14 MB Android install)
+- **Rating:** 4.7 / 5.0 stars on Google Play (lightweight ~14 MB Android install)
 - **Question Bank:** 2,300+ verified bilingual (Tamil & English) questions synced automatically from remote gzipped packs (`manifest.json`), including Samacheer Kalvi 6th–12th syllabus topics and Group 4 2025 previous-year questions (PYQs)
 - **Subjects Covered:** General Tamil (பொதுத்தமிழ்), Thirukkural, History, Indian Polity, Economy, Geography, Science, Tamil Nadu Administration (Unit 8 & 9), Aptitude & Mental Ability, and Current Affairs
 
