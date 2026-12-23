@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://vetri-tnpsc-content.vercel.app/og-image.png">
 <style>
   :root { --indigo: #4338CA; --deep: #312E9E; --ink: #17163A; --soft: #5B5A78; --line: #E3E2F1; --bg: #F6F6FB;
-    --ta: #F59E0B; --gs: #FFFFFF; --ap: #F9A8D4; }
+    --ta: #F59E0B; --gs: #22D3EE; --ap: #F9A8D4; }
   * { box-sizing: border-box; min-width: 0; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 "Inter", "Noto Sans Tamil", "Segoe UI", sans-serif; }
   a { color: var(--indigo); }
@@ -34,12 +34,13 @@
   .total { display: flex; align-items: baseline; gap: 8px; line-height: 1; margin: 8px 0 14px; font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-variant-numeric: tabular-nums; }
   .total b { font-size: 64px; font-weight: 800; letter-spacing: -.04em; }
   .total span { font-size: 20px; font-weight: 700; color: #D5D3FF; }
-  .omr { display: grid; grid-template-columns: repeat(20, 1fr); gap: 5px; }
-  .omr i { aspect-ratio: 1; border-radius: 50%; border: 1.5px solid #8E88EE; }
-  .omr i.a { background: var(--ta); border-color: var(--ta); }
-  .omr i.b { background: var(--gs); border-color: var(--gs); }
-  .omr i.c { background: var(--ap); border-color: var(--ap); }
-  .omr.off i.b, .omr.off i.c { background: var(--deep); border-color: #8E88EE; }
+  .omr { display: grid; gap: 10px; }
+  .omr div { display: grid; grid-template-columns: repeat(25, 1fr); gap: 4px; }
+  .omr i { aspect-ratio: 1; border-radius: 50%; background: #6E66DE; }
+  .omr i.a { background: var(--ta); }
+  .omr i.b { background: var(--gs); }
+  .omr i.c { background: var(--ap); }
+  .omr.off i.b, .omr.off i.c { opacity: .7; }
   .verdict { margin-top: 16px; border-radius: 12px; padding: 10px 14px; font-weight: 600; font-size: 14px; line-height: 1.5; background: var(--deep); color: #fff; }
   .verdict.good { background: #D1FADF; color: #05472A; }
   .verdict.bad { background: #FFE1DC; color: #7A1712; }
@@ -108,7 +109,7 @@
       <div class="top"><img src="icons3d/tamil.webp" alt="" width="42" height="42"><label for="a">தமிழ்<small id="ma"></small></label><input class="num" id="a" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"></div>
       <div class="slide"><button type="button" data-for="a" data-d="-1" aria-label="தமிழ்: ஒன்று குறை">−</button><input type="range" id="ar" min="0" max="100" value="0" aria-label="தமிழ்: சரியான விடைகள்"><button type="button" data-for="a" data-d="1" aria-label="தமிழ்: ஒன்று கூட்டு">+</button></div>
     </div>
-    <div class="part" style="--c:#fff;--e:#8E88EE">
+    <div class="part" style="--c:var(--gs);--e:var(--gs)">
       <div class="top"><img src="icons3d/books.webp" alt="" width="42" height="42"><label for="b">பொது அறிவு<small id="mb"></small></label><input class="num" id="b" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"></div>
       <div class="slide"><button type="button" data-for="b" data-d="-1" aria-label="பொது அறிவு: ஒன்று குறை">−</button><input type="range" id="br" min="0" max="75" value="0" aria-label="பொது அறிவு: சரியான விடைகள்"><button type="button" data-for="b" data-d="1" aria-label="பொது அறிவு: ஒன்று கூட்டு">+</button></div>
     </div>
@@ -160,8 +161,14 @@ function calcMarks(a, b, c, blank) {
   const $ = id => document.getElementById(id);
   const val = id => Number($(id).value) || 0;
 
-  $('omr').innerHTML = '<i></i>'.repeat(200);
-  const dots = [...$('omr').children];
+  // One block of 25-dot rows per part: 100, 75 and 25 questions.
+  const dots = {};
+  ['a', 'b', 'c'].forEach(id => {
+    const block = document.createElement('div');
+    block.innerHTML = '<i></i>'.repeat(MAX[id]);
+    $('omr').append(block);
+    dots[id] = [...block.children];
+  });
 
   function clean(id) {
     const digits = $(id).value.replace(/\D/g, '');
@@ -189,9 +196,7 @@ function calcMarks(a, b, c, blank) {
       range.style.setProperty('--p', val(id) / MAX[id] * 100 + '%');
     };
     line('a', 150); line('b', 112.5); line('c', 37.5);
-    dots.forEach((dot, i) => {
-      dot.className = i < 100 ? (i < a ? 'a' : '') : i < 175 ? (i - 100 < b ? 'b' : '') : (i - 175 < c ? 'c' : '');
-    });
+    ['a', 'b', 'c'].forEach(id => dots[id].forEach((dot, i) => { dot.className = i < val(id) ? id : ''; }));
     $('omr').classList.toggle('off', started && !r.gate);
 
     let cls = 'none', msg = 'ஒவ்வொரு பகுதியிலும் எத்தனை சரி என்று கீழே உள்ளிடுங்கள்.';
