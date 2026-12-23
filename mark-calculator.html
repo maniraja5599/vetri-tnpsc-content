@@ -16,6 +16,7 @@
 <meta property="og:title" content="TNPSC Group 4 மதிப்பெண் கணிப்பான்">
 <meta property="og:description" content="சரியான விடைகளை எண்ணி உள்ளிடுங்கள்; 300-க்கு உங்கள் மதிப்பெண்ணை உடனே பாருங்கள்.">
 <meta property="og:image" content="https://vetri-tnpsc-content.vercel.app/og-image.png">
+<meta name="google" content="notranslate">
 <style>
   :root { --indigo: #4338CA; --deep: #312E9E; --ink: #17163A; --soft: #5B5A78; --line: #E3E2F1; --bg: #F6F6FB;
     --ta: #F59E0B; --gs: #22D3EE; --ap: #F9A8D4;
@@ -33,19 +34,26 @@
   .head img { display: block; width: 34px; height: 34px; border-radius: 10px; }
   .head a { color: #D5D3FF; text-decoration: none; font-weight: 600; font-size: 13px; }
   h1 { font-size: min(17px, 4.2vw); font-weight: 700; line-height: 1.35; }
-  .total { display: flex; align-items: baseline; gap: 8px; line-height: 1; margin: 16px 0 16px; font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-variant-numeric: tabular-nums; }
-  .total b { font-size: 64px; font-weight: 800; letter-spacing: -.04em; }
+  .total { display: flex; align-items: baseline; gap: 8px; line-height: 1; font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-variant-numeric: tabular-nums; }
+  .total b { font-size: min(64px, 17vw); font-weight: 800; letter-spacing: -.04em; }
   .total span { font-size: 20px; font-weight: 700; color: #D5D3FF; }
+  .row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 16px 0; }
+  .right { font-size: 13px; font-weight: 600; line-height: 1.35; text-align: right; color: #D5D3FF; }
+  .right b { display: block; font: 800 min(18px, 4.7vw)/1.3 "Plus Jakarta Sans", "Inter", sans-serif; font-variant-numeric: tabular-nums; color: #fff; }
+  .total, .right { white-space: nowrap; }
   .omr { display: grid; gap: 12px; }
   .omr p { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; line-height: 1.4; margin-bottom: 6px; color: #E4E2FF; }
   .omr p b { color: #fff; font-variant-numeric: tabular-nums; }
   .omr .dots { display: grid; grid-template-columns: repeat(25, 1fr); gap: 4px; }
-  .omr i { aspect-ratio: 1; border-radius: 50%; background: #6E66DE; }
+  .omr i { aspect-ratio: 1; border-radius: 50%; background: #6E66DE; transition: background-color .2s; }
   .omr i.a { background: var(--ta); }
   .omr i.b { background: var(--gs); }
   .omr i.c { background: var(--ap); }
   .omr.off i.b, .omr.off i.c { opacity: .7; }
-  .verdict { margin-top: 16px; border-radius: 12px; padding: 10px 14px; font-weight: 600; font-size: 14px; line-height: 1.5; background: var(--deep); color: #fff; }
+  .verdict { display: flex; gap: 10px; margin-top: 16px; border-radius: 12px; padding: 10px 14px; font-weight: 600; font-size: 14px; line-height: 1.5; background: var(--deep); color: #fff; }
+  .verdict.good::before, .verdict.bad::before { flex: none; width: 21px; height: 21px; border-radius: 50%; color: #fff; font: 800 13px/21px "Inter", sans-serif; text-align: center; }
+  .verdict.good::before { content: "✓" / ""; background: #12804A; }
+  .verdict.bad::before { content: "!" / ""; background: #C0352B; }
   .verdict.good { background: #D1FADF; color: #05472A; }
   .verdict.bad { background: #FFE1DC; color: #7A1712; }
 
@@ -67,10 +75,11 @@
   input[type=range]::-moz-range-track { height: 10px; border-radius: 5px; background: linear-gradient(90deg, var(--c) var(--p, 0%), var(--t) var(--p, 0%)); }
   input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -9px; border-radius: 50%; background: #fff; border: 7px solid var(--c); box-shadow: 0 2px 6px rgba(23,22,58,.22); }
   input[type=range]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 7px solid var(--c); box-shadow: 0 2px 6px rgba(23,22,58,.22); }
-  .hint { font-size: 13px; color: var(--soft); margin: 6px 0 4px; }
+  .hint { font-size: 13px; color: var(--soft); }
+  .slide .hint { flex: 1; text-align: center; line-height: 1.45; }
   .err { color: #B42318; font-size: 14px; font-weight: 600; margin-top: 10px; }
 
-  .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 50px; margin-top: 18px; border: 0; border-radius: 16px; background: #128C4A; color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; cursor: pointer; }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 50px; margin-top: 18px; border: 0; border-radius: 16px; background: #128C4A; color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; cursor: pointer; }
   .btn[aria-disabled="true"] { background: #DAD9E8; color: #6A6985; pointer-events: none; }
   .plain { display: block; margin: 4px auto 0; min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--indigo); font-size: 14px; font-weight: 600; cursor: pointer; }
   details { margin-top: 12px; padding: 0 16px; border-radius: 20px; background: #fff; box-shadow: var(--shade); }
@@ -93,13 +102,14 @@
   .mini b { font: 800 24px/1.2 "Plus Jakarta Sans", "Inter", sans-serif; font-variant-numeric: tabular-nums; }
   .mini small { font-size: 13px; font-weight: 600; color: #D5D3FF; }
   .mini .in > span { font-size: 13px; font-weight: 600; text-align: right; }
-  @media (prefers-reduced-motion: reduce) { .mini { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .mini, .omr i { transition: none; } }
 
   @media (min-width: 860px) {
     body { display: grid; grid-template-columns: 1fr 1fr; }
     .score { position: sticky; top: 0; height: 100vh; padding: 28px 40px; display: flex; align-items: center; }
     .score .in { width: 100%; }
-    .total b { font-size: 104px; }
+    .total b { font-size: 96px; }
+    .right b { font-size: 24px; }
     h1 { font-size: 22px; }
     main { padding: 28px 40px; margin-top: 0; }
     .mini { display: none; }
@@ -110,7 +120,7 @@
 <section class="score" aria-label="உங்கள் மதிப்பெண்"><div class="in">
   <div class="head"><a href="./" tabindex="-1" aria-hidden="true"><img src="icon-512.png" alt="" width="34" height="34"></a><div><h1>Group 4 மதிப்பெண் கணிப்பான்</h1><a href="./">Vetri TNPSC</a></div></div>
   <div aria-live="polite">
-    <div class="total"><b id="total">0</b><span>/ 300</span></div>
+    <div class="row"><div class="total"><b id="total">0</b><span>/ 300</span></div><p class="right"><b id="right">0</b>சரியானவை</p></div>
     <div class="omr" id="omr" aria-hidden="true"></div>
     <p class="verdict none" id="verdict"></p>
   </div>
@@ -132,14 +142,14 @@
       <div class="top"><img src="icons3d/aptitude.webp" alt="" width="42" height="42"><label for="c">திறனறிவு, கணிதம்<small id="mc"></small></label><input class="num" id="c" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"></div>
       <div class="slide"><button type="button" data-for="c" data-d="-1" aria-label="திறனறிவு: ஒன்று குறை">−</button><input type="range" id="cr" min="0" max="25" value="0" aria-label="திறனறிவு: சரியான விடைகள்"><button type="button" data-for="c" data-d="1" aria-label="திறனறிவு: ஒன்று கூட்டு">+</button></div>
     </div>
-    <div class="part">
-      <div class="top"><img src="icons3d/paper.webp" alt="" width="42" height="42"><label for="n">நிரப்பாதவை</label><input class="num" id="n" aria-describedby="nh" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"></div>
-      <p class="hint" id="nh">A, B, C, D, E எதையும் நிரப்பாதவை மட்டும். ஒன்றுக்கு 0.5 கழியும்.</p>
+    <div class="part" style="--c:#5B5A78;--t:#EBEBF4">
+      <div class="top"><img src="icons3d/paper.webp" alt="" width="42" height="42"><label for="n">நிரப்பாதவை<small id="mn"></small></label><input class="num" id="n" aria-describedby="nh" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"></div>
+      <div class="slide"><button type="button" data-for="n" data-d="-1" aria-label="நிரப்பாதவை: ஒன்று குறை">−</button><p class="hint" id="nh">A, B, C, D, E எதையும் நிரப்பாதவை மட்டும்</p><button type="button" data-for="n" data-d="1" aria-label="நிரப்பாதவை: ஒன்று கூட்டு">+</button></div>
     </div>
     <p class="err" id="err" role="alert" hidden></p>
   </section>
 
-  <a class="btn" id="share" target="_blank" rel="noopener" href="#">WhatsApp-ல் பகிர்</a>
+  <a class="btn" id="share" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>WhatsApp-ல் பகிர்</a>
   <button type="button" class="plain" id="reset">புதிதாகத் தொடங்கு</button>
 
   <details>
@@ -212,6 +222,7 @@ function calcMarks(a, b, c, blank) {
       range.value = val(id);
       range.style.setProperty('--p', val(id) / MAX[id] * 100 + '%');
     };
+    $('mn').textContent = (n ? '−' : '') + r.marks.cut + ' மதிப்பெண்';
     line('a', 150); line('b', 112.5); line('c', 37.5);
     ['a', 'b', 'c'].forEach(id => {
       dots[id].forEach((dot, i) => { dot.className = i < val(id) ? id : ''; });
@@ -236,6 +247,7 @@ function calcMarks(a, b, c, blank) {
     }
     $('verdict').className = 'verdict ' + cls;
     $('verdict').textContent = msg;
+    $('right').textContent = a + b + c + ' / 200';
     $('mt').textContent = $('total').textContent;
     $('ms').textContent = short;
 
