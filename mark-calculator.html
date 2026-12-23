@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TNPSC Group 4 Mark Calculator 2027 (தமிழ்) – Vetri TNPSC</title>
+<meta name="description" content="TNPSC Group 4 மதிப்பெண் கணிப்பான்: சரியான விடைகளின் எண்ணிக்கையை உள்ளிட்டு 300-க்கு எத்தனை மதிப்பெண், பகுதி அ தமிழ் 60 மதிப்பெண் தகுதி உண்டா என்று உடனே பாருங்கள்.">
+<meta name="theme-color" content="#F8FAFC">
+<link rel="canonical" href="https://vetri-tnpsc-content.vercel.app/mark-calculator.html">
+<link rel="icon" type="image/png" href="icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vetri-tnpsc-content.vercel.app/mark-calculator.html">
+<meta property="og:title" content="TNPSC Group 4 மதிப்பெண் கணிப்பான்">
+<meta property="og:description" content="சரியான விடைகளை எண்ணி உள்ளிடுங்கள்; 300-க்கு உங்கள் மதிப்பெண்ணை உடனே பாருங்கள்.">
+<meta property="og:image" content="https://vetri-tnpsc-content.vercel.app/og-image.png">
+<style>
+  :root {
+    --bg: #F8FAFC; --card: #FFFFFF; --soft: #F1F5F9; --border: #E2E8F0;
+    --text: #0F172A; --muted: #526077; --body: #334155;
+    --indigo: #4F46E5; --indigo-dark: #4338CA; --indigo-soft: #EEF2FF;
+    --good: #047857; --good-soft: #ECFDF5; --bad: #B91C1C; --bad-soft: #FEF2F2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text); line-height: 1.6;
+    font-family: "Inter", "Noto Sans Tamil", -apple-system, "Segoe UI", sans-serif;
+  }
+  a { color: var(--indigo); }
+  header { background: #fff; border-bottom: 1px solid var(--border); }
+  .wrap { max-width: 620px; margin: 0 auto; padding: 0 16px; }
+  header .wrap { display: flex; align-items: center; gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+  header a { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 800; }
+  header img { width: 36px; height: 36px; border-radius: 10px; }
+  h1 { font-size: 1.45rem; line-height: 1.35; margin: 24px 0 6px; }
+  h2 { font-size: 1.05rem; margin: 0 0 10px; }
+  .lead { margin: 0 0 18px; color: var(--body); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 16px; margin-bottom: 16px; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--border); }
+  .row:first-of-type { border-top: 0; padding-top: 2px; }
+  .row label { flex: 1 1 0; min-width: 0; font-weight: 700; }
+  .row small { display: block; font-weight: 400; color: var(--muted); font-size: .84rem; line-height: 1.45; }
+  .step { display: flex; align-items: center; gap: 6px; flex: none; }
+  .step button {
+    width: 42px; height: 48px; border-radius: 12px; border: 1px solid var(--border);
+    background: var(--indigo-soft); color: var(--indigo-dark); font-size: 1.4rem; font-weight: 700; cursor: pointer;
+    touch-action: manipulation;
+  }
+  .step input {
+    width: 58px; height: 48px; text-align: center; font: 800 1.2rem "Inter", sans-serif; color: var(--text);
+    border: 1px solid #94A3B8; border-radius: 12px; background: #fff;
+  }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #A5B4FC; outline-offset: 2px; }
+  .err { color: var(--bad); font-weight: 600; margin: 8px 0 0; }
+  .total { font-size: 2.6rem; font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .total span { font-size: 1.1rem; font-weight: 600; color: var(--muted); }
+  .verdict { border-radius: 12px; padding: 12px 14px; margin: 12px 0; font-weight: 600; }
+  .verdict.good { background: var(--good-soft); color: var(--good); }
+  .verdict.bad { background: var(--bad-soft); color: var(--bad); }
+  .verdict.none { background: var(--soft); color: var(--body); }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  td { padding: 8px 0; border-top: 1px solid var(--border); }
+  td:last-child { text-align: right; font-weight: 700; white-space: nowrap; padding-left: 12px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn {
+    flex: 1 1 180px; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; text-align: center;
+    border-radius: 12px; border: 1px solid var(--border); background: #fff; color: var(--text); padding: 8px 14px;
+    font: 700 .95rem "Inter", "Noto Sans Tamil", sans-serif; text-decoration: none; cursor: pointer;
+  }
+  .btn.main { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+  .btn[aria-disabled="true"] { opacity: .5; pointer-events: none; }
+  ul { margin: 0; padding-left: 20px; color: var(--body); }
+  li { margin-bottom: 8px; }
+  .note { font-size: .86rem; color: var(--muted); }
+  footer { padding: 8px 0 32px; font-size: .84rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="./"><img src="icon-512.png" alt="">Vetri TNPSC</a></div></header>
+
+<main class="wrap">
+  <h1>TNPSC Group 4 மதிப்பெண் கணிப்பான்</h1>
+  <p class="lead">விடைக்குறிப்புடன் ஒப்பிட்டு, ஒவ்வொரு பகுதியிலும் <b>சரியான விடைகள்</b> எத்தனை என்று உள்ளிடுங்கள்.</p>
+
+  <section class="card" aria-label="உங்கள் விடைகள்">
+    <div class="row">
+      <label for="a">தமிழ்<small>பகுதி அ · 100-க்கு சரியானவை</small></label>
+      <div class="step"><button type="button" data-for="a" data-d="-1" aria-label="தமிழ்: ஒன்று குறை">−</button><input id="a" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"><button type="button" data-for="a" data-d="1" aria-label="தமிழ்: ஒன்று கூட்டு">+</button></div>
+    </div>
+    <div class="row">
+      <label for="b">பொது அறிவு<small>பகுதி ஆ · 75-க்கு சரியானவை</small></label>
+      <div class="step"><button type="button" data-for="b" data-d="-1" aria-label="பொது அறிவு: ஒன்று குறை">−</button><input id="b" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"><button type="button" data-for="b" data-d="1" aria-label="பொது அறிவு: ஒன்று கூட்டு">+</button></div>
+    </div>
+    <div class="row">
+      <label for="c">திறனறிவு, கணிதம்<small>பகுதி இ · 25-க்கு சரியானவை</small></label>
+      <div class="step"><button type="button" data-for="c" data-d="-1" aria-label="திறனறிவு: ஒன்று குறை">−</button><input id="c" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"><button type="button" data-for="c" data-d="1" aria-label="திறனறிவு: ஒன்று கூட்டு">+</button></div>
+    </div>
+    <div class="row">
+      <label for="n">நிரப்பாமல் விட்டவை</label>
+      <div class="step"><button type="button" data-for="n" data-d="-1" aria-label="நிரப்பாதவை: ஒன்று குறை">−</button><input id="n" aria-describedby="nh" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"><button type="button" data-for="n" data-d="1" aria-label="நிரப்பாதவை: ஒன்று கூட்டு">+</button></div>
+    </div>
+    <p class="note" id="nh" style="margin:0">A, B, C, D, E எதையும் நிரப்பாத கேள்விகள் மட்டும். (E) நிரப்பியதை இங்கே சேர்க்க வேண்டாம்.</p>
+    <p class="err" id="err" role="alert" hidden></p>
+  </section>
+
+  <section class="card" aria-label="உங்கள் மதிப்பெண்">
+    <h2>உங்கள் மதிப்பெண் (தோராயம்)</h2>
+    <div aria-live="polite">
+      <div class="total"><b id="total">0</b> <span>/ 300</span></div>
+      <div class="verdict none" id="verdict"></div>
+    </div>
+    <table><tbody>
+      <tr><td>தமிழ்</td><td id="ma"></td></tr>
+      <tr><td>பொது அறிவு</td><td id="mb"></td></tr>
+      <tr><td>திறனறிவு, கணிதம்</td><td id="mc"></td></tr>
+      <tr><td>நிரப்பாததற்குக் கழிவு</td><td id="mn"></td></tr>
+    </tbody></table>
+    <div class="btns">
+      <a class="btn main" id="share" target="_blank" rel="noopener" href="#">WhatsApp-ல் பகிர்</a>
+      <button type="button" class="btn" id="reset">அழித்துப் புதிதாகத் தொடங்கு</button>
+    </div>
+    <p class="note">நீங்கள் உள்ளிடும் எண்கள் உங்கள் போனிலேயே இருக்கும்; எங்களுக்கு அனுப்பப்படாது.</p>
+  </section>
+
+  <section class="card">
+    <h2>கணக்கிடும் முறை</h2>
+    <ul>
+      <li>ஒரு சரியான விடைக்கு 1.5 மதிப்பெண். மொத்தம் 200 கேள்விகள், 300 மதிப்பெண்.</li>
+      <li>தமிழில் குறைந்தது 60 மதிப்பெண் (40 சரியான விடைகள்) வேண்டும். இல்லையென்றால் மற்ற இரண்டு பகுதிகளும் திருத்தப்படாது.</li>
+      <li>தகுதி பெற மொத்தம் குறைந்தது 90 மதிப்பெண் வேண்டும். இது கட்-ஆஃப் அல்ல; வேலை கிடைப்பது தரவரிசையைப் பொறுத்தது.</li>
+      <li>தவறான விடைக்கும், (E) நிரப்பியதற்கும் மதிப்பெண் கழிக்கப்படுவதாக அறிவிக்கையில் இல்லை.</li>
+      <li>எதையும் நிரப்பாமல் விட்டால் 0.5 கழிவு. ஒவ்வொரு கேள்விக்கும் 0.5 என்று இங்கே கணக்கிடுகிறோம்.</li>
+      <li>இடது கை பெருவிரல் ரேகை வைக்காவிட்டால் மேலும் 0.5 கழியும். அது இங்கே சேர்க்கப்படவில்லை.</li>
+    </ul>
+    <p class="note">ஆதாரம்: <a href="https://tnpsc.gov.in/document/english/group_english.pdf" target="_blank" rel="noopener">TNPSC அறிவிக்கை எண் 11/2026</a> (பத்தி 6, இணைப்பு IV). தற்காலிக விடைக்குறிப்பு தேர்வு முடிந்து 6 வேலை நாட்களுக்குள் <a href="https://www.tnpsc.gov.in" target="_blank" rel="noopener">tnpsc.gov.in</a>-ல் வெளியாகும். இறுதி விடைக்குறிப்பில் மாற்றம் வந்தால் உங்கள் மதிப்பெண்ணும் மாறலாம்.</p>
+  </section>
+
+  <section class="card">
+    <h2>தினமும் பயிற்சி செய்ய</h2>
+    <p style="margin:0">தமிழில் வினாடி வினா, முந்தைய ஆண்டு கேள்விகள், முழு மாதிரித் தேர்வு. விளம்பரங்களுடன் இலவசம்.</p>
+    <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.vetritnpsc.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dmark_calculator%26utm_campaign%3Dgroup4_2027" target="_blank" rel="noopener">Vetri TNPSC app-ஐப் பார்க்க</a></div>
+  </section>
+</main>
+
+<footer><div class="wrap">இது தனிப்பட்ட கல்வி முயற்சி. TNPSC அல்லது தமிழ்நாடு அரசுடன் தொடர்பு இல்லை. <a href="./">முகப்பு</a> · <a href="privacy-policy.html">Privacy Policy</a></div></footer>
+
+<script>
+// Rules: TNPSC Notification 11/2026, para 6, 6.1 and Annexure IV 1.10.2.2.
+function calcMarks(a, b, c, blank) {
+  const gate = a * 1.5 >= 60;
+  const marks = { a: a * 1.5, b: gate ? b * 1.5 : 0, c: gate ? c * 1.5 : 0, cut: blank * 0.5 };
+  const total = Math.max(0, marks.a + marks.b + marks.c - marks.cut);
+  return { gate, marks, total, pass: gate && total >= 90 };
+}
+</script>
+<script>
+(function () {
+  const MAX = { a: 100, b: 75, c: 25, n: 200 };
+  const KEY = 'vetri_mark_calc';
+  const $ = id => document.getElementById(id);
+  const val = id => Number($(id).value) || 0;
+
+  function clean(id) {
+    const digits = $(id).value.replace(/\D/g, '');
+    $(id).value = digits === '' ? '' : String(Math.min(MAX[id], Number(digits)));
+  }
+
+  function render() {
+    const a = val('a'), b = val('b'), c = val('c'), n = val('n');
+    const started = ['a', 'b', 'c', 'n'].some(id => $(id).value !== '');
+    const left = 200 - a - b - c;
+    const bad = n > left;
+    $('err').hidden = !bad;
+    if (bad) $('err').textContent = 'மொத்தம் 200 கேள்விகள்தான். நிரப்பாதவை ' + left + '-க்கு மேல் இருக்க முடியாது.';
+    const share = $('share');
+    share.setAttribute('aria-disabled', String(bad || !started));
+    share.tabIndex = bad || !started ? -1 : 0;
+
+    const r = calcMarks(a, b, c, n);
+    $('total').textContent = bad ? '–' : r.total;
+    $('ma').textContent = r.marks.a + ' / 150';
+    $('mb').textContent = !started || r.gate ? r.marks.b + ' / 112.5' : 'திருத்தப்படாது';
+    $('mc').textContent = !started || r.gate ? r.marks.c + ' / 37.5' : 'திருத்தப்படாது';
+    $('mn').textContent = r.marks.cut ? '−' + r.marks.cut : '0';
+
+    let cls = 'none', msg = 'மேலே எண்களை உள்ளிட்டால் மதிப்பெண் இங்கே தெரியும்.';
+    if (bad) msg = 'மேலே உள்ள எண்களைச் சரிபார்க்கவும்.';
+    else if (started && !r.gate) {
+      cls = 'bad';
+      msg = 'தமிழில் 60 மதிப்பெண் வேண்டும். இன்னும் ' + (40 - a) + ' சரியான விடைகள் தேவை. அதனால் மற்ற பகுதிகள் திருத்தப்படாது.';
+    } else if (started && !r.pass) {
+      cls = 'bad';
+      msg = 'தமிழ்த் தகுதி உண்டு. ஆனால் மொத்தம் 90 மதிப்பெண் வேண்டும்; இன்னும் ' + (90 - r.total) + ' தேவை.';
+    } else if (started) {
+      cls = 'good';
+      msg = 'குறைந்தபட்சத் தகுதி உண்டு: தமிழில் 60, மொத்தம் 90 இரண்டும் கிடைத்துள்ளன.';
+    }
+    $('verdict').className = 'verdict ' + cls;
+    $('verdict').textContent = msg;
+
+    share.href = 'https://wa.me/?text=' + encodeURIComponent(
+      'TNPSC Group 4: என் மதிப்பெண் (தோராயம்) ' + r.total + '/300\n' +
+      'உங்கள் மதிப்பெண்ணைக் கணக்கிட: https://vetri-tnpsc-content.vercel.app/mark-calculator.html');
+    try { localStorage.setItem(KEY, JSON.stringify([$('a').value, $('b').value, $('c').value, $('n').value])); } catch (e) {}
+  }
+
+  ['a', 'b', 'c', 'n'].forEach(id => $(id).addEventListener('input', () => { clean(id); render(); }));
+  document.querySelectorAll('.step button').forEach(btn => btn.addEventListener('click', () => {
+    const id = btn.dataset.for;
+    $(id).value = String(Math.min(MAX[id], Math.max(0, val(id) + Number(btn.dataset.d))));
+    render();
+  }));
+  $('reset').addEventListener('click', () => {
+    ['a', 'b', 'c', 'n'].forEach(id => { $(id).value = ''; });
+    render();
+    $('a').focus();
+  });
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY));
+    if (Array.isArray(saved)) ['a', 'b', 'c', 'n'].forEach((id, i) => { $(id).value = String(saved[i] || ''); clean(id); });
+  } catch (e) {}
+  render();
+})();
+</script>
+</body>
+</html>
