@@ -259,6 +259,12 @@ function calcMarks(a, b, c, blank) {
 
   ['a', 'b', 'c', 'n'].forEach(id => $(id).addEventListener('input', () => { clean(id); render(); }));
   ['a', 'b', 'c'].forEach(id => $(id + 'r').addEventListener('input', () => { $(id).value = $(id + 'r').value; render(); }));
+  // A page scroll that starts on a slider also moves the slider; the browser then cancels the touch, so put the number back.
+  ['a', 'b', 'c'].forEach(id => {
+    let before = '';
+    $(id + 'r').addEventListener('pointerdown', () => { before = $(id).value; });
+    $(id + 'r').addEventListener('pointercancel', () => { $(id).value = before; render(); });
+  });
   document.querySelectorAll('.slide button').forEach(btn => btn.addEventListener('click', () => {
     const id = btn.dataset.for;
     $(id).value = String(Math.min(MAX[id], Math.max(0, val(id) + Number(btn.dataset.d))));
