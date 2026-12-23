@@ -227,6 +227,10 @@ function calcMarks(a, b, c, blank) {
     $(id).value = String(Math.min(MAX[id], Math.max(0, val(id) + Number(btn.dataset.d))));
     render();
   }));
+  // A number box that keeps focus makes the phone reopen the keyboard and jump back to it.
+  document.querySelectorAll('.slide').forEach(row => row.addEventListener('pointerdown', () => {
+    if (document.activeElement.matches('.num')) document.activeElement.blur();
+  }));
   $('reset').addEventListener('click', () => {
     ['a', 'b', 'c', 'n'].forEach(id => { $(id).value = ''; });
     render();
