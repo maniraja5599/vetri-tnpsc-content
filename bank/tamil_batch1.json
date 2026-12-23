@@ -1,0 +1,1906 @@
+{
+  "schema_version": 2,
+  "count": 50,
+  "questions": [
+    {
+      "id": "tam-b1-001",
+      "subj": "tamil",
+      "topic": "பிரித்து எழுதுதல்",
+      "part": "A",
+      "q": {
+        "ta": "‘வெங்கதிர்’ – பிரித்து எழுதுக.",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "வெம்மை + கதிர்",
+          "வெங் + கதிர்",
+          "வெண்மை + கதிர்",
+          "வெம் + கதிர்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வெம்மை (வெப்பம்) என்னும் பண்புப்பெயர் விகுதி கெட்டு, வெம்மை + கதிர் = வெங்கதிர் ஆகும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 12,
+        "term": null,
+        "book": "Samacheer 12th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-002",
+      "subj": "tamil",
+      "topic": "பிரித்து எழுதுதல்",
+      "part": "A",
+      "q": {
+        "ta": "‘பைங்கிளி’ – பிரித்து எழுதுக.",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பசுமை + கிளி",
+          "பைய + கிளி",
+          "பை + கிளி",
+          "பைங் + கிளி"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பசுமை + கிளி = பைங்கிளி. பண்புப்பெயர்ப் புணர்ச்சி விதிப்படி ‘பசுமை’ என்பது ‘பைங்’ எனத் திரிந்தது.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-003",
+      "subj": "tamil",
+      "topic": "சேர்த்து எழுதுதல்",
+      "part": "A",
+      "q": {
+        "ta": "‘கல் + தூண்’ – சேர்த்து எழுதுக.",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "கல்தூண்",
+          "கற்தூண்",
+          "கல்த்தூண்",
+          "கற்றூண்"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "லகர ஈற்றின் முன் தகரம் வரும்போது இரண்டும் றகரமாகத் திரியும்: கல் + தூண் = கற்றூண்.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-004",
+      "subj": "tamil",
+      "topic": "சேர்த்து எழுதுதல்",
+      "part": "A",
+      "q": {
+        "ta": "‘பொருள் + செல்வம்’ – சேர்த்து எழுதுக.",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பொருற்செல்வம்",
+          "பொருள்செல்வம்",
+          "பொருட்செல்வம்",
+          "பொருளச்செல்வம்"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "ளகர ஈறு வல்லினம் வரும்போது டகரமாகத் திரியும்: பொருள் + செல்வம் = பொருட்செல்வம்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer 7th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-005",
+      "subj": "tamil",
+      "topic": "புணர்ச்சி",
+      "part": "A",
+      "q": {
+        "ta": "‘பொன் + குடம் = பொற்குடம்’ – இதில் அமைந்துள்ள விகாரப் புணர்ச்சி எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "தோன்றல்",
+          "திரிதல்",
+          "இயல்பு",
+          "கெடுதல்"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "னகரம் (ன்) றகரமாக (ற்) மாறியதால் இது திரிதல் விகாரம் ஆகும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-006",
+      "subj": "tamil",
+      "topic": "குற்றியலுகரம்",
+      "part": "A",
+      "q": {
+        "ta": "‘மார்பு’ என்பது எவ்வகைக் குற்றியலுகரம்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "இடைத்தொடர்க் குற்றியலுகரம்",
+          "உயிர்த்தொடர்க் குற்றியலுகரம்",
+          "மென்தொடர்க் குற்றியலுகரம்",
+          "வன்தொடர்க் குற்றியலுகரம்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "ஈற்று ‘பு’ என்பதற்கு முன் இடையின மெய் ‘ர்’ வந்துள்ளதால் இது இடைத்தொடர்க் குற்றியலுகரம்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-007",
+      "subj": "tamil",
+      "topic": "வழக்கு",
+      "part": "A",
+      "q": {
+        "ta": "‘முன்றில்’ என்னும் சொல் எதற்கு எடுத்துக்காட்டு?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "மங்கலம்",
+          "மரூஉ",
+          "இலக்கணப்போலி",
+          "குழூஉக்குறி"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "‘இல்முன்’ (இல்லத்தின் முன்) என்பது முன்பின்னாக மாறி ‘முன்றில்’ என வழங்குவதால் இலக்கணப்போலி. இது ‘முன்பின்னாகத் தொக்க போலி’ எனவும் படும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer 7th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-008",
+      "subj": "tamil",
+      "topic": "ஊர்ப்பெயரின் மரூஉ",
+      "part": "A",
+      "q": {
+        "ta": "‘புதுகை’ என்பது எந்த ஊர்ப்பெயரின் மரூஉ?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "புதுக்கோட்டை",
+          "புதுக்குடி",
+          "புதுப்பேட்டை",
+          "புதுச்சேரி"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "புதுக்கோட்டை – புதுகை. புதுச்சேரியின் மரூஉ ‘புதுவை’.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-009",
+      "subj": "tamil",
+      "topic": "மரபுச் சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "மரபுப்படி புலியின் இளமைப் பெயர் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "மகவு",
+          "பறழ்",
+          "குஞ்சு",
+          "கன்று"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "புலிப்பறழ், சிங்கக்குருளை, யானைக்கன்று, கீரிப்பிள்ளை என்பன இளமைப் பெயர் மரபுகள்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-010",
+      "subj": "tamil",
+      "topic": "மரபுச் சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "மயில் எழுப்பும் ஒலியைக் குறிக்கும் சரியான மரபுச் சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "கொக்கரிக்கும்",
+          "கூவும்",
+          "அலறும்",
+          "அகவும்"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "மயில் அகவும்; குயில் கூவும்; ஆந்தை அலறும்; கோழி கொக்கரிக்கும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-011",
+      "subj": "tamil",
+      "topic": "மரபுச் சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "சரியான வினைமரபைத் தேர்ந்தெடுக்க: ‘கூடை ____’",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "வேய்ந்தான்",
+          "முடைந்தான்",
+          "கொய்தான்",
+          "வனைந்தான்"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "கூடை முடைதல், பானை வனைதல், கூரை வேய்தல், பூக் கொய்தல் என்பன வினைமரபுகள்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-012",
+      "subj": "tamil",
+      "topic": "மரபுச் சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "வைக்கோலின் தொகுப்பைக் குறிக்கும் மரபுச் சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "கொத்து",
+          "போர்",
+          "மந்தை",
+          "குலை"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "வைக்கோல் போர், திராட்சைக் குலை, ஆட்டு மந்தை, சாவிக் கொத்து என்பன தொகுப்பு மரபுகள்.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-013",
+      "subj": "tamil",
+      "topic": "தமிழ்ச் சொல்வளம்",
+      "part": "A",
+      "q": {
+        "ta": "வாழைப் பிஞ்சைக் குறிக்கும் சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "கச்சல்",
+          "குரும்பை",
+          "வடு",
+          "மூசு"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வாழைப்பிஞ்சு கச்சல்; மாம்பிஞ்சு வடு; பலாப்பிஞ்சு மூசு; தென்னை, பனையின் இளம்பிஞ்சு குரும்பை.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-014",
+      "subj": "tamil",
+      "topic": "தமிழ்ச் சொல்வளம்",
+      "part": "A",
+      "q": {
+        "ta": "மூங்கிலின் அடியைக் குறிக்கும் சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "கழை",
+          "கோல்",
+          "தாள்",
+          "தண்டு"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "மூங்கிலின் அடி கழை; நெல், கேழ்வரகின் அடி தாள்; கீரை, வாழையின் அடி தண்டு; நெட்டி, மிளகாய்ச் செடியின் அடி கோல்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-015",
+      "subj": "tamil",
+      "topic": "யாப்பிலக்கணம்",
+      "part": "A",
+      "q": {
+        "ta": "சீர்களிலோ அடிகளிலோ இரண்டாம் எழுத்து ஒன்றி வருவது எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "எதுகை",
+          "இயைபு",
+          "மோனை",
+          "முரண்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "இரண்டாம் எழுத்து ஒன்றி வருவது எதுகை; முதல் எழுத்து ஒன்றி வருவது மோனை; இறுதி ஒன்றி வருவது இயைபு.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-016",
+      "subj": "tamil",
+      "topic": "யாப்பிலக்கணம்",
+      "part": "A",
+      "q": {
+        "ta": "வஞ்சிப்பாவிற்கு உரிய ஓசை எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "அகவலோசை",
+          "துள்ளலோசை",
+          "செப்பலோசை",
+          "தூங்கலோசை"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "வெண்பா – செப்பல்; ஆசிரியப்பா – அகவல்; கலிப்பா – துள்ளல்; வஞ்சிப்பா – தூங்கல்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-017",
+      "subj": "tamil",
+      "topic": "வழக்கு",
+      "part": "A",
+      "q": {
+        "ta": "‘கால் கழுவி வந்தேன்’ என்பது எவ்வகைத் தகுதி வழக்கு?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "இடக்கரடக்கல்",
+          "மங்கலம்",
+          "குழூஉக்குறி",
+          "மரூஉ"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பிறர் முன் சொல்லத் தகாத சொல்லை மறைத்து, தகுதியான வேறு சொல்லால் கூறுவது இடக்கரடக்கல்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer 7th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-018",
+      "subj": "tamil",
+      "topic": "வினா வகை",
+      "part": "A",
+      "q": {
+        "ta": "ஆசிரியர் தமக்கு விடை தெரிந்தும், மாணவரின் அறிவை அறிய ‘இக்கவிதையின் பொருள் யாது?’ எனக் கேட்பது எவ்வகை வினா?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "அறியா வினா",
+          "ஐய வினா",
+          "கொளல் வினா",
+          "அறிவினா"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "தான் விடை அறிந்திருந்தும், பிறருக்கு அது தெரியுமா என அறியக் கேட்பது அறிவினா.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-019",
+      "subj": "tamil",
+      "topic": "விடை வகை",
+      "part": "A",
+      "q": {
+        "ta": "‘இது செய்வாயா?’ என்று வினவியபோது ‘நீயே செய்’ என்று கூறுவது எவ்வகை விடை?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நேர் விடை",
+          "இனமொழி விடை",
+          "ஏவல் விடை",
+          "மறை விடை"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "மாட்டேன் என்பதை ஏவுவதன் மூலம் உணர்த்துவது ஏவல் விடை.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-020",
+      "subj": "tamil",
+      "topic": "ஆகுபெயர்",
+      "part": "A",
+      "q": {
+        "ta": "‘தலைக்கு ஒரு பழம் கொடு’ – இதில் ‘தலை’ என்பது எவ்வகை ஆகுபெயர்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "சினையாகுபெயர்",
+          "பொருளாகுபெயர்",
+          "காலவாகுபெயர்",
+          "இடவாகுபெயர்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "‘தலை’ என்னும் உறுப்பின் (சினை) பெயர் அதனை உடைய மனிதரைக் குறிப்பதால் சினையாகுபெயர்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer 7th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-021",
+      "subj": "tamil",
+      "topic": "ஆகுபெயர்",
+      "part": "A",
+      "q": {
+        "ta": "‘மஞ்சள் பூசினாள்’ – இதில் ‘மஞ்சள்’ என்பது எவ்வகை ஆகுபெயர்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "கருவியாகுபெயர்",
+          "சினையாகுபெயர்",
+          "பண்பாகுபெயர்",
+          "தொழிலாகுபெயர்"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "மஞ்சள் என்னும் நிறத்தின் (பண்பு) பெயர் அந்நிறமுடைய கிழங்கிற்கு ஆகி வந்ததால் பண்பாகுபெயர்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-022",
+      "subj": "tamil",
+      "topic": "அளபெடை",
+      "part": "A",
+      "q": {
+        "ta": "‘உரனசைஇ’ என்பது எவ்வகை அளபெடை?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "சொல்லிசை அளபெடை",
+          "ஒற்றளபெடை",
+          "செய்யுளிசை அளபெடை",
+          "இன்னிசை அளபெடை"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பெயர்ச்சொல் (நசை) வினையெச்சமாகத் (நசைஇ – விரும்பி) திரிந்து அளபெடுப்பதால் சொல்லிசை அளபெடை.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-023",
+      "subj": "tamil",
+      "topic": "அளபெடை",
+      "part": "A",
+      "q": {
+        "ta": "‘கெடுப்பதூஉம்’ என்பது எவ்வகை அளபெடை?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "ஒற்றளபெடை",
+          "இன்னிசை அளபெடை",
+          "இசைநிறை அளபெடை",
+          "சொல்லிசை அளபெடை"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "ஓசை குறையாத இடத்திலும் இனிய ஓசைக்காகக் குறில் நெடிலாகி அளபெடுப்பது இன்னிசை அளபெடை.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-024",
+      "subj": "tamil",
+      "topic": "இலக்கணக் குறிப்பு",
+      "part": "A",
+      "q": {
+        "ta": "‘ஓடாக் குதிரை’ என்பதன் இலக்கணக் குறிப்பு யாது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பண்புத்தொகை",
+          "ஈறுகெட்ட எதிர்மறைப் பெயரெச்சம்",
+          "வினையெச்சம்",
+          "வினைத்தொகை"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "‘ஓடாத’ என்பதன் ஈற்று எழுத்து ‘த’ கெட்டு ‘ஓடா’ என நின்று பெயரைத் தழுவுவதால் ஈறுகெட்ட எதிர்மறைப் பெயரெச்சம்.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-025",
+      "subj": "tamil",
+      "topic": "அணி இலக்கணம்",
+      "part": "A",
+      "q": {
+        "ta": "இயல்பாக நிகழும் நிகழ்ச்சியின் மீது கவிஞர் தம் குறிப்பை ஏற்றிக் கூறும் அணி எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "உவமை அணி",
+          "தற்குறிப்பேற்ற அணி",
+          "தீவக அணி",
+          "நிரல்நிறை அணி"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "கோவலன் மதுரைக்கு வருவதைக் கொடிகள் கைகாட்டித் தடுத்தன எனச் சிலப்பதிகாரம் கூறுவது தற்குறிப்பேற்ற அணிக்கு எடுத்துக்காட்டு.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-026",
+      "subj": "tamil",
+      "topic": "அணி இலக்கணம்",
+      "part": "A",
+      "q": {
+        "ta": "தீவக அணி எத்தனை வகைப்படும்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "இரண்டு",
+          "ஐந்து",
+          "நான்கு",
+          "மூன்று"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "முதல்நிலைத் தீவகம், இடைநிலைத் தீவகம், கடைநிலைத் தீவகம் என மூன்று வகைப்படும்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-027",
+      "subj": "tamil",
+      "topic": "புறத்திணை",
+      "part": "A",
+      "q": {
+        "ta": "பகைவர் கவர்ந்து சென்ற ஆநிரைகளை மீட்கச் செல்லும் திணை எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "வெட்சித் திணை",
+          "உழிஞைத் திணை",
+          "கரந்தைத் திணை",
+          "வஞ்சித் திணை"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "ஆநிரை கவர்தல் வெட்சி; ஆநிரை மீட்டல் கரந்தை; மண்ணாசையால் போருக்குச் செல்லல் வஞ்சி; மதிலை முற்றுகையிடல் உழிஞை.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-028",
+      "subj": "tamil",
+      "topic": "அகத்திணை",
+      "part": "A",
+      "q": {
+        "ta": "கார்காலத்திற்கு உரிய மாதங்கள் எவை?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "மாசி, பங்குனி",
+          "மார்கழி, தை",
+          "ஐப்பசி, கார்த்திகை",
+          "ஆவணி, புரட்டாசி"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "கார் – ஆவணி, புரட்டாசி; குளிர் – ஐப்பசி, கார்த்திகை; முன்பனி – மார்கழி, தை; பின்பனி – மாசி, பங்குனி.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-029",
+      "subj": "tamil",
+      "topic": "அகத்திணை",
+      "part": "A",
+      "q": {
+        "ta": "குறிஞ்சித் திணைக்கு உரிய சிறுபொழுது எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நண்பகல்",
+          "வைகறை",
+          "யாமம்",
+          "மாலை"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "குறிஞ்சி – யாமம்; முல்லை – மாலை; மருதம் – வைகறை; நெய்தல் – எற்பாடு; பாலை – நண்பகல்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-030",
+      "subj": "tamil",
+      "topic": "கலைச்சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "‘Whirlwind’ என்பதன் சரியான கலைச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "கடற்காற்று",
+          "சுழல்காற்று",
+          "புயல்",
+          "நிலக்காற்று"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "Whirlwind – சுழல்காற்று; Land breeze – நிலக்காற்று; Sea breeze – கடற்காற்று; Storm – புயல்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-031",
+      "subj": "tamil",
+      "topic": "கலைச்சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "‘Infrared rays’ என்பதன் சரியான கலைச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "விண்வெளிக் கதிர்கள்",
+          "புற ஊதாக் கதிர்கள்",
+          "ஊடுகதிர்கள்",
+          "அகச்சிவப்புக் கதிர்கள்"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "Infrared rays – அகச்சிவப்புக் கதிர்கள்; Ultraviolet rays – புற ஊதாக் கதிர்கள்; Cosmic rays – விண்வெளிக் கதிர்கள்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-032",
+      "subj": "tamil",
+      "topic": "கலைச்சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "‘Consulate’ என்பதன் சரியான கலைச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "அமைச்சரவை",
+          "நிலப்பகுதி",
+          "வணிகக் குழு",
+          "துணைத்தூதரகம்"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "Consulate – துணைத்தூதரகம்; Guild – வணிகக் குழு; Cabinet – அமைச்சரவை; Territory – நிலப்பகுதி.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-033",
+      "subj": "tamil",
+      "topic": "கலைச்சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "‘Patent’ என்பதன் சரியான கலைச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பாசனம்",
+          "ஒப்பந்தம்",
+          "காப்புரிமை",
+          "ஆவணம்"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "Patent – காப்புரிமை; Document – ஆவணம்; Irrigation – பாசனம்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-034",
+      "subj": "tamil",
+      "topic": "கலைச்சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "‘Epigraphy’ என்பதன் சரியான கலைச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நடுகல்",
+          "புடைப்புச் சிற்பம்",
+          "கல்வெட்டியல்",
+          "அகழாய்வு"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "Epigraphy – கல்வெட்டியல்; Excavation – அகழாய்வு; Hero Stone – நடுகல்; Embossed sculpture – புடைப்புச் சிற்பம்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-035",
+      "subj": "tamil",
+      "topic": "கலைச்சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "‘Browser’ என்பதன் சரியான கலைச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "ஏவி",
+          "இணையவெளி",
+          "உலவி",
+          "வையக விரிவு வலை"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "Browser – உலவி; Cursor – ஏவி அல்லது சுட்டி; Cyberspace – இணையவெளி.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-036",
+      "subj": "tamil",
+      "topic": "கலைச்சொற்கள்",
+      "part": "A",
+      "q": {
+        "ta": "‘Thesis’ என்பதன் சரியான கலைச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "அழகியல்",
+          "ஆய்வேடு",
+          "தொன்மம்",
+          "சின்னம்"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "Thesis – ஆய்வேடு; Emblem – சின்னம்; Aesthetics – அழகியல்; Myth – தொன்மம்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-037",
+      "subj": "tamil",
+      "topic": "ஓரெழுத்து ஒருமொழி",
+      "part": "A",
+      "q": {
+        "ta": "‘சோ’ என்னும் ஓரெழுத்து ஒருமொழியின் பொருள் யாது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "மலர்",
+          "மதில்",
+          "சோலை",
+          "அரசன்"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "சோ – மதில்; கா – சோலை; வீ – மலர்; கோ – அரசன்.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-038",
+      "subj": "tamil",
+      "topic": "சொல்லும் பொருளும்",
+      "part": "A",
+      "q": {
+        "ta": "‘விசும்பு’ என்பதன் பொருள் யாது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "காடு",
+          "மலை",
+          "கடல்",
+          "வானம்"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "விசும்பு என்றால் வானம். ‘விசும்பின் துளிவீழின் அல்லால்’ என்பது திருக்குறள் (வான்சிறப்பு).",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-039",
+      "subj": "tamil",
+      "topic": "சொல்லும் பொருளும்",
+      "part": "A",
+      "q": {
+        "ta": "‘களிறு’ என்னும் சொல் எதைக் குறிக்கும்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "ஆண் மான்",
+          "பெண் யானை",
+          "ஆண் யானை",
+          "குதிரை"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "களிறு – ஆண் யானை; பிடி – பெண் யானை; கலை – ஆண் மான்; புரவி – குதிரை.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-040",
+      "subj": "tamil",
+      "topic": "ஒலி வேறுபாடு",
+      "part": "A",
+      "q": {
+        "ta": "‘விலை – விளை – விழை’ என்பவற்றுள் ‘விழை’ என்பதன் பொருள் யாது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "விரும்பு",
+          "விலகு",
+          "பொருளின் மதிப்பு",
+          "உண்டாக்கு"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "விலை – பொருளின் மதிப்பு; விளை – உண்டாக்கு, பயிராக்கு; விழை – விரும்பு.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-041",
+      "subj": "tamil",
+      "topic": "எதிர்ச்சொல்",
+      "part": "A",
+      "q": {
+        "ta": "‘ஆக்கம்’ என்பதன் எதிர்ச்சொல் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "உயர்வு",
+          "செல்வம்",
+          "கேடு",
+          "வளர்ச்சி"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "ஆக்கம் என்றால் வளர்ச்சி, செல்வம்; அதன் எதிர்ச்சொல் கேடு. ‘கேடும் பெருக்கமும் இல்லல்ல’ என்னும் குறளில் ‘கேடு’ அழிவைக் குறிக்கிறது.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-042",
+      "subj": "tamil",
+      "topic": "ஒருமை – பன்மை",
+      "part": "A",
+      "q": {
+        "ta": "ஒருமை, பன்மைப் பிழையற்ற தொடர் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பறவைகள் வானில் பறக்கிறது",
+          "பறவைகள் வானில் பறந்தன",
+          "பறவைகள் வானில் பறந்தது",
+          "பறவை வானில் பறந்தன"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "பன்மை எழுவாய்க்குப் பன்மை வினைமுற்று வரவேண்டும்: பறவைகள் – பறந்தன; பறவை – பறந்தது.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-043",
+      "subj": "tamil",
+      "topic": "பிழை திருத்தம்",
+      "part": "A",
+      "q": {
+        "ta": "எழுத்து வழக்கின்படி, ‘அன்று, அல்ல’ என்னும் சொற்கள் பிழையின்றி அமைந்த தொடர் எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "இவை பழங்கள் அன்று",
+          "இது பழம் அன்று",
+          "இவை பழம் அன்று",
+          "இது பழம் அல்ல"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "எழுத்து வழக்கில் ஒருமைக்கு ‘அன்று’, பன்மைக்கு ‘அல்ல’ வரும்: இது பழம் அன்று; இவை பழங்கள் அல்ல.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-044",
+      "subj": "tamil",
+      "topic": "மொழிபெயர்ப்பு",
+      "part": "A",
+      "q": {
+        "ta": "‘Make hay while the sun shines’ என்பதற்கு இணையான தமிழ்ப் பழமொழி எது?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "முயற்சி திருவினையாக்கும்",
+          "மின்னுவதெல்லாம் பொன்னல்ல",
+          "காற்றுள்ளபோதே தூற்றிக்கொள்",
+          "அடிமேல் அடி அடித்தால் அம்மியும் நகரும்"
+        ],
+        "en": null
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "வாய்ப்பு இருக்கும்போதே அதைப் பயன்படுத்திக்கொள்ள வேண்டும் என்பதே இரண்டின் பொருளும்.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-045",
+      "subj": "tamil",
+      "topic": "நூலும் ஆசிரியரும்",
+      "part": "A",
+      "q": {
+        "ta": "‘நீதிநெறி விளக்கம்’ நூலின் ஆசிரியர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "குமரகுருபரர்",
+          "சிவப்பிரகாசர்",
+          "அதிவீரராம பாண்டியர்",
+          "ஔவையார்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "நீதிநெறி விளக்கம், மீனாட்சியம்மை பிள்ளைத்தமிழ், மதுரைக் கலம்பகம் ஆகியவற்றை இயற்றியவர் குமரகுருபரர்.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-046",
+      "subj": "tamil",
+      "topic": "நூலும் ஆசிரியரும்",
+      "part": "A",
+      "q": {
+        "ta": "‘பட்டினப்பாலை’ நூலை இயற்றியவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "மாங்குடி மருதனார்",
+          "நக்கீரர்",
+          "நப்பூதனார்",
+          "கடியலூர் உருத்திரங்கண்ணனார்"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "பட்டினப்பாலையை இயற்றியவர் கடியலூர் உருத்திரங்கண்ணனார்; பாட்டுடைத் தலைவன் கரிகால் சோழன்.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-047",
+      "subj": "tamil",
+      "topic": "நூலும் ஆசிரியரும்",
+      "part": "A",
+      "q": {
+        "ta": "‘திரிகடுகம்’ நூலின் ஆசிரியர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நல்லாதனார்",
+          "காரியாசான்",
+          "முன்றுறை அரையனார்",
+          "கணிமேதாவியார்"
+        ],
+        "en": null
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "திரிகடுகம் – நல்லாதனார்; ஏலாதி – கணிமேதாவியார்; சிறுபஞ்சமூலம் – காரியாசான்; பழமொழி நானூறு – முன்றுறை அரையனார்.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-048",
+      "subj": "tamil",
+      "topic": "நூலும் ஆசிரியரும்",
+      "part": "A",
+      "q": {
+        "ta": "‘கண்ணீர்ப் பூக்கள்’ என்னும் கவிதை நூலின் ஆசிரியர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "அப்துல் ரகுமான்",
+          "நா. காமராசன்",
+          "சிற்பி பாலசுப்பிரமணியம்",
+          "மு. மேத்தா"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "கண்ணீர்ப் பூக்கள் – மு. மேத்தா; பால்வீதி – அப்துல் ரகுமான்; கறுப்பு மலர்கள் – நா. காமராசன்.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-049",
+      "subj": "tamil",
+      "topic": "நூலும் ஆசிரியரும்",
+      "part": "A",
+      "q": {
+        "ta": "‘அகல்விளக்கு’ என்னும் புதினத்தின் ஆசிரியர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "நா. பார்த்தசாரதி",
+          "மு. வரதராசன்",
+          "ஜெயகாந்தன்",
+          "கல்கி"
+        ],
+        "en": null
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "மு. வரதராசன் எழுதிய ‘அகல்விளக்கு’ 1961-ஆம் ஆண்டுக்கான சாகித்திய அகாதெமி விருது பெற்றது.",
+        "en": null
+      },
+      "src": {
+        "type": "legacy",
+        "std": null,
+        "term": null,
+        "book": null,
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "tam-b1-050",
+      "subj": "tamil",
+      "topic": "நூலும் ஆசிரியரும்",
+      "part": "A",
+      "q": {
+        "ta": "‘மனோன்மணீயம்’ நாடகத்தை இயற்றியவர் யார்?",
+        "en": null
+      },
+      "opts": {
+        "ta": [
+          "பம்மல் சம்பந்தனார்",
+          "சங்கரதாஸ் சுவாமிகள்",
+          "பரிதிமாற்கலைஞர்",
+          "பெ. சுந்தரனார்"
+        ],
+        "en": null
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "பெ. சுந்தரனார் இயற்றிய மனோன்மணீயம், லிட்டன் பிரபு எழுதிய ‘இரகசிய வழி’ (The Secret Way) கதையைத் தழுவியது.",
+        "en": null
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 11,
+        "term": null,
+        "book": "Samacheer 11th Tamil",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    }
+  ]
+}
