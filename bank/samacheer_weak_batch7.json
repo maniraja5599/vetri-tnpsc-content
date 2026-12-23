@@ -470,7 +470,7 @@
       "topic": "geography.rivers",
       "part": "B",
       "q": {
-        "ta": "இந்தியாவின் 'துக்கம்' (Sorrow of Bihar) என அழைக்கப்படும் ஆறு எது?",
+        "ta": "'பீகாரின் துயரம்' (Sorrow of Bihar) என அழைக்கப்படும் ஆறு எது?",
         "en": "Which river is known as the 'Sorrow of Bihar'?"
       },
       "opts": {
@@ -489,7 +489,7 @@
       },
       "ans": 1,
       "exp": {
-        "ta": "அடிக்கடி பாதை மாறி வெள்ளப்பெருக்கு ஏற்படுத்துவதால் கோசி ஆறு பீகாரின் துக்கம் என அழைக்கப்படுகிறது. தாமோதர் வங்காளத்தின் துக்கம்.",
+        "ta": "அடிக்கடி பாதை மாறி வெள்ளப்பெருக்கு ஏற்படுத்துவதால் கோசி ஆறு பீகாரின் துயரம் என அழைக்கப்படுகிறது. தாமோதர் வங்காளத்தின் துயரம்.",
         "en": "The Kosi River is called the Sorrow of Bihar for its frequent floods and shifting course; Damodar is the Sorrow of Bengal."
       },
       "src": {
@@ -504,7 +504,7 @@
       "pyq": null,
       "diff": 1,
       "verified": "samacheer",
-      "rev": 1
+      "rev": 2
     },
     {
       "id": "ge-10-0060",

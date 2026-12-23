@@ -44,6 +44,12 @@ def build_chapter_map(detail: list[dict]) -> list[dict]:
         for iyal in pal["chapterGroup"]["detail"]:
             iyal_ta = iyal["name"]
             for ch in iyal["chapters"]["detail"]:
+                # data/detail.json splits பொருட்பால் into seven groups; the school books
+                # follow Parimelazhagar's three: அரசியல் 39-63, அங்கவியல் 64-95, ஒழிபியல் 96-108.
+                if 64 <= ch["number"] <= 95:
+                    iyal_ta = "அங்கவியல்"
+                elif 96 <= ch["number"] <= 108:
+                    iyal_ta = "ஒழிபியல்"
                 chapters.append({
                     "start": ch["start"],
                     "end": ch["end"],
