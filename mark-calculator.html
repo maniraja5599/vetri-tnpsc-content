@@ -18,7 +18,8 @@
 <meta property="og:image" content="https://vetri-tnpsc-content.vercel.app/og-image.png">
 <style>
   :root { --indigo: #4338CA; --deep: #312E9E; --ink: #17163A; --soft: #5B5A78; --line: #E3E2F1; --bg: #F6F6FB;
-    --ta: #F59E0B; --gs: #22D3EE; --ap: #F9A8D4; }
+    --ta: #F59E0B; --gs: #22D3EE; --ap: #F9A8D4;
+    --shade: 0 1px 2px rgba(23,22,58,.06), 0 6px 18px rgba(23,22,58,.06); }
   * { box-sizing: border-box; min-width: 0; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 "Inter", "Noto Sans Tamil", "Segoe UI", sans-serif; }
   a { color: var(--indigo); }
@@ -26,16 +27,19 @@
   button, input { font: inherit; color: inherit; }
   :focus-visible { outline: 3px solid #F59E0B; outline-offset: 2px; }
 
-  .score { background: var(--indigo); color: #fff; padding: 14px 18px 22px; }
+  .score { background: linear-gradient(160deg, #4F46E5, #3A2FB8); color: #fff; padding: 16px 18px 40px; }
   .in { max-width: 460px; margin: 0 auto; }
-  .brand { display: inline-flex; align-items: center; gap: 9px; color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; min-height: 40px; }
-  .brand img { width: 30px; height: 30px; border-radius: 9px; }
-  h1 { font-size: 17px; font-weight: 700; line-height: 1.4; margin-top: 4px; }
-  .total { display: flex; align-items: baseline; gap: 8px; line-height: 1; margin: 8px 0 14px; font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-variant-numeric: tabular-nums; }
+  .head { display: flex; align-items: center; gap: 10px; }
+  .head img { display: block; width: 34px; height: 34px; border-radius: 10px; }
+  .head a { color: #D5D3FF; text-decoration: none; font-weight: 600; font-size: 13px; }
+  h1 { font-size: min(17px, 4.2vw); font-weight: 700; line-height: 1.35; }
+  .total { display: flex; align-items: baseline; gap: 8px; line-height: 1; margin: 16px 0 16px; font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-variant-numeric: tabular-nums; }
   .total b { font-size: 64px; font-weight: 800; letter-spacing: -.04em; }
   .total span { font-size: 20px; font-weight: 700; color: #D5D3FF; }
-  .omr { display: grid; gap: 10px; }
-  .omr div { display: grid; grid-template-columns: repeat(25, 1fr); gap: 4px; }
+  .omr { display: grid; gap: 12px; }
+  .omr p { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; line-height: 1.4; margin-bottom: 6px; color: #E4E2FF; }
+  .omr p b { color: #fff; font-variant-numeric: tabular-nums; }
+  .omr .dots { display: grid; grid-template-columns: repeat(25, 1fr); gap: 4px; }
   .omr i { aspect-ratio: 1; border-radius: 50%; background: #6E66DE; }
   .omr i.a { background: var(--ta); }
   .omr i.b { background: var(--gs); }
@@ -45,42 +49,51 @@
   .verdict.good { background: #D1FADF; color: #05472A; }
   .verdict.bad { background: #FFE1DC; color: #7A1712; }
 
-  main { padding: 8px 18px 32px; }
-  .part { padding: 16px 0 12px; border-bottom: 1px solid var(--line); }
-  .top { display: flex; align-items: center; gap: 12px; }
-  .top img { width: 42px; height: 42px; flex: none; }
+  main { padding: 0 14px 32px; margin-top: -22px; }
+  .part { padding: 14px 14px 10px; margin-bottom: 12px; border-radius: 20px; background: #fff; box-shadow: var(--shade); }
+  .top { display: flex; align-items: center; gap: 10px; }
+  .top img { width: 40px; height: 40px; flex: none; }
+  @media (max-width: 345px) { .top img { display: none; } }
   .top label { flex: 1; font-weight: 700; font-size: 15px; line-height: 1.4; }
   .top small { display: flex; align-items: center; gap: 6px; font-weight: 400; font-size: 13px; color: var(--soft); }
-  .top small::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--c); border: 1.5px solid var(--e); flex: none; }
-  .num { width: 68px; height: 46px; flex: none; text-align: center; font: 800 20px "Plus Jakarta Sans", "Inter", sans-serif; border: 2px solid #C9C7EA; border-radius: 14px; background: #fff; }
+  .top small::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: none; }
+  .num { width: 64px; height: 46px; flex: none; text-align: center; font: 800 20px "Plus Jakarta Sans", "Inter", sans-serif; border: 2px solid #C9C7EA; border-radius: 14px; background: #fff; }
   .num::placeholder { color: #A9A8C4; }
   .slide { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
-  .slide button { width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: #E6E4FB; color: var(--indigo); font-size: 1.45rem; font-weight: 700; line-height: 1; cursor: pointer; touch-action: manipulation; }
-  .slide button:active { background: #CFCBF7; }
+  .slide button { width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: var(--t); color: var(--c); font-size: 1.45rem; font-weight: 700; line-height: 1; cursor: pointer; touch-action: manipulation; }
+  .slide button:active { filter: brightness(.93); }
   input[type=range] { flex: 1; height: 44px; margin: 0; background: none; -webkit-appearance: none; appearance: none; cursor: pointer; }
-  input[type=range]::-webkit-slider-runnable-track { height: 10px; border-radius: 5px; background: linear-gradient(90deg, var(--indigo) var(--p, 0%), #DEDCF3 var(--p, 0%)); }
-  input[type=range]::-moz-range-track { height: 10px; border-radius: 5px; background: linear-gradient(90deg, var(--indigo) var(--p, 0%), #DEDCF3 var(--p, 0%)); }
-  input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -9px; border-radius: 50%; background: #fff; border: 7px solid var(--indigo); }
-  input[type=range]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 7px solid var(--indigo); }
-  .hint { font-size: 13px; color: var(--soft); margin-top: 4px; }
+  input[type=range]::-webkit-slider-runnable-track { height: 10px; border-radius: 5px; background: linear-gradient(90deg, var(--c) var(--p, 0%), var(--t) var(--p, 0%)); }
+  input[type=range]::-moz-range-track { height: 10px; border-radius: 5px; background: linear-gradient(90deg, var(--c) var(--p, 0%), var(--t) var(--p, 0%)); }
+  input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -9px; border-radius: 50%; background: #fff; border: 7px solid var(--c); box-shadow: 0 2px 6px rgba(23,22,58,.22); }
+  input[type=range]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 7px solid var(--c); box-shadow: 0 2px 6px rgba(23,22,58,.22); }
+  .hint { font-size: 13px; color: var(--soft); margin: 6px 0 4px; }
   .err { color: #B42318; font-size: 14px; font-weight: 600; margin-top: 10px; }
 
   .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 50px; margin-top: 18px; border: 0; border-radius: 16px; background: #128C4A; color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; cursor: pointer; }
   .btn[aria-disabled="true"] { background: #DAD9E8; color: #6A6985; pointer-events: none; }
   .plain { display: block; margin: 4px auto 0; min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--indigo); font-size: 14px; font-weight: 600; cursor: pointer; }
-  details { margin-top: 14px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  details { margin-top: 12px; padding: 0 16px; border-radius: 20px; background: #fff; box-shadow: var(--shade); }
   summary { min-height: 52px; display: flex; align-items: center; justify-content: space-between; font-weight: 700; cursor: pointer; list-style: none; }
   summary::-webkit-details-marker { display: none; }
   summary::after { content: "+"; font-size: 1.5rem; color: var(--indigo); }
   details[open] summary::after { content: "−"; }
   ul { margin: 0 0 12px; padding-left: 20px; }
   li { margin-bottom: 8px; font-size: 14px; }
-  .app { display: flex; align-items: center; gap: 14px; margin-top: 20px; color: var(--ink); text-decoration: none; }
+  .app { display: flex; align-items: center; gap: 14px; margin-top: 12px; padding: 16px; border-radius: 20px; background: #fff; box-shadow: var(--shade); color: var(--ink); text-decoration: none; }
   .app img { width: 54px; height: 54px; border-radius: 14px; flex: none; }
   .app b { display: block; }
   .app span { font-size: 13px; color: var(--soft); }
   .app em { display: block; font-style: normal; font-weight: 700; font-size: 14px; color: var(--indigo); }
-  footer { margin-top: 22px; font-size: 13px; color: var(--soft); }
+  footer { margin: 20px 4px 0; font-size: 13px; color: var(--soft); }
+
+  .mini { position: fixed; inset: 0 0 auto; z-index: 2; background: #3A2FB8; color: #fff; padding: 10px 18px; box-shadow: 0 4px 14px rgba(23,22,58,.25); visibility: hidden; transform: translateY(-110%); transition: transform .18s, visibility .18s; }
+  .mini.on { visibility: visible; transform: none; }
+  .mini .in { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .mini b { font: 800 24px/1.2 "Plus Jakarta Sans", "Inter", sans-serif; font-variant-numeric: tabular-nums; }
+  .mini small { font-size: 13px; font-weight: 600; color: #D5D3FF; }
+  .mini .in > span { font-size: 13px; font-weight: 600; text-align: right; }
+  @media (prefers-reduced-motion: reduce) { .mini { transition: none; } }
 
   @media (min-width: 860px) {
     body { display: grid; grid-template-columns: 1fr 1fr; }
@@ -88,14 +101,14 @@
     .score .in { width: 100%; }
     .total b { font-size: 104px; }
     h1 { font-size: 22px; }
-    main { padding: 28px 40px; }
+    main { padding: 28px 40px; margin-top: 0; }
+    .mini { display: none; }
   }
 </style>
 </head>
 <body>
 <section class="score" aria-label="உங்கள் மதிப்பெண்"><div class="in">
-  <a class="brand" href="./"><img src="icon-512.png" alt="">Vetri TNPSC</a>
-  <h1>Group 4 மதிப்பெண் கணிப்பான்</h1>
+  <div class="head"><a href="./" tabindex="-1" aria-hidden="true"><img src="icon-512.png" alt="" width="34" height="34"></a><div><h1>Group 4 மதிப்பெண் கணிப்பான்</h1><a href="./">Vetri TNPSC</a></div></div>
   <div aria-live="polite">
     <div class="total"><b id="total">0</b><span>/ 300</span></div>
     <div class="omr" id="omr" aria-hidden="true"></div>
@@ -103,17 +116,19 @@
   </div>
 </div></section>
 
+<div class="mini" id="mini" aria-hidden="true"><div class="in"><div><b id="mt"></b> <small>/ 300</small></div><span id="ms"></span></div></div>
+
 <main><div class="in">
   <section aria-label="சரியான விடைகளின் எண்ணிக்கை">
-    <div class="part" style="--c:var(--ta);--e:var(--ta)">
+    <div class="part" style="--c:#D97706;--t:#FEF1D8">
       <div class="top"><img src="icons3d/tamil.webp" alt="" width="42" height="42"><label for="a">தமிழ்<small id="ma"></small></label><input class="num" id="a" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"></div>
       <div class="slide"><button type="button" data-for="a" data-d="-1" aria-label="தமிழ்: ஒன்று குறை">−</button><input type="range" id="ar" min="0" max="100" value="0" aria-label="தமிழ்: சரியான விடைகள்"><button type="button" data-for="a" data-d="1" aria-label="தமிழ்: ஒன்று கூட்டு">+</button></div>
     </div>
-    <div class="part" style="--c:var(--gs);--e:var(--gs)">
+    <div class="part" style="--c:#0E8FAD;--t:#DDF5FA">
       <div class="top"><img src="icons3d/books.webp" alt="" width="42" height="42"><label for="b">பொது அறிவு<small id="mb"></small></label><input class="num" id="b" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"></div>
       <div class="slide"><button type="button" data-for="b" data-d="-1" aria-label="பொது அறிவு: ஒன்று குறை">−</button><input type="range" id="br" min="0" max="75" value="0" aria-label="பொது அறிவு: சரியான விடைகள்"><button type="button" data-for="b" data-d="1" aria-label="பொது அறிவு: ஒன்று கூட்டு">+</button></div>
     </div>
-    <div class="part" style="--c:var(--ap);--e:var(--ap)">
+    <div class="part" style="--c:#D6407F;--t:#FDE7F0">
       <div class="top"><img src="icons3d/aptitude.webp" alt="" width="42" height="42"><label for="c">திறனறிவு, கணிதம்<small id="mc"></small></label><input class="num" id="c" inputmode="numeric" autocomplete="off" maxlength="3" placeholder="0"></div>
       <div class="slide"><button type="button" data-for="c" data-d="-1" aria-label="திறனறிவு: ஒன்று குறை">−</button><input type="range" id="cr" min="0" max="25" value="0" aria-label="திறனறிவு: சரியான விடைகள்"><button type="button" data-for="c" data-d="1" aria-label="திறனறிவு: ஒன்று கூட்டு">+</button></div>
     </div>
@@ -162,12 +177,14 @@ function calcMarks(a, b, c, blank) {
   const val = id => Number($(id).value) || 0;
 
   // One block of 25-dot rows per part: 100, 75 and 25 questions.
-  const dots = {};
+  const NAME = { a: 'தமிழ்', b: 'பொது அறிவு', c: 'திறனறிவு, கணிதம்' };
+  const dots = {}, counts = {};
   ['a', 'b', 'c'].forEach(id => {
     const block = document.createElement('div');
-    block.innerHTML = '<i></i>'.repeat(MAX[id]);
+    block.innerHTML = '<p>' + NAME[id] + '<b></b></p><div class="dots">' + '<i></i>'.repeat(MAX[id]) + '</div>';
     $('omr').append(block);
-    dots[id] = [...block.children];
+    dots[id] = [...block.querySelectorAll('i')];
+    counts[id] = block.querySelector('b');
   });
 
   function clean(id) {
@@ -196,23 +213,31 @@ function calcMarks(a, b, c, blank) {
       range.style.setProperty('--p', val(id) / MAX[id] * 100 + '%');
     };
     line('a', 150); line('b', 112.5); line('c', 37.5);
-    ['a', 'b', 'c'].forEach(id => dots[id].forEach((dot, i) => { dot.className = i < val(id) ? id : ''; }));
+    ['a', 'b', 'c'].forEach(id => {
+      dots[id].forEach((dot, i) => { dot.className = i < val(id) ? id : ''; });
+      counts[id].textContent = val(id) + ' / ' + MAX[id];
+    });
     $('omr').classList.toggle('off', started && !r.gate);
 
+    let short = '';
     let cls = 'none', msg = 'ஒவ்வொரு பகுதியிலும் எத்தனை சரி என்று கீழே உள்ளிடுங்கள்.';
     if (bad) msg = 'உள்ளிட்ட எண்களைச் சரிபார்க்கவும்.';
     else if (started && !r.gate) {
       cls = 'bad';
+      short = 'தமிழில் இன்னும் ' + (40 - a) + ' சரி தேவை';
       msg = 'தமிழில் 60 மதிப்பெண் வேண்டும்; இன்னும் ' + (40 - a) + ' சரியான விடைகள் தேவை.';
     } else if (started && !r.pass) {
       cls = 'bad';
+      short = 'தகுதிக்கு இன்னும் ' + (90 - r.total) + ' தேவை';
       msg = 'தமிழ்த் தகுதி உண்டு. மொத்தம் 90 வேண்டும்; இன்னும் ' + (90 - r.total) + ' தேவை.';
     } else if (started) {
       cls = 'good';
-      msg = 'குறைந்தபட்சத் தகுதி உண்டு';
+      short = msg = 'குறைந்தபட்சத் தகுதி உண்டு';
     }
     $('verdict').className = 'verdict ' + cls;
     $('verdict').textContent = msg;
+    $('mt').textContent = $('total').textContent;
+    $('ms').textContent = short;
 
     share.href = 'https://wa.me/?text=' + encodeURIComponent(
       'TNPSC Group 4: என் மதிப்பெண் (தோராயம்) ' + r.total + '/300\n' +
@@ -234,8 +259,12 @@ function calcMarks(a, b, c, blank) {
   $('reset').addEventListener('click', () => {
     ['a', 'b', 'c', 'n'].forEach(id => { $(id).value = ''; });
     render();
-    $('a').focus();
+    window.scrollTo(0, 0);
   });
+
+  if ('IntersectionObserver' in window) new IntersectionObserver(seen => {
+    $('mini').classList.toggle('on', !seen[seen.length - 1].isIntersecting);
+  }).observe($('total'));
 
   try {
     const saved = JSON.parse(localStorage.getItem(KEY));
