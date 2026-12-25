@@ -615,8 +615,8 @@
       },
       "ans": 2,
       "exp": {
-        "ta": "தென்னிந்தியாவின் கங்கை எனப்படும் கோதாவரி (1,465 கி.மீ.) தீபகற்ப இந்தியாவின் மிக நீளமான நதியாகும்.",
-        "en": "Known as Dakshin Ganga, the Godavari (1,465 km) is the longest river in Peninsular India."
+        "ta": "‘விருத்த கங்கா’ எனப்படும் கோதாவரி (1,465 கி.மீ.) தீபகற்ப இந்தியாவின் மிக நீளமான நதியாகும்.",
+        "en": "Known as Vridha Ganga, the Godavari (1,465 km) is the longest river in Peninsular India."
       },
       "src": {
         "type": "samacheer",
@@ -630,7 +630,7 @@
       "pyq": null,
       "diff": 1,
       "verified": "2x_ai",
-      "rev": 1
+      "rev": 2
     },
     {
       "id": "ge-10-0045",
