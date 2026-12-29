@@ -1447,7 +1447,7 @@
       "ans": 0,
       "exp": {
         "ta": "டாக்டர் பி.ஆர். அம்பேத்கரின் ஆராய்ச்சிக் கட்டுரையே 1934 ஆம் ஆண்டின் ரிசர்வ் வங்கிச் சட்டத்திற்கு ஆதாரமாக அமைந்தது.",
-        "en": "Dr. B.R. Ambedkar's Ph.D. thesis served as the reference tool and guidelines for the RBI Act of 1934."
+        "en": "Dr. B.R. Ambedkar's research thesis served as the reference tool and guidelines for the RBI Act of 1934."
       },
       "src": {
         "type": "samacheer",
@@ -1470,8 +1470,8 @@
       "topic": "ரிசர்வ் வங்கி",
       "part": "B",
       "q": {
-        "ta": "1925 ஆம் ஆண்டில் பிரிட்டிஷ் அரசு இந்தியாவில் அரசுப் பணம் அச்சிடும் அச்சகத்தை எங்கு நிறுவியது?",
-        "en": "Where did the British government establish a government printing press in 1925?"
+        "ta": "1925 ஆம் ஆண்டில் பிரிட்டிஷ் அரசு இந்தியாவில் அரசு அச்சகத்தை எங்கு நிறுவியது?",
+        "en": "Where did the British government establish a government press in India in 1925?"
       },
       "opts": {
         "ta": [

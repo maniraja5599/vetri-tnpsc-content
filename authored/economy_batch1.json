@@ -828,7 +828,7 @@
       "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
       "status": "verified",
       "check": "9th-social-science-english-medium-2025 pdf page index 312: In 1925, the British government established a government press at Nasik in Maharashtra.",
-      "q": "1925 ஆம் ஆண்டில் பிரிட்டிஷ் அரசு இந்தியாவில் அரசுப் பணம் அச்சிடும் அச்சகத்தை எங்கு நிறுவியது?",
+      "q": "1925 ஆம் ஆண்டில் பிரிட்டிஷ் அரசு இந்தியாவில் அரசு அச்சகத்தை எங்கு நிறுவியது?",
       "o": [
         "சல்போனி, மேற்கு வங்காளம்",
         "நாசிக், மகாராஷ்டிரா",
@@ -837,7 +837,7 @@
       ],
       "a": 1,
       "e": "1925 இல் பிரிட்டிஷ் அரசு மகாராஷ்டிராவில் உள்ள நாசிக்கில் அரசு அச்சகத்தை நிறுவியது.",
-      "qe": "Where did the British government establish a government printing press in 1925?",
+      "qe": "Where did the British government establish a government press in India in 1925?",
       "oe": [
         "Salboni, West Bengal",
         "Nasik, Maharashtra",

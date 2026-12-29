@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-29T03:45:17.681853+00:00",
+  "generated_at": "2026-12-29T03:52:25.266658+00:00",
   "total_questions": 2766,
   "packs": [
     {
@@ -23,11 +23,11 @@
     },
     {
       "id": "economy",
-      "file": "packs/economy-a6864a42.json.gz",
+      "file": "packs/economy-7e4d4030.json.gz",
       "count": 78,
-      "bytes_gz": 17418,
-      "bytes_raw": 99016,
-      "sha256": "a6864a42ef6322ae60365182772f33f3cd241a6d1e50dcc7bfa335e1f9088e84",
+      "bytes_gz": 17402,
+      "bytes_raw": 98972,
+      "sha256": "7e4d4030822aac37f0614781a5c263fdd059ab295eb1750f25ac52fb3ea68377",
       "priority": "standard"
     },
     {
