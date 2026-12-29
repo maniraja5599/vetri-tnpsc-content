@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-23T01:49:17.835617+00:00",
-  "total_questions": 2727,
+  "generated_at": "2026-12-29T03:52:25.266658+00:00",
+  "total_questions": 2766,
   "packs": [
     {
       "id": "aptitude",
@@ -23,11 +23,11 @@
     },
     {
       "id": "economy",
-      "file": "packs/economy-2ab75589.json.gz",
-      "count": 39,
-      "bytes_gz": 8366,
-      "bytes_raw": 46946,
-      "sha256": "2ab755894137a24424b6d2b94ef69a5c38a94c034253c514ed5be042e60afd59",
+      "file": "packs/economy-7e4d4030.json.gz",
+      "count": 78,
+      "bytes_gz": 17402,
+      "bytes_raw": 98972,
+      "sha256": "7e4d4030822aac37f0614781a5c263fdd059ab295eb1750f25ac52fb3ea68377",
       "priority": "standard"
     },
     {

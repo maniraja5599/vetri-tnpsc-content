@@ -1,0 +1,1683 @@
+{
+  "schema_version": 2,
+  "count": 39,
+  "questions": [
+    {
+      "id": "eco-b1-001",
+      "subj": "economy",
+      "topic": "தேசிய வருமானம்",
+      "part": "B",
+      "q": {
+        "ta": "1934-ஆம் ஆண்டு அமெரிக்க காங்கிரஸ் அறிக்கைக்காக நவீன மொத்த உள்நாட்டு உற்பத்தி (GDP) கருத்தை முதன்முதலில் உருவாக்கியவர் யார்?",
+        "en": "Who first developed the modern concept of Gross Domestic Product (GDP) for a US Congress report in 1934?"
+      },
+      "opts": {
+        "ta": [
+          "தாதாபாய் நௌரோஜி",
+          "ஆல்ஃபிரட் மார்ஷல்",
+          "அமர்த்தியா சென்",
+          "சைமன் குஸ்நெட்ஸ்"
+        ],
+        "en": [
+          "Dadabhai Naoroji",
+          "Alfred Marshall",
+          "Amartya Sen",
+          "Simon Kuznets"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "நவீன GDP கருத்து 1934-ல் சைமன் குஸ்நெட்ஸால் உருவாக்கப்பட்டது.",
+        "en": "The modern concept of GDP was first developed by Simon Kuznets in 1934."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-002",
+      "subj": "economy",
+      "topic": "தேசிய வருமானம்",
+      "part": "B",
+      "q": {
+        "ta": "மொத்த உள்நாட்டு உற்பத்தி (GDP) கணக்கீட்டில் இடைநிலை பண்டங்கள் (Intermediate goods) சேர்க்கப்படாமல் விடப்படுவதற்கான காரணம் என்ன?",
+        "en": "Why are intermediate goods excluded when calculating Gross Domestic Product (GDP)?"
+      },
+      "opts": {
+        "ta": [
+          "அரசு வரி வருவாயைக் குறைக்க",
+          "இருமுறை கணக்கிடுதலைத் தவிர்க்க",
+          "பணவீக்கத்தை அதிகரிக்க",
+          "ஏற்றுமதி மதிப்பைக் குறைக்க"
+        ],
+        "en": [
+          "To reduce government tax revenue",
+          "To avoid double counting",
+          "To increase inflation",
+          "To lower export values"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "இடைநிலை பண்டங்களின் மதிப்பு இறுதிப் பண்டங்களில் ஏற்கனவே உள்ளதால், அவற்றை மீண்டும் சேர்த்தால் இருமுறை கணக்கிடுதல் ஏற்படும்.",
+        "en": "Because their value is already included in final goods, counting intermediate goods would cause double counting."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-003",
+      "subj": "economy",
+      "topic": "தேசிய வருமானம்",
+      "part": "B",
+      "q": {
+        "ta": "1990-ஆம் ஆண்டு ஐக்கிய நாடுகள் சபையில் மனித மேம்பாட்டுக் குறியீட்டை (HDI) அறிமுகப்படுத்திய பொருளாதார அறிஞர் யார்?",
+        "en": "Which economist at the United Nations introduced the Human Development Index (HDI) in 1990?"
+      },
+      "opts": {
+        "ta": [
+          "மஹபூப் உல் ஹக்",
+          "ஆடம் ஸ்மித்",
+          "ஆர்தர் டங்கல்",
+          "ஜான் மேனார்ட் கெய்ன்ஸ்"
+        ],
+        "en": [
+          "Mahbub ul Haq",
+          "Adam Smith",
+          "Arthur Dunkel",
+          "John Maynard Keynes"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பாகிஸ்தான் பொருளாதார அறிஞர் மஹபூப் உல் ஹக் 1990-ல் மனித மேம்பாட்டுக் குறியீட்டை அறிமுகப்படுத்தினார்.",
+        "en": "Pakistani economist Mahbub ul Haq introduced the Human Development Index in 1990."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-004",
+      "subj": "economy",
+      "topic": "பொருளாதாரத் துறைகள்",
+      "part": "B",
+      "q": {
+        "ta": "மூலப்பொருட்களைப் பண்டங்களாகவும் பொருட்களாகவும் மாற்றி உற்பத்தி செய்யும் துறை எவ்வாறு அழைக்கப்படுகிறது?",
+        "en": "Which sector of the economy produces goods and commodities by transforming raw materials?"
+      },
+      "opts": {
+        "ta": [
+          "முதன்மைத் துறை (வேளாண் துறை)",
+          "இரண்டாம் நிலைத் துறை (தொழில்துறை)",
+          "மூன்றாம் நிலைத் துறை (பணிகள் துறை)",
+          "நான்காம் நிலைத் துறை"
+        ],
+        "en": [
+          "Primary sector (Agricultural sector)",
+          "Secondary sector (Industrial sector)",
+          "Tertiary sector (Service sector)",
+          "Quaternary sector"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "மூலப்பொருட்களைப் பயன்படுத்திப் பொருட்களை உருவாக்கும் தொழில்துறையே இரண்டாம் நிலைத் துறை ஆகும்.",
+        "en": "The industrial or secondary sector transforms raw materials into finished goods and commodities."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-005",
+      "subj": "economy",
+      "topic": "பொருளாதாரத் துறைகள்",
+      "part": "B",
+      "q": {
+        "ta": "சிமெண்ட் மற்றும் எஃகு போன்ற பிற தொழில்களுக்கு மூலப்பொருட்களை உற்பத்தி செய்யும் தொழில்கள் எவ்வாறு அழைக்கப்படுகின்றன?",
+        "en": "Industries such as cement and steel that produce raw materials for other industries are called:"
+      },
+      "opts": {
+        "ta": [
+          "அடிப்படைப் பண்டங்கள் தொழில்கள்",
+          "குறு நிறுவனங்கள்",
+          "நுகர்வோர் பண்டங்கள் தொழில்கள்",
+          "கூட்டுறவுத் தொழில்கள்"
+        ],
+        "en": [
+          "Basic goods industries",
+          "Micro enterprises",
+          "Consumer goods industries",
+          "Cooperative industries"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பிற தொழில்களுக்குத் தேவையான மூலப்பொருட்களை வழங்கும் சிமெண்ட், எஃகு போன்றவை அடிப்படைப் பண்டங்கள் தொழில்கள் ஆகும்.",
+        "en": "Industries supplying raw materials like cement and steel to other industries are basic goods industries."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-006",
+      "subj": "economy",
+      "topic": "பணம்",
+      "part": "B",
+      "q": {
+        "ta": "பொருட்களின் விலை அதிகரிக்கும்போது பணத்தின் வாங்கும் திறன் (Purchasing power) என்னவாகும்?",
+        "en": "When the price of goods increases, what happens to the purchasing power of money?"
+      },
+      "opts": {
+        "ta": [
+          "இருமடங்காகும்",
+          "மாறாமல் இருக்கும்",
+          "குறையும்",
+          "முடிவிலியாக அதிகரிக்கும்"
+        ],
+        "en": [
+          "It doubles",
+          "It remains constant",
+          "It decreases",
+          "It increases infinitely"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "விலை உயரும்போது ஒரு அலகு பணத்தால் வாங்கக்கூடிய பொருட்களின் அளவு குறைவதால் வாங்கும் திறன் குறையும்.",
+        "en": "Rising prices reduce the quantity of goods a unit of currency can buy, lowering purchasing power."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-007",
+      "subj": "economy",
+      "topic": "பணம்",
+      "part": "B",
+      "q": {
+        "ta": "நாடுகளின் வருமான நிலைகள், வாழ்க்கைச் செலவு மற்றும் பணவீக்க விகிதங்களை ஒப்பிடுவதற்குப் பயன்படுத்தப்படும் பொருளாதாரக் கோட்பாடு எது?",
+        "en": "Which economic concept is used to compare countries' income levels, cost of living, and possible rates of inflation and deflation?"
+      },
+      "opts": {
+        "ta": [
+          "சட்டப்பூர்வ நீர்மை விகிதம் (SLR)",
+          "வாங்கும் சக்தி சமநிலை (PPP)",
+          "மொத்த தேசிய மகிழ்ச்சி (GNH)",
+          "குறைந்தபட்ச ஆதரவு விலை (MSP)"
+        ],
+        "en": [
+          "Statutory Liquidity Ratio (SLR)",
+          "Purchasing Power Parity (PPP)",
+          "Gross National Happiness (GNH)",
+          "Minimum Support Price (MSP)"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "வாங்கும் சக்தி சமநிலை (PPP) நாடுகளின் வருமானம், வாழ்க்கைச் செலவு மற்றும் பணவீக்க விகிதங்களை ஒப்பிட உதவுகிறது.",
+        "en": "Purchasing Power Parity (PPP) helps compare income levels, cost of living, and inflation rates across countries."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-008",
+      "subj": "economy",
+      "topic": "வரிகள்",
+      "part": "B",
+      "q": {
+        "ta": "1860-ஆம் ஆண்டு இந்தியாவில் முதன்முதலில் வருமான வரியை அறிமுகப்படுத்தியவர் யார்?",
+        "en": "Who introduced Income Tax for the first time in India in 1860?"
+      },
+      "opts": {
+        "ta": [
+          "ரிப்பன் பிரபு",
+          "டல்ஹௌசி பிரபு",
+          "சர் ஜேம்ஸ் வில்சன்",
+          "மவுண்ட்பேட்டன் பிரபு"
+        ],
+        "en": [
+          "Lord Ripon",
+          "Lord Dalhousie",
+          "Sir James Wilson",
+          "Lord Mountbatten"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "1857-ஆம் ஆண்டு கிளர்ச்சியின் இழப்புகளை ஈடுகட்ட சர் ஜேம்ஸ் வில்சன் 1860-ல் வருமான வரியை அறிமுகப்படுத்தினார்.",
+        "en": "Sir James Wilson introduced Income Tax in 1860 to cover losses from the Mutiny of 1857."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-009",
+      "subj": "economy",
+      "topic": "வரிகள்",
+      "part": "B",
+      "q": {
+        "ta": "வருமானம் அதிகரிக்கும்போது வரி விகிதமும் அதிகரிக்கும் வரி முறை எவ்வாறு அழைக்கப்படுகிறது?",
+        "en": "What is the type of tax in which the tax rate increases as income increases?"
+      },
+      "opts": {
+        "ta": [
+          "வளர்வீத வரி",
+          "முத்திரை வரி",
+          "ஒரேவீத வரி",
+          "தேய்வுவீத வரி"
+        ],
+        "en": [
+          "Progressive tax",
+          "Stamp duty",
+          "Proportionate tax",
+          "Regressive tax"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "வளர்வீத வரியில் வருமானம் உயரும்போது அதற்கேற்ப வரி விகிதமும் உயரும்.",
+        "en": "In a progressive tax system, the tax rate rises as income increases."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-010",
+      "subj": "economy",
+      "topic": "GST",
+      "part": "B",
+      "q": {
+        "ta": "1954-ஆம் ஆண்டு உலகிலேயே முதன்முதலில் சரக்கு மற்றும் சேவை வரியை (GST) அமல்படுத்திய நாடு எது?",
+        "en": "Which country was the first in the world to implement Goods and Services Tax (GST) in 1954?"
+      },
+      "opts": {
+        "ta": [
+          "ஜப்பான்",
+          "பிரான்ஸ்",
+          "இந்தியா",
+          "அமெரிக்கா"
+        ],
+        "en": [
+          "Japan",
+          "France",
+          "India",
+          "United States of America"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "பிரான்ஸ் நாடு 1954-ஆம் ஆண்டு உலகிலேயே முதன்முறையாக GST-ஐ அமல்படுத்தியது.",
+        "en": "France became the first country to implement GST in 1954."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-011",
+      "subj": "economy",
+      "topic": "GST",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் மாநிலங்களுக்கிடையேயான (Inter-state) சரக்கு மற்றும் சேவைப் பரிவர்த்தனைகளுக்கு விதிக்கப்படும் GST கூறு எது?",
+        "en": "Which component of GST is levied on inter-state transactions of goods and services in India?"
+      },
+      "opts": {
+        "ta": [
+          "மாநில சரக்கு மற்றும் சேவை வரி (SGST)",
+          "மத்திய சரக்கு மற்றும் சேவை வரி (CGST)",
+          "கேளிக்கை வரி",
+          "ஒருங்கிணைந்த சரக்கு மற்றும் சேவை வரி (IGST)"
+        ],
+        "en": [
+          "State Goods and Service Tax (SGST)",
+          "Central Goods and Service Tax (CGST)",
+          "Entertainment Tax",
+          "Integrated Goods and Service Tax (IGST)"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "மாநிலங்களுக்கிடையேயான பரிவர்த்தனைகளுக்கு ஒருங்கிணைந்த சரக்கு மற்றும் சேவை வரி (IGST) விதிக்கப்படுகிறது.",
+        "en": "Integrated Goods and Service Tax (IGST) applies to inter-state supply of goods and services."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-012",
+      "subj": "economy",
+      "topic": "திட்டமிடல்",
+      "part": "B",
+      "q": {
+        "ta": "ஏற்றுமதிக்குத் தடையற்ற சூழலை உருவாக்க இந்தியாவில் சிறப்புப் பொருளாதார மண்டலங்கள் (SEZ) கொள்கை எப்போது அறிமுகப்படுத்தப்பட்டது?",
+        "en": "When was the policy for setting up Special Economic Zones (SEZs) introduced in India to provide a hassle-free environment for exports?"
+      },
+      "opts": {
+        "ta": [
+          "ஏப்ரல் 2000",
+          "ஜூலை 1991",
+          "மார்ச் 2017",
+          "ஜனவரி 1995"
+        ],
+        "en": [
+          "April 2000",
+          "July 1991",
+          "March 2017",
+          "January 1995"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "ஏற்றுமதிக்கு உகந்த சூழலை உருவாக்க சிறப்புப் பொருளாதார மண்டலக் கொள்கை ஏப்ரல் 2000-ல் அறிமுகப்படுத்தப்பட்டது.",
+        "en": "India introduced its Special Economic Zones (SEZ) policy in April 2000."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-013",
+      "subj": "economy",
+      "topic": "திட்டமிடல்",
+      "part": "B",
+      "q": {
+        "ta": "2010-ஆம் ஆண்டு பலபரிமாண வறுமைக் குறியீட்டை (MPI) எந்த இரண்டு சர்வதேச அமைப்புகள் இணைந்து அறிமுகப்படுத்தின?",
+        "en": "Which two organisations launched the Multi-dimensional Poverty Index (MPI) in 2010?"
+      },
+      "opts": {
+        "ta": [
+          "ஐ.நா. மேம்பாட்டுத் திட்டம் (UNDP) மற்றும் OPHI",
+          "உலக வர்த்தக அமைப்பு (WTO) மற்றும் GATT",
+          "உலக வங்கி மற்றும் சர்வதேச நாணய நிதியம் (IMF)",
+          "ஒபெக் (OPEC) மற்றும் பிரிக்ஸ் (BRICS)"
+        ],
+        "en": [
+          "UNDP and Oxford Poverty Human Development Initiative (OPHI)",
+          "WTO and GATT",
+          "World Bank and IMF",
+          "OPEC and BRICS"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பலபரிமாண வறுமைக் குறியீடு (MPI) 2010-ல் UNDP மற்றும் OPHI ஆகியவற்றால் தொடங்கப்பட்டது.",
+        "en": "The global MPI was launched in 2010 by UNDP and OPHI."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-014",
+      "subj": "economy",
+      "topic": "வேளாண்மை",
+      "part": "B",
+      "q": {
+        "ta": "1960-களின் தொடக்கத்தில் அமெரிக்கா எந்தத் திட்டத்தின் மூலம் இந்தியாவிற்கு உணவு தானிய உதவியை வழங்கியது?",
+        "en": "Through which scheme did the United States of America extend food grain assistance to India during the early 1960s?"
+      },
+      "opts": {
+        "ta": [
+          "ஸ்டாண்ட் அப் இந்தியா",
+          "உருகுவே சுற்று",
+          "டங்கல் வரைவு",
+          "பொதுச் சட்டம் 480 (PL 480)"
+        ],
+        "en": [
+          "Standup India",
+          "Uruguay Round",
+          "Dunkel Draft",
+          "Public Law 480 (PL 480)"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "1960-களின் தொடக்கத்தில் அமெரிக்கா தனது பொதுச் சட்டம் 480 (PL 480) திட்டத்தின் கீழ் இந்தியாவிற்கு உதவி செய்தது.",
+        "en": "The US supplied food grain aid to India under its Public Law 480 (PL 480) scheme in the early 1960s."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-015",
+      "subj": "economy",
+      "topic": "வேளாண்மை",
+      "part": "B",
+      "q": {
+        "ta": "உபரி உற்பத்தி உள்ள மாநிலங்களிலிருந்து விவசாயிகளிடம் குறைந்தபட்ச ஆதரவு விலைக்கு (MSP) கோதுமை மற்றும் அரிசியைக் கொள்முதல் செய்து தாங்கு இருப்பை உருவாக்கும் அமைப்பு எது?",
+        "en": "Which organisation procures surplus wheat and rice from farmers at Minimum Support Price (MSP) to build buffer stocks?"
+      },
+      "opts": {
+        "ta": [
+          "இந்திய ரிசர்வ் வங்கி (RBI)",
+          "இந்திய உணவுக் கழகம் (FCI)",
+          "இந்தியப் பங்கு மற்றும் பரிவர்த்தனை வாரியம் (SEBI)",
+          "நபார்டு வங்கி (NABARD)"
+        ],
+        "en": [
+          "Reserve Bank of India (RBI)",
+          "Food Corporation of India (FCI)",
+          "Securities Exchange Board of India (SEBI)",
+          "NABARD"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "இந்திய உணவுக் கழகம் (FCI) விவசாயிகளிடம் இருந்து உபரி உணவு தானியங்களைக் கொள்முதல் செய்து சேமித்து வைக்கிறது.",
+        "en": "The Food Corporation of India (FCI) procures surplus wheat and rice from farmers to maintain buffer stocks."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-016",
+      "subj": "economy",
+      "topic": "உணவுப் பாதுகாப்பு",
+      "part": "B",
+      "q": {
+        "ta": "மற்ற மாநிலங்கள் 'இலக்கு' பொது விநியோக முறையைப் பின்பற்றியபோது, 'அனைவருக்குமான' பொது விநியோக முறையை (Universal PDS) ஏற்ற மாநிலம் எது?",
+        "en": "Which state in India has adopted a 'Universal' Public Distribution System (PDS), whereas the rest of the states adopted a 'Targeted' PDS?"
+      },
+      "opts": {
+        "ta": [
+          "கர்நாடகா",
+          "ஆந்திரப் பிரதேசம்",
+          "தமிழ்நாடு",
+          "கேரளா"
+        ],
+        "en": [
+          "Karnataka",
+          "Andhra Pradesh",
+          "Tamil Nadu",
+          "Kerala"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "தமிழ்நாடு அனைத்து குடும்ப அட்டைதாரர்களுக்கும் பயனளிக்கும் அனைவருக்கும் பொது விநியோக முறையைப் பின்பற்றுகிறது.",
+        "en": "Tamil Nadu has adopted a Universal PDS covering all family ration card holders."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-017",
+      "subj": "economy",
+      "topic": "உணவுப் பாதுகாப்பு",
+      "part": "B",
+      "q": {
+        "ta": "தேசிய உணவுப் பாதுகாப்புச் சட்டம் (NFSA) இந்திய நாடாளுமன்றத்தால் எந்த ஆண்டு நிறைவேற்றப்பட்டது?",
+        "en": "In which year was the National Food Security Act (NFSA) passed by the Indian Parliament?"
+      },
+      "opts": {
+        "ta": [
+          "2000",
+          "1969",
+          "2013",
+          "1991"
+        ],
+        "en": [
+          "2000",
+          "1969",
+          "2013",
+          "1991"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "தேசிய உணவுப் பாதுகாப்புச் சட்டம் (NFSA) 2013-ஆம் ஆண்டு இந்திய நாடாளுமன்றத்தில் நிறைவேற்றப்பட்டது.",
+        "en": "The Indian Parliament passed the National Food Security Act (NFSA) in 2013."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-018",
+      "subj": "economy",
+      "topic": "வர்த்தகம்",
+      "part": "B",
+      "q": {
+        "ta": "'உலகமயமாக்கல்' (Globalization) என்ற சொல்லை அறிமுகப்படுத்தியவர் யார்?",
+        "en": "Who introduced the term 'Globalization'?"
+      },
+      "opts": {
+        "ta": [
+          "ஆடம் ஸ்மித்",
+          "ஜிம் ஓ நீல்",
+          "பேராசிரியர் தியோடர் லெவிட்",
+          "ஆல்ஃபிரட் மார்ஷல்"
+        ],
+        "en": [
+          "Adam Smith",
+          "Jim O’Neill",
+          "Prof. Theodore Levitt",
+          "Alfred Marshall"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "உலகமயமாக்கல் என்ற சொல்லைப் பேராசிரியர் தியோடர் லெவிட் அறிமுகப்படுத்தினார்.",
+        "en": "The term 'Globalization' was introduced by Prof. Theodore Levitt."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-019",
+      "subj": "economy",
+      "topic": "வர்த்தகம்",
+      "part": "B",
+      "q": {
+        "ta": "உலக வர்த்தக அமைப்பின் (WTO) ஒப்பந்தம் எந்தத் தேதியிலிருந்து நடைமுறைக்கு வந்தது?",
+        "en": "From which date did the World Trade Organization (WTO) Agreement come into force?"
+      },
+      "opts": {
+        "ta": [
+          "ஏப்ரல் 1, 2000",
+          "ஜனவரி 1, 1995",
+          "ஜனவரி 1, 1947",
+          "ஜூலை 1, 2017"
+        ],
+        "en": [
+          "April 1, 2000",
+          "January 1, 1995",
+          "January 1, 1947",
+          "July 1, 2017"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "உருகுவே சுற்றின் இறுதி ஒப்பந்தத்தைத் தொடர்ந்து WTO ஒப்பந்தம் ஜனவரி 1, 1995 முதல் நடைமுறைக்கு வந்தது.",
+        "en": "The WTO Agreement entered into force on January 1, 1995."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-020",
+      "subj": "economy",
+      "topic": "தமிழ்நாடு தொழில்கள்",
+      "part": "B",
+      "q": {
+        "ta": "பெரிய அளவிலான மோட்டார் வாகனத் தொழில் தளத்தைக் கொண்டதால் 'ஆசியாவின் டெட்ராய்டு' என அழைக்கப்படும் நகரம் எது?",
+        "en": "Which city is nicknamed 'The Detroit of Asia' because of its large auto industry base?"
+      },
+      "opts": {
+        "ta": [
+          "வேலூர்",
+          "மதுரை",
+          "தூத்துக்குடி",
+          "சென்னை"
+        ],
+        "en": [
+          "Vellore",
+          "Madurai",
+          "Tuticorin",
+          "Chennai"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "பெரிய மோட்டார் வாகன மற்றும் உதிரிபாகத் தொழில் நிறுவனங்கள் இருப்பதால் சென்னை ஆசியாவின் டெட்ராய்டு எனப்படுகிறது.",
+        "en": "Chennai is nicknamed 'The Detroit of Asia' due to its extensive automotive industry cluster."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 10,
+        "term": null,
+        "book": "Samacheer 10th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-021",
+      "subj": "economy",
+      "topic": "தேசிய வருமானம்",
+      "part": "B",
+      "q": {
+        "ta": "தேசிய உற்பத்தியின் உண்மையான அளவீடாகக் கருதப்படும் மற்றும் தேசிய வருமானம் என்றும் அழைக்கப்படும் குறியீடு எது?",
+        "en": "Which indicator is considered a true measure of national output and is also known as national income?"
+      },
+      "opts": {
+        "ta": [
+          "தலா வருமானம் (PCI)",
+          "வாங்கும் சக்தி சமநிலை (PPP)",
+          "நிகர தேசிய உற்பத்தி (NNP)",
+          "மொத்த உள்நாட்டு உற்பத்தி (GDP)"
+        ],
+        "en": [
+          "Per Capita Income (PCI)",
+          "Purchasing Power Parity (PPP)",
+          "Net National Product (NNP)",
+          "Gross Domestic Product (GDP)"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "நிகர தேசிய உற்பத்தி (NNP) தேசிய உற்பத்தியின் உண்மையான அளவீடாகக் கருதப்பட்டு தேசிய வருமானம் என்றும் அழைக்கப்படுகிறது.",
+        "en": "Net National Product (NNP) is considered a true measure of national output and is also known as national income."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-022",
+      "subj": "economy",
+      "topic": "தேசிய வருமானம்",
+      "part": "B",
+      "q": {
+        "ta": "ஒரு நாட்டின் தலா வருமானம் (சராசரி வருமானம்) எவ்வாறு கணக்கிடப்படுகிறது?",
+        "en": "How is a country's per capita income (average income) calculated?"
+      },
+      "opts": {
+        "ta": [
+          "மொத்த வருமானத்தை மொத்த நிலப்பரப்பால் வகுப்பதன் மூலம்",
+          "மொத்த வருமானத்தை மொத்த மக்கள் தொகையால் பெருக்குவதன் மூலம்",
+          "மொத்த மக்கள் தொகையை மொத்த வருமானத்தால் வகுப்பதன் மூலம்",
+          "மொத்த வருமானத்தை மொத்த மக்கள் தொகையால் வகுப்பதன் மூலம்"
+        ],
+        "en": [
+          "By dividing total income by total land area",
+          "By multiplying total income by total population",
+          "By dividing total population by total income",
+          "By dividing total income by total population"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "நாட்டின் மொத்த வருமானத்தை மொத்த மக்கள் தொகையால் வகுத்து தலா வருமானம் கணக்கிடப்படுகிறது.",
+        "en": "Per capita income is calculated by dividing the country's total income by its total population."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-023",
+      "subj": "economy",
+      "topic": "பொருளாதாரத் துறைகள்",
+      "part": "B",
+      "q": {
+        "ta": "கலப்புப் பொருளாதாரம் என்பது கீழ்க்கண்ட எந்த இரு அமைப்புகளின் நன்மைகளின் கலவையாகும்?",
+        "en": "Mixed economy is a mixture of the merits of which two economic systems?"
+      },
+      "opts": {
+        "ta": [
+          "பண்டமாற்று முறை மற்றும் சமதர்மம்",
+          "மன்னராட்சி மற்றும் முதலாளித்துவம்",
+          "முதலாளித்துவம் மற்றும் சமதர்மம்",
+          "நிலப்பிரபுத்துவம் மற்றும் முதலாளித்துவம்"
+        ],
+        "en": [
+          "Barter system and socialism",
+          "Monarchy and capitalism",
+          "Capitalism and socialism",
+          "Feudalism and capitalism"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "கலப்புப் பொருளாதாரம் என்பது முதலாளித்துவம் மற்றும் சமதர்மம் ஆகிய இரண்டின் நன்மைகளையும் இணைத்ததாகும்.",
+        "en": "Mixed economy combines the merits of both capitalism and socialism."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-024",
+      "subj": "economy",
+      "topic": "பொருளாதாரத் துறைகள்",
+      "part": "B",
+      "q": {
+        "ta": "1956 தொழிற்கொள்கை தீர்மானத்தின்படி, முழுமையாக அரசிற்கு மட்டுமே சொந்தமான தொழில்கள் எந்த அட்டவணையில் வகைப்படுத்தப்பட்டன?",
+        "en": "Under the 1956 Industrial Policy Resolution, industries exclusively owned by the state are referred to as which schedule?"
+      },
+      "opts": {
+        "ta": [
+          "அட்டவணை-C (Schedule-C)",
+          "அட்டவணை-B (Schedule-B)",
+          "அட்டவணை-D (Schedule-D)",
+          "அட்டவணை-A (Schedule-A)"
+        ],
+        "en": [
+          "Schedule-C",
+          "Schedule-B",
+          "Schedule-D",
+          "Schedule-A"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "அரசுக்கு மட்டுமே முழுமையாகச் சொந்தமான தொழில்கள் 1956 தீர்மானத்தில் அட்டவணை-A என வகைப்படுத்தப்பட்டன.",
+        "en": "Industries exclusively owned by the state are referred to as Schedule-A in the 1956 Industrial Policy Resolution."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-025",
+      "subj": "economy",
+      "topic": "பொருளாதாரத் துறைகள்",
+      "part": "B",
+      "q": {
+        "ta": "'இந்தியப் பொதுத்துறை நிறுவனங்களின் தந்தை' என அழைக்கப்படுபவர் யார்?",
+        "en": "Who is known as the \"Father of Public sector undertakings in India\"?"
+      },
+      "opts": {
+        "ta": [
+          "டாக்டர் பி.ஆர். அம்பேத்கர்",
+          "சர் ஜான் ஹிக்ஸ்",
+          "பேரா. பி.சி. மஹலனோபிஸ்",
+          "டாக்டர் வி. கிருஷ்ணமூர்த்தி"
+        ],
+        "en": [
+          "Dr. B.R. Ambedkar",
+          "Sir John Hicks",
+          "Prof. P.C. Mahalanobis",
+          "Dr. V. Krishnamurthy"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "டாக்டர் வி. கிருஷ்ணமூர்த்தி இந்தியப் பொதுத்துறை நிறுவனங்களின் தந்தை என்று அழைக்கப்படுகிறார்.",
+        "en": "Dr. V. Krishnamurthy is known as the Father of Public sector undertakings in India."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-026",
+      "subj": "economy",
+      "topic": "வேலைவாய்ப்பு",
+      "part": "B",
+      "q": {
+        "ta": "இடைக்கால இந்தியாவில் வேலையின்மைப் பிரச்சினையைத் தீர்க்க 'வேலைவாய்ப்பு அலுவலகத்தை' (Employment Bureau) அமைத்த டெல்லி சுல்தான் யார்?",
+        "en": "Which Sultan of Delhi set up an 'Employment Bureau' in the medieval period to solve the unemployment problem?"
+      },
+      "opts": {
+        "ta": [
+          "ஃபெரோஸ் ஷா துக்ளக்",
+          "பால்பன்",
+          "முகமது பின் துக்ளக்",
+          "அலாவுதீன் கில்ஜி"
+        ],
+        "en": [
+          "Feroz Shah Tuglaq",
+          "Balban",
+          "Muhammad Bin Tughluq",
+          "Allauddin Khilji"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "டெல்லி சுல்தானான ஃபெரோஸ் ஷா துக்ளக் வேலையின்மைப் பிரச்சினையைத் தீர்க்க வேலைவாய்ப்பு அலுவலகத்தை நிறுவினார்.",
+        "en": "Feroz Shah Tuglaq, the Sultan of Delhi, established an Employment Bureau to address unemployment."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-027",
+      "subj": "economy",
+      "topic": "வேலைவாய்ப்பு",
+      "part": "B",
+      "q": {
+        "ta": "'ஸ்லேட்டர் கிராமம்' என அழைக்கப்படும் விழுப்புரம் மாவட்டத்தில் உள்ள இருவேல்பட்டு கிராமத்தை கில்பர்ட் ஸ்லேட்டர் தனது மாணவர்களுடன் எந்த ஆண்டு முதன்முதலில் ஆய்வு செய்தார்?",
+        "en": "In which year did Gilbert Slater first study Iruvelpattu village (also called Slater village) with his students?"
+      },
+      "opts": {
+        "ta": [
+          "1901",
+          "1947",
+          "1916",
+          "1935"
+        ],
+        "en": [
+          "1901",
+          "1947",
+          "1916",
+          "1935"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "சென்னைப் பல்கலைக்கழகத்தைச் சேர்ந்த கில்பர்ட் ஸ்லேட்டர் 1916 ஆம் ஆண்டு இருவேல்பட்டு கிராமத்தை முதன்முதலில் ஆய்வு செய்தார்.",
+        "en": "Gilbert Slater of the University of Madras first studied Iruvelpattu village with his students in 1916."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-028",
+      "subj": "economy",
+      "topic": "திட்டமிடல்",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் திட்டக் குழு (Planning Commission) அமைச்சரவைத் தீர்மானத்தின் மூலம் எப்போது உருவாக்கப்பட்டது?",
+        "en": "When was the Planning Commission formed in India by a cabinet resolution?"
+      },
+      "opts": {
+        "ta": [
+          "ஜூலை 1991",
+          "ஆகஸ்ட் 1947",
+          "ஜனவரி 1956",
+          "மார்ச் 1950"
+        ],
+        "en": [
+          "July 1991",
+          "August 1947",
+          "January 1956",
+          "March 1950"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "மார்ச் 1950 இல் அமைச்சரவைத் தீர்மானத்தின் மூலம் திட்டக் குழு உருவாக்கப்பட்டது.",
+        "en": "The Planning Commission was established by a cabinet resolution in March 1950."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-029",
+      "subj": "economy",
+      "topic": "திட்டமிடல்",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவின் முதல் தொழிற்கொள்கை தீர்மானம் எந்த ஆண்டு அறிவிக்கப்பட்டது?",
+        "en": "In which year was the first Industrial Policy Resolution announced in India?"
+      },
+      "opts": {
+        "ta": [
+          "1951",
+          "1948",
+          "1991",
+          "1956"
+        ],
+        "en": [
+          "1951",
+          "1948",
+          "1991",
+          "1956"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "தொழில்துறை வளர்ச்சிக்கான வழிகாட்டுதல்களைக் கொண்ட முதல் தொழிற்கொள்கை தீர்மானம் 1948 இல் அறிவிக்கப்பட்டது.",
+        "en": "India's first Industrial Policy Resolution outlining the strategy for industrial development was announced in 1948."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-030",
+      "subj": "economy",
+      "topic": "பணம்",
+      "part": "B",
+      "q": {
+        "ta": "'பணம்' (Money) என்ற சொல் எந்த ரோமானியச் சொல்லிலிருந்து பெறப்பட்டது?",
+        "en": "From which Roman word is the word 'Money' derived?"
+      },
+      "opts": {
+        "ta": [
+          "மொனேட்டா ஜூனோ (Moneta Juno)",
+          "கார்ஷபணம் (Karshapana)",
+          "ருப்யா (Rupya)",
+          "டங்கா (Tanka)"
+        ],
+        "en": [
+          "Moneta Juno",
+          "Karshapana",
+          "Rupya",
+          "Tanka"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "பணம் என்ற ஆங்கிலச் சொல் 'Moneta Juno' என்ற ரோமானியச் சொல்லிலிருந்து பெறப்பட்டது.",
+        "en": "The word Money originates from the Roman word \"Moneta Juno\"."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-031",
+      "subj": "economy",
+      "topic": "பணம்",
+      "part": "B",
+      "q": {
+        "ta": "ஷெர் ஷா சூரி வெளியிட்ட வெள்ளி நாணயம் எவ்வாறு அழைக்கப்பட்டது?",
+        "en": "What was the silver coin issued by Sher Shah Suri called?"
+      },
+      "opts": {
+        "ta": [
+          "டங்கா (Tanka)",
+          "ருபியா (Rupiya)",
+          "பனா (Pana)",
+          "ஜிட்டல் (Jittal)"
+        ],
+        "en": [
+          "Tanka",
+          "Rupiya",
+          "Pana",
+          "Jittal"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "ஷெர் ஷா சூரி வெளியிட்ட வெள்ளி நாணயம் 'ருபியா' என்று அழைக்கப்பட்டது.",
+        "en": "The silver coin issued by Sher Shah Suri was called the 'Rupiya'."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-032",
+      "subj": "economy",
+      "topic": "பணம்",
+      "part": "B",
+      "q": {
+        "ta": "₹500 மற்றும் ₹1000 ரூபாய் நோட்டுகள் செல்லாது எனப் பண மதிப்பிழப்பு நடவடிக்கையை இந்திய அரசு எந்தத் தேதியில் அறிவித்தது?",
+        "en": "On which date did the Government of India announce demonetization of all ₹500 and ₹1000 bank notes?"
+      },
+      "opts": {
+        "ta": [
+          "ஜனவரி 1, 2015",
+          "நவம்பர் 8, 2016",
+          "ஏப்ரல் 1, 1935",
+          "ஜூலை 1, 2017"
+        ],
+        "en": [
+          "1st January 2015",
+          "8th November 2016",
+          "1st April 1935",
+          "1st July 2017"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "கருப்புப் பணத்திற்கு எதிராக நவம்பர் 8, 2016 அன்று ₹500 மற்றும் ₹1000 நோட்டுகள் மதிப்பிழப்பு செய்யப்பட்டன.",
+        "en": "On 8th November 2016, the Government of India demonetized ₹500 and ₹1000 notes to curb black money."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 8,
+        "term": null,
+        "book": "Samacheer 8th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-033",
+      "subj": "economy",
+      "topic": "ரிசர்வ் வங்கி",
+      "part": "B",
+      "q": {
+        "ta": "இந்திய ரிசர்வ் வங்கி (RBI) எந்த ஆண்டிலிருந்து மும்பைக்கு நிரந்தரமாக மாற்றப்பட்டது?",
+        "en": "From which year was the Reserve Bank of India (RBI) permanently moved to Mumbai?"
+      },
+      "opts": {
+        "ta": [
+          "1937",
+          "1949",
+          "1969",
+          "1935"
+        ],
+        "en": [
+          "1937",
+          "1949",
+          "1969",
+          "1935"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "இந்திய ரிசர்வ் வங்கி 1937 ஆம் ஆண்டிலிருந்து மும்பைக்கு நிரந்தரமாக மாற்றப்பட்டது.",
+        "en": "The Reserve Bank of India was permanently moved to Mumbai in 1937."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-034",
+      "subj": "economy",
+      "topic": "ரிசர்வ் வங்கி",
+      "part": "B",
+      "q": {
+        "ta": "1934 ஆம் ஆண்டின் இந்திய ரிசர்வ் வங்கிச் சட்டத்திற்கான வழிகாட்டுதல்களை வழங்கிய 'ரூபாயின் பிரச்சினை - அதன் தோற்றமும் தீர்வும்' என்ற ஆராய்ச்சிக் கட்டுரை யாருடையது?",
+        "en": "Whose research thesis 'The Problem of the Rupee - Its origin and solution' provided guidelines for the Reserve Bank of India Act of 1934?"
+      },
+      "opts": {
+        "ta": [
+          "டாக்டர் பி.ஆர். அம்பேத்கர்",
+          "தாதாபாய் நௌரோஜி",
+          "அமர்த்தியா சென்",
+          "பி.சி. மஹலனோபிஸ்"
+        ],
+        "en": [
+          "Dr. B.R. Ambedkar",
+          "Dadabhai Naoroji",
+          "Amartya Sen",
+          "P.C. Mahalanobis"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "டாக்டர் பி.ஆர். அம்பேத்கரின் ஆராய்ச்சிக் கட்டுரையே 1934 ஆம் ஆண்டின் ரிசர்வ் வங்கிச் சட்டத்திற்கு ஆதாரமாக அமைந்தது.",
+        "en": "Dr. B.R. Ambedkar's research thesis served as the reference tool and guidelines for the RBI Act of 1934."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-035",
+      "subj": "economy",
+      "topic": "ரிசர்வ் வங்கி",
+      "part": "B",
+      "q": {
+        "ta": "1925 ஆம் ஆண்டில் பிரிட்டிஷ் அரசு இந்தியாவில் அரசு அச்சகத்தை எங்கு நிறுவியது?",
+        "en": "Where did the British government establish a government press in India in 1925?"
+      },
+      "opts": {
+        "ta": [
+          "சல்போனி, மேற்கு வங்காளம்",
+          "நாசிக், மகாராஷ்டிரா",
+          "மைசூரு, கர்நாடகா",
+          "தேவாஸ், மத்தியப் பிரதேசம்"
+        ],
+        "en": [
+          "Salboni, West Bengal",
+          "Nasik, Maharashtra",
+          "Mysuru, Karnataka",
+          "Dewas, Madhya Pradesh"
+        ]
+      },
+      "ans": 1,
+      "exp": {
+        "ta": "1925 இல் பிரிட்டிஷ் அரசு மகாராஷ்டிராவில் உள்ள நாசிக்கில் அரசு அச்சகத்தை நிறுவியது.",
+        "en": "In 1925, the British government established a government printing press at Nasik in Maharashtra."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 9,
+        "term": null,
+        "book": "Samacheer 9th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-036",
+      "subj": "economy",
+      "topic": "வரிகள்",
+      "part": "B",
+      "q": {
+        "ta": "ஆடம் ஸ்மித்தின் வரி விதிப்புக் கோட்பாடுகளில், 'வரி வசூலிக்க மிகக் குறைந்த தொகையே செலவு செய்யப்பட வேண்டும்' எனக் கூறும் விதி எது?",
+        "en": "Among Adam Smith's canons of taxation, which canon states that the minimum possible money should be spent in the collection of taxes?"
+      },
+      "opts": {
+        "ta": [
+          "உறுதித்தன்மை விதி (Canon of Certainty)",
+          "வசதி விதி (Canon of Convenience)",
+          "சிக்கன விதி (Canon of Economy)",
+          "சமத்துவ விதி (Canon of Equality)"
+        ],
+        "en": [
+          "Canon of Certainty",
+          "Canon of Convenience",
+          "Canon of Economy",
+          "Canon of Equality"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "சிக்கன விதிப்படி வரி வசூலிப்பதற்கான செலவு மிகக் குறைவாக இருக்க வேண்டும்.",
+        "en": "The Canon of Economy states that the minimum possible amount should be spent on collecting taxes."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer 7th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-037",
+      "subj": "economy",
+      "topic": "வரிகள்",
+      "part": "B",
+      "q": {
+        "ta": "மத்திய நேரடி வரிகள் வாரியம் (CBDT) எந்தச் சட்டத்தின் கீழ் அமைக்கப்பட்டது?",
+        "en": "Under which Act was the Central Board of Direct Taxes (CBDT) constituted?"
+      },
+      "opts": {
+        "ta": [
+          "ஊழல் தடுப்புச் சட்டம், 1988",
+          "தொழில்துறைச் சட்டம், 1951",
+          "மத்திய வருவாய் வாரியச் சட்டம், 1963",
+          "இந்திய ரிசர்வ் வங்கிச் சட்டம், 1934"
+        ],
+        "en": [
+          "Prevention of Corruption Act, 1988",
+          "Industrial Act, 1951",
+          "Central Board of Revenue Act, 1963",
+          "Reserve Bank of India Act, 1934"
+        ]
+      },
+      "ans": 2,
+      "exp": {
+        "ta": "மத்திய நேரடி வரிகள் வாரியம் (CBDT) 1963 ஆம் ஆண்டின் மத்திய வருவாய் வாரியச் சட்டத்தின் கீழ் உருவாக்கப்பட்டது.",
+        "en": "CBDT was constituted as a separate board under the Central Board of Revenue Act, 1963."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer 7th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-038",
+      "subj": "economy",
+      "topic": "GST",
+      "part": "B",
+      "q": {
+        "ta": "இந்தியாவில் மதிப்புக் கூட்டு வரி (VAT) 2003 ஆம் ஆண்டில் முதன்முதலில் எந்த மாநிலத்தில் அறிமுகப்படுத்தப்பட்டது?",
+        "en": "In which Indian state was Value Added Tax (VAT) first introduced in 2003?"
+      },
+      "opts": {
+        "ta": [
+          "ஹரியானா",
+          "மகாராஷ்டிரா",
+          "தமிழ்நாடு",
+          "கர்நாடகா"
+        ],
+        "en": [
+          "Haryana",
+          "Maharashtra",
+          "Tamil Nadu",
+          "Karnataka"
+        ]
+      },
+      "ans": 0,
+      "exp": {
+        "ta": "2003 ஆம் ஆண்டு இந்தியாவில் முதன்முறையாக ஹரியானா மாநிலத்தில் மதிப்புக் கூட்டு வரி (VAT) அறிமுகப்படுத்தப்பட்டது.",
+        "en": "Value Added Tax (VAT) was introduced for the first time in India in Haryana in 2003."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer 7th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    },
+    {
+      "id": "eco-b1-039",
+      "subj": "economy",
+      "topic": "வரிகள்",
+      "part": "B",
+      "q": {
+        "ta": "அதிக வருமானம் பெறுபவர்களை விடக் குறைந்த வருமானம் பெறுபவர்களிடம் அதிக சதவீத வரி வசூலிக்கும் வரி விதிப்பு முறை எது?",
+        "en": "Which type of tax takes a larger percentage of income from low-income earners than from high-income earners?"
+      },
+      "opts": {
+        "ta": [
+          "விகிதாசார வரி (Proportional tax)",
+          "அன்பளிப்பு வரி (Gift tax)",
+          "வளர்வீத வரி (Progressive tax)",
+          "தேய்வுவீத வரி (Regressive tax)"
+        ],
+        "en": [
+          "Proportional tax",
+          "Gift tax",
+          "Progressive tax",
+          "Regressive tax"
+        ]
+      },
+      "ans": 3,
+      "exp": {
+        "ta": "தேய்வுவீத வரி குறைந்த வருமானம் பெறுபவர்களிடம் அதிக சதவீத வருமானத்தை வரியாகப் பெறுகிறது.",
+        "en": "A regressive tax takes a larger percentage of income from low-income earners than from high-income earners."
+      },
+      "src": {
+        "type": "samacheer",
+        "std": 7,
+        "term": null,
+        "book": "Samacheer 7th Social Science",
+        "ch": null,
+        "page": null,
+        "zone": null
+      },
+      "pyq": null,
+      "diff": 2,
+      "verified": "2x_ai",
+      "rev": 1,
+      "date": null
+    }
+  ]
+}
