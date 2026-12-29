@@ -1,0 +1,945 @@
+{
+  "source": "Vetri TNPSC original Economy questions, batch 1",
+  "rules": [
+    "Questions and explanations are written for Vetri TNPSC, not copied.",
+    "Not previous-year questions."
+  ],
+  "questions": [
+    {
+      "id": "eco-b1-001",
+      "s": "economy",
+      "t": "தேசிய வருமானம்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 299: The modern concept of GDP was first developed by Simon Kuznets for a US Congress report in 1934.",
+      "q": "1934-ஆம் ஆண்டு அமெரிக்க காங்கிரஸ் அறிக்கைக்காக நவீன மொத்த உள்நாட்டு உற்பத்தி (GDP) கருத்தை முதன்முதலில் உருவாக்கியவர் யார்?",
+      "o": [
+        "தாதாபாய் நௌரோஜி",
+        "ஆல்ஃபிரட் மார்ஷல்",
+        "அமர்த்தியா சென்",
+        "சைமன் குஸ்நெட்ஸ்"
+      ],
+      "a": 3,
+      "e": "நவீன GDP கருத்து 1934-ல் சைமன் குஸ்நெட்ஸால் உருவாக்கப்பட்டது.",
+      "qe": "Who first developed the modern concept of Gross Domestic Product (GDP) for a US Congress report in 1934?",
+      "oe": [
+        "Dadabhai Naoroji",
+        "Alfred Marshall",
+        "Amartya Sen",
+        "Simon Kuznets"
+      ]
+    },
+    {
+      "id": "eco-b1-002",
+      "s": "economy",
+      "t": "தேசிய வருமானம்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 298: Intermediate goods are not counted in calculating the GDP, because their value is included in the final goods. However, if the intermediate goods are included in the GDP it will result in what is call",
+      "q": "மொத்த உள்நாட்டு உற்பத்தி (GDP) கணக்கீட்டில் இடைநிலை பண்டங்கள் (Intermediate goods) சேர்க்கப்படாமல் விடப்படுவதற்கான காரணம் என்ன?",
+      "o": [
+        "அரசு வரி வருவாயைக் குறைக்க",
+        "இருமுறை கணக்கிடுதலைத் தவிர்க்க",
+        "பணவீக்கத்தை அதிகரிக்க",
+        "ஏற்றுமதி மதிப்பைக் குறைக்க"
+      ],
+      "a": 1,
+      "e": "இடைநிலை பண்டங்களின் மதிப்பு இறுதிப் பண்டங்களில் ஏற்கனவே உள்ளதால், அவற்றை மீண்டும் சேர்த்தால் இருமுறை கணக்கிடுதல் ஏற்படும்.",
+      "qe": "Why are intermediate goods excluded when calculating Gross Domestic Product (GDP)?",
+      "oe": [
+        "To reduce government tax revenue",
+        "To avoid double counting",
+        "To increase inflation",
+        "To lower export values"
+      ]
+    },
+    {
+      "id": "eco-b1-003",
+      "s": "economy",
+      "t": "தேசிய வருமானம்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 304: In 1990 Mahbub ul Haq, a Pakistani Economist at the United Nations, introduced the Human Development Index (HDI).",
+      "q": "1990-ஆம் ஆண்டு ஐக்கிய நாடுகள் சபையில் மனித மேம்பாட்டுக் குறியீட்டை (HDI) அறிமுகப்படுத்திய பொருளாதார அறிஞர் யார்?",
+      "o": [
+        "மஹபூப் உல் ஹக்",
+        "ஆடம் ஸ்மித்",
+        "ஆர்தர் டங்கல்",
+        "ஜான் மேனார்ட் கெய்ன்ஸ்"
+      ],
+      "a": 0,
+      "e": "பாகிஸ்தான் பொருளாதார அறிஞர் மஹபூப் உல் ஹக் 1990-ல் மனித மேம்பாட்டுக் குறியீட்டை அறிமுகப்படுத்தினார்.",
+      "qe": "Which economist at the United Nations introduced the Human Development Index (HDI) in 1990?",
+      "oe": [
+        "Mahbub ul Haq",
+        "Adam Smith",
+        "Arthur Dunkel",
+        "John Maynard Keynes"
+      ]
+    },
+    {
+      "id": "eco-b1-004",
+      "s": "economy",
+      "t": "பொருளாதாரத் துறைகள்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 300: Industrial sector is secondary sectors in which the goods and commodities are produced by transforming the raw materials.",
+      "q": "மூலப்பொருட்களைப் பண்டங்களாகவும் பொருட்களாகவும் மாற்றி உற்பத்தி செய்யும் துறை எவ்வாறு அழைக்கப்படுகிறது?",
+      "o": [
+        "முதன்மைத் துறை (வேளாண் துறை)",
+        "இரண்டாம் நிலைத் துறை (தொழில்துறை)",
+        "மூன்றாம் நிலைத் துறை (பணிகள் துறை)",
+        "நான்காம் நிலைத் துறை"
+      ],
+      "a": 1,
+      "e": "மூலப்பொருட்களைப் பயன்படுத்திப் பொருட்களை உருவாக்கும் தொழில்துறையே இரண்டாம் நிலைத் துறை ஆகும்.",
+      "qe": "Which sector of the economy produces goods and commodities by transforming raw materials?",
+      "oe": [
+        "Primary sector (Agricultural sector)",
+        "Secondary sector (Industrial sector)",
+        "Tertiary sector (Service sector)",
+        "Quaternary sector"
+      ]
+    },
+    {
+      "id": "eco-b1-005",
+      "s": "economy",
+      "t": "பொருளாதாரத் துறைகள்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 334: There are industries that produce raw materials for other industries such as cement and steel. Such industries are called basic goods industries.",
+      "q": "சிமெண்ட் மற்றும் எஃகு போன்ற பிற தொழில்களுக்கு மூலப்பொருட்களை உற்பத்தி செய்யும் தொழில்கள் எவ்வாறு அழைக்கப்படுகின்றன?",
+      "o": [
+        "அடிப்படைப் பண்டங்கள் தொழில்கள்",
+        "குறு நிறுவனங்கள்",
+        "நுகர்வோர் பண்டங்கள் தொழில்கள்",
+        "கூட்டுறவுத் தொழில்கள்"
+      ],
+      "a": 0,
+      "e": "பிற தொழில்களுக்குத் தேவையான மூலப்பொருட்களை வழங்கும் சிமெண்ட், எஃகு போன்றவை அடிப்படைப் பண்டங்கள் தொழில்கள் ஆகும்.",
+      "qe": "Industries such as cement and steel that produce raw materials for other industries are called:",
+      "oe": [
+        "Basic goods industries",
+        "Micro enterprises",
+        "Consumer goods industries",
+        "Cooperative industries"
+      ]
+    },
+    {
+      "id": "eco-b1-006",
+      "s": "economy",
+      "t": "பணம்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 319: If price increases, purchasing power will decline and vice-versa.",
+      "q": "பொருட்களின் விலை அதிகரிக்கும்போது பணத்தின் வாங்கும் திறன் (Purchasing power) என்னவாகும்?",
+      "o": [
+        "இருமடங்காகும்",
+        "மாறாமல் இருக்கும்",
+        "குறையும்",
+        "முடிவிலியாக அதிகரிக்கும்"
+      ],
+      "a": 2,
+      "e": "விலை உயரும்போது ஒரு அலகு பணத்தால் வாங்கக்கூடிய பொருட்களின் அளவு குறைவதால் வாங்கும் திறன் குறையும்.",
+      "qe": "When the price of goods increases, what happens to the purchasing power of money?",
+      "oe": [
+        "It doubles",
+        "It remains constant",
+        "It decreases",
+        "It increases infinitely"
+      ]
+    },
+    {
+      "id": "eco-b1-007",
+      "s": "economy",
+      "t": "பணம்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 319: PPP can be used to compare countries income levels and other relevant economic data concerning the cost of living, or possible rates of inflation and deflation.",
+      "q": "நாடுகளின் வருமான நிலைகள், வாழ்க்கைச் செலவு மற்றும் பணவீக்க விகிதங்களை ஒப்பிடுவதற்குப் பயன்படுத்தப்படும் பொருளாதாரக் கோட்பாடு எது?",
+      "o": [
+        "சட்டப்பூர்வ நீர்மை விகிதம் (SLR)",
+        "வாங்கும் சக்தி சமநிலை (PPP)",
+        "மொத்த தேசிய மகிழ்ச்சி (GNH)",
+        "குறைந்தபட்ச ஆதரவு விலை (MSP)"
+      ],
+      "a": 1,
+      "e": "வாங்கும் சக்தி சமநிலை (PPP) நாடுகளின் வருமானம், வாழ்க்கைச் செலவு மற்றும் பணவீக்க விகிதங்களை ஒப்பிட உதவுகிறது.",
+      "qe": "Which economic concept is used to compare countries' income levels, cost of living, and possible rates of inflation and deflation?",
+      "oe": [
+        "Statutory Liquidity Ratio (SLR)",
+        "Purchasing Power Parity (PPP)",
+        "Gross National Happiness (GNH)",
+        "Minimum Support Price (MSP)"
+      ]
+    },
+    {
+      "id": "eco-b1-008",
+      "s": "economy",
+      "t": "வரிகள்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 328: In India, Income Tax was introduced for the first time in 1860 by Sir James Wilson in order to meet the losses sustained by the Government on account of the Mutiny of 1857.",
+      "q": "1860-ஆம் ஆண்டு இந்தியாவில் முதன்முதலில் வருமான வரியை அறிமுகப்படுத்தியவர் யார்?",
+      "o": [
+        "ரிப்பன் பிரபு",
+        "டல்ஹௌசி பிரபு",
+        "சர் ஜேம்ஸ் வில்சன்",
+        "மவுண்ட்பேட்டன் பிரபு"
+      ],
+      "a": 2,
+      "e": "1857-ஆம் ஆண்டு கிளர்ச்சியின் இழப்புகளை ஈடுகட்ட சர் ஜேம்ஸ் வில்சன் 1860-ல் வருமான வரியை அறிமுகப்படுத்தினார்.",
+      "qe": "Who introduced Income Tax for the first time in India in 1860?",
+      "oe": [
+        "Lord Ripon",
+        "Lord Dalhousie",
+        "Sir James Wilson",
+        "Lord Mountbatten"
+      ]
+    },
+    {
+      "id": "eco-b1-009",
+      "s": "economy",
+      "t": "வரிகள்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 329: In the case of a progressive tax, when income increases, the tax rate also increases.",
+      "q": "வருமானம் அதிகரிக்கும்போது வரி விகிதமும் அதிகரிக்கும் வரி முறை எவ்வாறு அழைக்கப்படுகிறது?",
+      "o": [
+        "வளர்வீத வரி",
+        "முத்திரை வரி",
+        "ஒரேவீத வரி",
+        "தேய்வுவீத வரி"
+      ],
+      "a": 0,
+      "e": "வளர்வீத வரியில் வருமானம் உயரும்போது அதற்கேற்ப வரி விகிதமும் உயரும்.",
+      "qe": "What is the type of tax in which the tax rate increases as income increases?",
+      "oe": [
+        "Progressive tax",
+        "Stamp duty",
+        "Proportionate tax",
+        "Regressive tax"
+      ]
+    },
+    {
+      "id": "eco-b1-010",
+      "s": "economy",
+      "t": "GST",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 329: France was the first country to implement GST in 1954.",
+      "q": "1954-ஆம் ஆண்டு உலகிலேயே முதன்முதலில் சரக்கு மற்றும் சேவை வரியை (GST) அமல்படுத்திய நாடு எது?",
+      "o": [
+        "ஜப்பான்",
+        "பிரான்ஸ்",
+        "இந்தியா",
+        "அமெரிக்கா"
+      ],
+      "a": 1,
+      "e": "பிரான்ஸ் நாடு 1954-ஆம் ஆண்டு உலகிலேயே முதன்முறையாக GST-ஐ அமல்படுத்தியது.",
+      "qe": "Which country was the first in the world to implement Goods and Services Tax (GST) in 1954?",
+      "oe": [
+        "Japan",
+        "France",
+        "India",
+        "United States of America"
+      ]
+    },
+    {
+      "id": "eco-b1-011",
+      "s": "economy",
+      "t": "GST",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 329: Integrated Goods and Service Tax (IGST): Inter state (integrated GST)",
+      "q": "இந்தியாவில் மாநிலங்களுக்கிடையேயான (Inter-state) சரக்கு மற்றும் சேவைப் பரிவர்த்தனைகளுக்கு விதிக்கப்படும் GST கூறு எது?",
+      "o": [
+        "மாநில சரக்கு மற்றும் சேவை வரி (SGST)",
+        "மத்திய சரக்கு மற்றும் சேவை வரி (CGST)",
+        "கேளிக்கை வரி",
+        "ஒருங்கிணைந்த சரக்கு மற்றும் சேவை வரி (IGST)"
+      ],
+      "a": 3,
+      "e": "மாநிலங்களுக்கிடையேயான பரிவர்த்தனைகளுக்கு ஒருங்கிணைந்த சரக்கு மற்றும் சேவை வரி (IGST) விதிக்கப்படுகிறது.",
+      "qe": "Which component of GST is levied on inter-state transactions of goods and services in India?",
+      "oe": [
+        "State Goods and Service Tax (SGST)",
+        "Central Goods and Service Tax (CGST)",
+        "Entertainment Tax",
+        "Integrated Goods and Service Tax (IGST)"
+      ]
+    },
+    {
+      "id": "eco-b1-012",
+      "s": "economy",
+      "t": "திட்டமிடல்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 339: A policy was introduced in April 2000 for the setting up of Special Economic Zones in the country with a view to a hassle-free environment for exports.",
+      "q": "ஏற்றுமதிக்குத் தடையற்ற சூழலை உருவாக்க இந்தியாவில் சிறப்புப் பொருளாதார மண்டலங்கள் (SEZ) கொள்கை எப்போது அறிமுகப்படுத்தப்பட்டது?",
+      "o": [
+        "ஏப்ரல் 2000",
+        "ஜூலை 1991",
+        "மார்ச் 2017",
+        "ஜனவரி 1995"
+      ],
+      "a": 0,
+      "e": "ஏற்றுமதிக்கு உகந்த சூழலை உருவாக்க சிறப்புப் பொருளாதார மண்டலக் கொள்கை ஏப்ரல் 2000-ல் அறிமுகப்படுத்தப்பட்டது.",
+      "qe": "When was the policy for setting up Special Economic Zones (SEZs) introduced in India to provide a hassle-free environment for exports?",
+      "oe": [
+        "April 2000",
+        "July 1991",
+        "March 2017",
+        "January 1995"
+      ]
+    },
+    {
+      "id": "eco-b1-013",
+      "s": "economy",
+      "t": "திட்டமிடல்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 320: The Multi-dimensional Poverty Index (MPI) was launched by the United Nations Development Programme (UNDP) and the Oxford Poverty Human Development Initiative (OPHI) in 2010.",
+      "q": "2010-ஆம் ஆண்டு பலபரிமாண வறுமைக் குறியீட்டை (MPI) எந்த இரண்டு சர்வதேச அமைப்புகள் இணைந்து அறிமுகப்படுத்தின?",
+      "o": [
+        "ஐ.நா. மேம்பாட்டுத் திட்டம் (UNDP) மற்றும் OPHI",
+        "உலக வர்த்தக அமைப்பு (WTO) மற்றும் GATT",
+        "உலக வங்கி மற்றும் சர்வதேச நாணய நிதியம் (IMF)",
+        "ஒபெக் (OPEC) மற்றும் பிரிக்ஸ் (BRICS)"
+      ],
+      "a": 0,
+      "e": "பலபரிமாண வறுமைக் குறியீடு (MPI) 2010-ல் UNDP மற்றும் OPHI ஆகியவற்றால் தொடங்கப்பட்டது.",
+      "qe": "Which two organisations launched the Multi-dimensional Poverty Index (MPI) in 2010?",
+      "oe": [
+        "UNDP and Oxford Poverty Human Development Initiative (OPHI)",
+        "WTO and GATT",
+        "World Bank and IMF",
+        "OPEC and BRICS"
+      ]
+    },
+    {
+      "id": "eco-b1-014",
+      "s": "economy",
+      "t": "வேளாண்மை",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 317: United States of America extended assistance through its Public Law 480 (PL 480) scheme to India during early 1960s.",
+      "q": "1960-களின் தொடக்கத்தில் அமெரிக்கா எந்தத் திட்டத்தின் மூலம் இந்தியாவிற்கு உணவு தானிய உதவியை வழங்கியது?",
+      "o": [
+        "ஸ்டாண்ட் அப் இந்தியா",
+        "உருகுவே சுற்று",
+        "டங்கல் வரைவு",
+        "பொதுச் சட்டம் 480 (PL 480)"
+      ],
+      "a": 3,
+      "e": "1960-களின் தொடக்கத்தில் அமெரிக்கா தனது பொதுச் சட்டம் 480 (PL 480) திட்டத்தின் கீழ் இந்தியாவிற்கு உதவி செய்தது.",
+      "qe": "Through which scheme did the United States of America extend food grain assistance to India during the early 1960s?",
+      "oe": [
+        "Standup India",
+        "Uruguay Round",
+        "Dunkel Draft",
+        "Public Law 480 (PL 480)"
+      ]
+    },
+    {
+      "id": "eco-b1-015",
+      "s": "economy",
+      "t": "வேளாண்மை",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 318: The Food Corporation of India (FCI) procures wheat and rice from the farmers in states where there is surplus production.",
+      "q": "உபரி உற்பத்தி உள்ள மாநிலங்களிலிருந்து விவசாயிகளிடம் குறைந்தபட்ச ஆதரவு விலைக்கு (MSP) கோதுமை மற்றும் அரிசியைக் கொள்முதல் செய்து தாங்கு இருப்பை உருவாக்கும் அமைப்பு எது?",
+      "o": [
+        "இந்திய ரிசர்வ் வங்கி (RBI)",
+        "இந்திய உணவுக் கழகம் (FCI)",
+        "இந்தியப் பங்கு மற்றும் பரிவர்த்தனை வாரியம் (SEBI)",
+        "நபார்டு வங்கி (NABARD)"
+      ],
+      "a": 1,
+      "e": "இந்திய உணவுக் கழகம் (FCI) விவசாயிகளிடம் இருந்து உபரி உணவு தானியங்களைக் கொள்முதல் செய்து சேமித்து வைக்கிறது.",
+      "qe": "Which organisation procures surplus wheat and rice from farmers at Minimum Support Price (MSP) to build buffer stocks?",
+      "oe": [
+        "Reserve Bank of India (RBI)",
+        "Food Corporation of India (FCI)",
+        "Securities Exchange Board of India (SEBI)",
+        "NABARD"
+      ]
+    },
+    {
+      "id": "eco-b1-016",
+      "s": "economy",
+      "t": "உணவுப் பாதுகாப்பு",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 318: Tamil Nadu has adopted a ‘Universal’ PDS, the rest of the states in India had a ‘Targeted’ PDS.",
+      "q": "மற்ற மாநிலங்கள் 'இலக்கு' பொது விநியோக முறையைப் பின்பற்றியபோது, 'அனைவருக்குமான' பொது விநியோக முறையை (Universal PDS) ஏற்ற மாநிலம் எது?",
+      "o": [
+        "கர்நாடகா",
+        "ஆந்திரப் பிரதேசம்",
+        "தமிழ்நாடு",
+        "கேரளா"
+      ],
+      "a": 2,
+      "e": "தமிழ்நாடு அனைத்து குடும்ப அட்டைதாரர்களுக்கும் பயனளிக்கும் அனைவருக்கும் பொது விநியோக முறையைப் பின்பற்றுகிறது.",
+      "qe": "Which state in India has adopted a 'Universal' Public Distribution System (PDS), whereas the rest of the states adopted a 'Targeted' PDS?",
+      "oe": [
+        "Karnataka",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Kerala"
+      ]
+    },
+    {
+      "id": "eco-b1-017",
+      "s": "economy",
+      "t": "உணவுப் பாதுகாப்பு",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 318: Subsequently, the National Food Security Act (NFSA) was passed by the Indian parliament in 2013.",
+      "q": "தேசிய உணவுப் பாதுகாப்புச் சட்டம் (NFSA) இந்திய நாடாளுமன்றத்தால் எந்த ஆண்டு நிறைவேற்றப்பட்டது?",
+      "o": [
+        "2000",
+        "1969",
+        "2013",
+        "1991"
+      ],
+      "a": 2,
+      "e": "தேசிய உணவுப் பாதுகாப்புச் சட்டம் (NFSA) 2013-ஆம் ஆண்டு இந்திய நாடாளுமன்றத்தில் நிறைவேற்றப்பட்டது.",
+      "qe": "In which year was the National Food Security Act (NFSA) passed by the Indian Parliament?",
+      "oe": [
+        "2000",
+        "1969",
+        "2013",
+        "1991"
+      ]
+    },
+    {
+      "id": "eco-b1-018",
+      "s": "economy",
+      "t": "வர்த்தகம்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 308: The term of ‘Globalization’ was introduced by Prof. Theodore Levitt.",
+      "q": "'உலகமயமாக்கல்' (Globalization) என்ற சொல்லை அறிமுகப்படுத்தியவர் யார்?",
+      "o": [
+        "ஆடம் ஸ்மித்",
+        "ஜிம் ஓ நீல்",
+        "பேராசிரியர் தியோடர் லெவிட்",
+        "ஆல்ஃபிரட் மார்ஷல்"
+      ],
+      "a": 2,
+      "e": "உலகமயமாக்கல் என்ற சொல்லைப் பேராசிரியர் தியோடர் லெவிட் அறிமுகப்படுத்தினார்.",
+      "qe": "Who introduced the term 'Globalization'?",
+      "oe": [
+        "Adam Smith",
+        "Jim O’Neill",
+        "Prof. Theodore Levitt",
+        "Alfred Marshall"
+      ]
+    },
+    {
+      "id": "eco-b1-019",
+      "s": "economy",
+      "t": "வர்த்தகம்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 313: The WTO Agreement came into force from January 1, 1995.",
+      "q": "உலக வர்த்தக அமைப்பின் (WTO) ஒப்பந்தம் எந்தத் தேதியிலிருந்து நடைமுறைக்கு வந்தது?",
+      "o": [
+        "ஏப்ரல் 1, 2000",
+        "ஜனவரி 1, 1995",
+        "ஜனவரி 1, 1947",
+        "ஜூலை 1, 2017"
+      ],
+      "a": 1,
+      "e": "உருகுவே சுற்றின் இறுதி ஒப்பந்தத்தைத் தொடர்ந்து WTO ஒப்பந்தம் ஜனவரி 1, 1995 முதல் நடைமுறைக்கு வந்தது.",
+      "qe": "From which date did the World Trade Organization (WTO) Agreement come into force?",
+      "oe": [
+        "April 1, 2000",
+        "January 1, 1995",
+        "January 1, 1947",
+        "July 1, 2017"
+      ]
+    },
+    {
+      "id": "eco-b1-020",
+      "s": "economy",
+      "t": "தமிழ்நாடு தொழில்கள்",
+      "src": "சமச்சீர் 10-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "10th-social-science-english-medium-2025 pdf page index 336: Chennai is nicknamed as \"The Detroit of Asia\", because of its large auto industry base.",
+      "q": "பெரிய அளவிலான மோட்டார் வாகனத் தொழில் தளத்தைக் கொண்டதால் 'ஆசியாவின் டெட்ராய்டு' என அழைக்கப்படும் நகரம் எது?",
+      "o": [
+        "வேலூர்",
+        "மதுரை",
+        "தூத்துக்குடி",
+        "சென்னை"
+      ],
+      "a": 3,
+      "e": "பெரிய மோட்டார் வாகன மற்றும் உதிரிபாகத் தொழில் நிறுவனங்கள் இருப்பதால் சென்னை ஆசியாவின் டெட்ராய்டு எனப்படுகிறது.",
+      "qe": "Which city is nicknamed 'The Detroit of Asia' because of its large auto industry base?",
+      "oe": [
+        "Vellore",
+        "Madurai",
+        "Tuticorin",
+        "Chennai"
+      ]
+    },
+    {
+      "id": "eco-b1-021",
+      "s": "economy",
+      "t": "தேசிய வருமானம்",
+      "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "9th-social-science-english-medium-2025 pdf page index 293: The Net National Product (NNP) is considered as a true measure of national output. It is also known as national income.",
+      "q": "தேசிய உற்பத்தியின் உண்மையான அளவீடாகக் கருதப்படும் மற்றும் தேசிய வருமானம் என்றும் அழைக்கப்படும் குறியீடு எது?",
+      "o": [
+        "தலா வருமானம் (PCI)",
+        "வாங்கும் சக்தி சமநிலை (PPP)",
+        "நிகர தேசிய உற்பத்தி (NNP)",
+        "மொத்த உள்நாட்டு உற்பத்தி (GDP)"
+      ],
+      "a": 2,
+      "e": "நிகர தேசிய உற்பத்தி (NNP) தேசிய உற்பத்தியின் உண்மையான அளவீடாகக் கருதப்பட்டு தேசிய வருமானம் என்றும் அழைக்கப்படுகிறது.",
+      "qe": "Which indicator is considered a true measure of national output and is also known as national income?",
+      "oe": [
+        "Per Capita Income (PCI)",
+        "Purchasing Power Parity (PPP)",
+        "Net National Product (NNP)",
+        "Gross Domestic Product (GDP)"
+      ]
+    },
+    {
+      "id": "eco-b1-022",
+      "s": "economy",
+      "t": "தேசிய வருமானம்",
+      "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "9th-social-science-english-medium-2025 pdf page index 293: The average income is calculated by dividing the country’s total income by its total population.",
+      "q": "ஒரு நாட்டின் தலா வருமானம் (சராசரி வருமானம்) எவ்வாறு கணக்கிடப்படுகிறது?",
+      "o": [
+        "மொத்த வருமானத்தை மொத்த நிலப்பரப்பால் வகுப்பதன் மூலம்",
+        "மொத்த வருமானத்தை மொத்த மக்கள் தொகையால் பெருக்குவதன் மூலம்",
+        "மொத்த மக்கள் தொகையை மொத்த வருமானத்தால் வகுப்பதன் மூலம்",
+        "மொத்த வருமானத்தை மொத்த மக்கள் தொகையால் வகுப்பதன் மூலம்"
+      ],
+      "a": 3,
+      "e": "நாட்டின் மொத்த வருமானத்தை மொத்த மக்கள் தொகையால் வகுத்து தலா வருமானம் கணக்கிடப்படுகிறது.",
+      "qe": "How is a country's per capita income (average income) calculated?",
+      "oe": [
+        "By dividing total income by total land area",
+        "By multiplying total income by total population",
+        "By dividing total population by total income",
+        "By dividing total income by total population"
+      ]
+    },
+    {
+      "id": "eco-b1-023",
+      "s": "economy",
+      "t": "பொருளாதாரத் துறைகள்",
+      "src": "சமச்சீர் 8-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "8th-social-science-english-medium-2025 pdf page index 243: Mixed economy is the mixture of merits of both capitalism and socialism.",
+      "q": "கலப்புப் பொருளாதாரம் என்பது கீழ்க்கண்ட எந்த இரு அமைப்புகளின் நன்மைகளின் கலவையாகும்?",
+      "o": [
+        "பண்டமாற்று முறை மற்றும் சமதர்மம்",
+        "மன்னராட்சி மற்றும் முதலாளித்துவம்",
+        "முதலாளித்துவம் மற்றும் சமதர்மம்",
+        "நிலப்பிரபுத்துவம் மற்றும் முதலாளித்துவம்"
+      ],
+      "a": 2,
+      "e": "கலப்புப் பொருளாதாரம் என்பது முதலாளித்துவம் மற்றும் சமதர்மம் ஆகிய இரண்டின் நன்மைகளையும் இணைத்ததாகும்.",
+      "qe": "Mixed economy is a mixture of the merits of which two economic systems?",
+      "oe": [
+        "Barter system and socialism",
+        "Monarchy and capitalism",
+        "Capitalism and socialism",
+        "Feudalism and capitalism"
+      ]
+    },
+    {
+      "id": "eco-b1-024",
+      "s": "economy",
+      "t": "பொருளாதாரத் துறைகள்",
+      "src": "சமச்சீர் 8-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "8th-social-science-english-medium-2025 pdf page index 246: The Industries that would be exclusively owned by the state are referred to as Schedule-A",
+      "q": "1956 தொழிற்கொள்கை தீர்மானத்தின்படி, முழுமையாக அரசிற்கு மட்டுமே சொந்தமான தொழில்கள் எந்த அட்டவணையில் வகைப்படுத்தப்பட்டன?",
+      "o": [
+        "அட்டவணை-C (Schedule-C)",
+        "அட்டவணை-B (Schedule-B)",
+        "அட்டவணை-D (Schedule-D)",
+        "அட்டவணை-A (Schedule-A)"
+      ],
+      "a": 3,
+      "e": "அரசுக்கு மட்டுமே முழுமையாகச் சொந்தமான தொழில்கள் 1956 தீர்மானத்தில் அட்டவணை-A என வகைப்படுத்தப்பட்டன.",
+      "qe": "Under the 1956 Industrial Policy Resolution, industries exclusively owned by the state are referred to as which schedule?",
+      "oe": [
+        "Schedule-C",
+        "Schedule-B",
+        "Schedule-D",
+        "Schedule-A"
+      ]
+    },
+    {
+      "id": "eco-b1-025",
+      "s": "economy",
+      "t": "பொருளாதாரத் துறைகள்",
+      "src": "சமச்சீர் 8-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "8th-social-science-english-medium-2025 pdf page index 245: Dr. V. Krishnamurthy known as the \"Father of Public sector undertakings in India\".",
+      "q": "'இந்தியப் பொதுத்துறை நிறுவனங்களின் தந்தை' என அழைக்கப்படுபவர் யார்?",
+      "o": [
+        "டாக்டர் பி.ஆர். அம்பேத்கர்",
+        "சர் ஜான் ஹிக்ஸ்",
+        "பேரா. பி.சி. மஹலனோபிஸ்",
+        "டாக்டர் வி. கிருஷ்ணமூர்த்தி"
+      ],
+      "a": 3,
+      "e": "டாக்டர் வி. கிருஷ்ணமூர்த்தி இந்தியப் பொதுத்துறை நிறுவனங்களின் தந்தை என்று அழைக்கப்படுகிறார்.",
+      "qe": "Who is known as the \"Father of Public sector undertakings in India\"?",
+      "oe": [
+        "Dr. B.R. Ambedkar",
+        "Sir John Hicks",
+        "Prof. P.C. Mahalanobis",
+        "Dr. V. Krishnamurthy"
+      ]
+    },
+    {
+      "id": "eco-b1-026",
+      "s": "economy",
+      "t": "வேலைவாய்ப்பு",
+      "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "9th-social-science-english-medium-2025 pdf page index 301: Feroz Shah Tuglaq, the Sultan of Delhi, had set up an ‘Employment Bureau’ to solve the unemployment problem.",
+      "q": "இடைக்கால இந்தியாவில் வேலையின்மைப் பிரச்சினையைத் தீர்க்க 'வேலைவாய்ப்பு அலுவலகத்தை' (Employment Bureau) அமைத்த டெல்லி சுல்தான் யார்?",
+      "o": [
+        "ஃபெரோஸ் ஷா துக்ளக்",
+        "பால்பன்",
+        "முகமது பின் துக்ளக்",
+        "அலாவுதீன் கில்ஜி"
+      ],
+      "a": 0,
+      "e": "டெல்லி சுல்தானான ஃபெரோஸ் ஷா துக்ளக் வேலையின்மைப் பிரச்சினையைத் தீர்க்க வேலைவாய்ப்பு அலுவலகத்தை நிறுவினார்.",
+      "qe": "Which Sultan of Delhi set up an 'Employment Bureau' in the medieval period to solve the unemployment problem?",
+      "oe": [
+        "Feroz Shah Tuglaq",
+        "Balban",
+        "Muhammad Bin Tughluq",
+        "Allauddin Khilji"
+      ]
+    },
+    {
+      "id": "eco-b1-027",
+      "s": "economy",
+      "t": "வேலைவாய்ப்பு",
+      "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "9th-social-science-english-medium-2025 pdf page index 302: This village is also called Slater village as Gilbert Slater was the first scholar working in the University of Madras to go with his students to study this village in 1916.",
+      "q": "'ஸ்லேட்டர் கிராமம்' என அழைக்கப்படும் விழுப்புரம் மாவட்டத்தில் உள்ள இருவேல்பட்டு கிராமத்தை கில்பர்ட் ஸ்லேட்டர் தனது மாணவர்களுடன் எந்த ஆண்டு முதன்முதலில் ஆய்வு செய்தார்?",
+      "o": [
+        "1901",
+        "1947",
+        "1916",
+        "1935"
+      ],
+      "a": 2,
+      "e": "சென்னைப் பல்கலைக்கழகத்தைச் சேர்ந்த கில்பர்ட் ஸ்லேட்டர் 1916 ஆம் ஆண்டு இருவேல்பட்டு கிராமத்தை முதன்முதலில் ஆய்வு செய்தார்.",
+      "qe": "In which year did Gilbert Slater first study Iruvelpattu village (also called Slater village) with his students?",
+      "oe": [
+        "1901",
+        "1947",
+        "1916",
+        "1935"
+      ]
+    },
+    {
+      "id": "eco-b1-028",
+      "s": "economy",
+      "t": "திட்டமிடல்",
+      "src": "சமச்சீர் 8-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "8th-social-science-english-medium-2025 pdf page index 244: Subsequently, the Planning Commission was formed by a cabinet resolution in March 1950",
+      "q": "இந்தியாவில் திட்டக் குழு (Planning Commission) அமைச்சரவைத் தீர்மானத்தின் மூலம் எப்போது உருவாக்கப்பட்டது?",
+      "o": [
+        "ஜூலை 1991",
+        "ஆகஸ்ட் 1947",
+        "ஜனவரி 1956",
+        "மார்ச் 1950"
+      ],
+      "a": 3,
+      "e": "மார்ச் 1950 இல் அமைச்சரவைத் தீர்மானத்தின் மூலம் திட்டக் குழு உருவாக்கப்பட்டது.",
+      "qe": "When was the Planning Commission formed in India by a cabinet resolution?",
+      "oe": [
+        "July 1991",
+        "August 1947",
+        "January 1956",
+        "March 1950"
+      ]
+    },
+    {
+      "id": "eco-b1-029",
+      "s": "economy",
+      "t": "திட்டமிடல்",
+      "src": "சமச்சீர் 8-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "8th-social-science-english-medium-2025 pdf page index 244: the first Industrial Policy Resolution announced in 1948 laid down broad contours of the strategy of industrial development.",
+      "q": "இந்தியாவின் முதல் தொழிற்கொள்கை தீர்மானம் எந்த ஆண்டு அறிவிக்கப்பட்டது?",
+      "o": [
+        "1951",
+        "1948",
+        "1991",
+        "1956"
+      ],
+      "a": 1,
+      "e": "தொழில்துறை வளர்ச்சிக்கான வழிகாட்டுதல்களைக் கொண்ட முதல் தொழிற்கொள்கை தீர்மானம் 1948 இல் அறிவிக்கப்பட்டது.",
+      "qe": "In which year was the first Industrial Policy Resolution announced in India?",
+      "oe": [
+        "1951",
+        "1948",
+        "1991",
+        "1956"
+      ]
+    },
+    {
+      "id": "eco-b1-030",
+      "s": "economy",
+      "t": "பணம்",
+      "src": "சமச்சீர் 8-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "8th-social-science-english-medium-2025 pdf page index 231: The word Money is derived from Roman word “Moneta Juno”.",
+      "q": "'பணம்' (Money) என்ற சொல் எந்த ரோமானியச் சொல்லிலிருந்து பெறப்பட்டது?",
+      "o": [
+        "மொனேட்டா ஜூனோ (Moneta Juno)",
+        "கார்ஷபணம் (Karshapana)",
+        "ருப்யா (Rupya)",
+        "டங்கா (Tanka)"
+      ],
+      "a": 0,
+      "e": "பணம் என்ற ஆங்கிலச் சொல் 'Moneta Juno' என்ற ரோமானியச் சொல்லிலிருந்து பெறப்பட்டது.",
+      "qe": "From which Roman word is the word 'Money' derived?",
+      "oe": [
+        "Moneta Juno",
+        "Karshapana",
+        "Rupya",
+        "Tanka"
+      ]
+    },
+    {
+      "id": "eco-b1-031",
+      "s": "economy",
+      "t": "பணம்",
+      "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "9th-social-science-english-medium-2025 pdf page index 308: Sher Shah Suri set up a new civic and military administration and issued a coin of silver weighing 178 grams, which was termed the Rupiya.",
+      "q": "ஷெர் ஷா சூரி வெளியிட்ட வெள்ளி நாணயம் எவ்வாறு அழைக்கப்பட்டது?",
+      "o": [
+        "டங்கா (Tanka)",
+        "ருபியா (Rupiya)",
+        "பனா (Pana)",
+        "ஜிட்டல் (Jittal)"
+      ],
+      "a": 1,
+      "e": "ஷெர் ஷா சூரி வெளியிட்ட வெள்ளி நாணயம் 'ருபியா' என்று அழைக்கப்பட்டது.",
+      "qe": "What was the silver coin issued by Sher Shah Suri called?",
+      "oe": [
+        "Tanka",
+        "Rupiya",
+        "Pana",
+        "Jittal"
+      ]
+    },
+    {
+      "id": "eco-b1-032",
+      "s": "economy",
+      "t": "பணம்",
+      "src": "சமச்சீர் 8-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "8th-social-science-english-medium-2025 pdf page index 239: On 8th November 2016, the Government of India announced demonetization of all `500 and `1000 bank notes against Black Money.",
+      "q": "₹500 மற்றும் ₹1000 ரூபாய் நோட்டுகள் செல்லாது எனப் பண மதிப்பிழப்பு நடவடிக்கையை இந்திய அரசு எந்தத் தேதியில் அறிவித்தது?",
+      "o": [
+        "ஜனவரி 1, 2015",
+        "நவம்பர் 8, 2016",
+        "ஏப்ரல் 1, 1935",
+        "ஜூலை 1, 2017"
+      ],
+      "a": 1,
+      "e": "கருப்புப் பணத்திற்கு எதிராக நவம்பர் 8, 2016 அன்று ₹500 மற்றும் ₹1000 நோட்டுகள் மதிப்பிழப்பு செய்யப்பட்டன.",
+      "qe": "On which date did the Government of India announce demonetization of all ₹500 and ₹1000 bank notes?",
+      "oe": [
+        "1st January 2015",
+        "8th November 2016",
+        "1st April 1935",
+        "1st July 2017"
+      ]
+    },
+    {
+      "id": "eco-b1-033",
+      "s": "economy",
+      "t": "ரிசர்வ் வங்கி",
+      "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "9th-social-science-english-medium-2025 pdf page index 310: It was permanently moved to Mumbai from the year 1937.",
+      "q": "இந்திய ரிசர்வ் வங்கி (RBI) எந்த ஆண்டிலிருந்து மும்பைக்கு நிரந்தரமாக மாற்றப்பட்டது?",
+      "o": [
+        "1937",
+        "1949",
+        "1969",
+        "1935"
+      ],
+      "a": 0,
+      "e": "இந்திய ரிசர்வ் வங்கி 1937 ஆம் ஆண்டிலிருந்து மும்பைக்கு நிரந்தரமாக மாற்றப்பட்டது.",
+      "qe": "From which year was the Reserve Bank of India (RBI) permanently moved to Mumbai?",
+      "oe": [
+        "1937",
+        "1949",
+        "1969",
+        "1935"
+      ]
+    },
+    {
+      "id": "eco-b1-034",
+      "s": "economy",
+      "t": "ரிசர்வ் வங்கி",
+      "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "9th-social-science-english-medium-2025 pdf page index 310: Dr. B.R. Ambedkar’s Ph.D. thesis on ‘The Problem of the Rupee - Its origin and solution’ was the reference tool and provided guidelines for the Reserve Bank of India Act of 1934.",
+      "q": "1934 ஆம் ஆண்டின் இந்திய ரிசர்வ் வங்கிச் சட்டத்திற்கான வழிகாட்டுதல்களை வழங்கிய 'ரூபாயின் பிரச்சினை - அதன் தோற்றமும் தீர்வும்' என்ற ஆராய்ச்சிக் கட்டுரை யாருடையது?",
+      "o": [
+        "டாக்டர் பி.ஆர். அம்பேத்கர்",
+        "தாதாபாய் நௌரோஜி",
+        "அமர்த்தியா சென்",
+        "பி.சி. மஹலனோபிஸ்"
+      ],
+      "a": 0,
+      "e": "டாக்டர் பி.ஆர். அம்பேத்கரின் ஆராய்ச்சிக் கட்டுரையே 1934 ஆம் ஆண்டின் ரிசர்வ் வங்கிச் சட்டத்திற்கு ஆதாரமாக அமைந்தது.",
+      "qe": "Whose research thesis 'The Problem of the Rupee - Its origin and solution' provided guidelines for the Reserve Bank of India Act of 1934?",
+      "oe": [
+        "Dr. B.R. Ambedkar",
+        "Dadabhai Naoroji",
+        "Amartya Sen",
+        "P.C. Mahalanobis"
+      ]
+    },
+    {
+      "id": "eco-b1-035",
+      "s": "economy",
+      "t": "ரிசர்வ் வங்கி",
+      "src": "சமச்சீர் 9-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "9th-social-science-english-medium-2025 pdf page index 312: In 1925, the British government established a government press at Nasik in Maharashtra.",
+      "q": "1925 ஆம் ஆண்டில் பிரிட்டிஷ் அரசு இந்தியாவில் அரசுப் பணம் அச்சிடும் அச்சகத்தை எங்கு நிறுவியது?",
+      "o": [
+        "சல்போனி, மேற்கு வங்காளம்",
+        "நாசிக், மகாராஷ்டிரா",
+        "மைசூரு, கர்நாடகா",
+        "தேவாஸ், மத்தியப் பிரதேசம்"
+      ],
+      "a": 1,
+      "e": "1925 இல் பிரிட்டிஷ் அரசு மகாராஷ்டிராவில் உள்ள நாசிக்கில் அரசு அச்சகத்தை நிறுவியது.",
+      "qe": "Where did the British government establish a government printing press in 1925?",
+      "oe": [
+        "Salboni, West Bengal",
+        "Nasik, Maharashtra",
+        "Mysuru, Karnataka",
+        "Dewas, Madhya Pradesh"
+      ]
+    },
+    {
+      "id": "eco-b1-036",
+      "s": "economy",
+      "t": "வரிகள்",
+      "src": "சமச்சீர் 7-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "7th-social-science-english-medium-term-3-2024 pdf page index 108: 4. Canon of Economy : Minimum possible money should be spent in the collection of taxes.",
+      "q": "ஆடம் ஸ்மித்தின் வரி விதிப்புக் கோட்பாடுகளில், 'வரி வசூலிக்க மிகக் குறைந்த தொகையே செலவு செய்யப்பட வேண்டும்' எனக் கூறும் விதி எது?",
+      "o": [
+        "உறுதித்தன்மை விதி (Canon of Certainty)",
+        "வசதி விதி (Canon of Convenience)",
+        "சிக்கன விதி (Canon of Economy)",
+        "சமத்துவ விதி (Canon of Equality)"
+      ],
+      "a": 2,
+      "e": "சிக்கன விதிப்படி வரி வசூலிப்பதற்கான செலவு மிகக் குறைவாக இருக்க வேண்டும்.",
+      "qe": "Among Adam Smith's canons of taxation, which canon states that the minimum possible money should be spent in the collection of taxes?",
+      "oe": [
+        "Canon of Certainty",
+        "Canon of Convenience",
+        "Canon of Economy",
+        "Canon of Equality"
+      ]
+    },
+    {
+      "id": "eco-b1-037",
+      "s": "economy",
+      "t": "வரிகள்",
+      "src": "சமச்சீர் 7-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "7th-social-science-english-medium-term-3-2024 pdf page index 110: a separate Board for Direct Taxes known as Central Board of Direct Taxes (CBDT) constituted under the Central Board of Revenue Act, 1963.",
+      "q": "மத்திய நேரடி வரிகள் வாரியம் (CBDT) எந்தச் சட்டத்தின் கீழ் அமைக்கப்பட்டது?",
+      "o": [
+        "ஊழல் தடுப்புச் சட்டம், 1988",
+        "தொழில்துறைச் சட்டம், 1951",
+        "மத்திய வருவாய் வாரியச் சட்டம், 1963",
+        "இந்திய ரிசர்வ் வங்கிச் சட்டம், 1934"
+      ],
+      "a": 2,
+      "e": "மத்திய நேரடி வரிகள் வாரியம் (CBDT) 1963 ஆம் ஆண்டின் மத்திய வருவாய் வாரியச் சட்டத்தின் கீழ் உருவாக்கப்பட்டது.",
+      "qe": "Under which Act was the Central Board of Direct Taxes (CBDT) constituted?",
+      "oe": [
+        "Prevention of Corruption Act, 1988",
+        "Industrial Act, 1951",
+        "Central Board of Revenue Act, 1963",
+        "Reserve Bank of India Act, 1934"
+      ]
+    },
+    {
+      "id": "eco-b1-038",
+      "s": "economy",
+      "t": "GST",
+      "src": "சமச்சீர் 7-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "7th-social-science-english-medium-term-3-2024 pdf page index 113: VAT was introduced first in Indian State of Haryana in 2003",
+      "q": "இந்தியாவில் மதிப்புக் கூட்டு வரி (VAT) 2003 ஆம் ஆண்டில் முதன்முதலில் எந்த மாநிலத்தில் அறிமுகப்படுத்தப்பட்டது?",
+      "o": [
+        "ஹரியானா",
+        "மகாராஷ்டிரா",
+        "தமிழ்நாடு",
+        "கர்நாடகா"
+      ],
+      "a": 0,
+      "e": "2003 ஆம் ஆண்டு இந்தியாவில் முதன்முறையாக ஹரியானா மாநிலத்தில் மதிப்புக் கூட்டு வரி (VAT) அறிமுகப்படுத்தப்பட்டது.",
+      "qe": "In which Indian state was Value Added Tax (VAT) first introduced in 2003?",
+      "oe": [
+        "Haryana",
+        "Maharashtra",
+        "Tamil Nadu",
+        "Karnataka"
+      ]
+    },
+    {
+      "id": "eco-b1-039",
+      "s": "economy",
+      "t": "வரிகள்",
+      "src": "சமச்சீர் 7-ஆம் வகுப்பு சமூக அறிவியல்",
+      "status": "verified",
+      "check": "7th-social-science-english-medium-term-3-2024 pdf page index 109: A regressive tax is a tax applied uniformly, taking a larger percentage of income from low income earners  than from high income earners.",
+      "q": "அதிக வருமானம் பெறுபவர்களை விடக் குறைந்த வருமானம் பெறுபவர்களிடம் அதிக சதவீத வரி வசூலிக்கும் வரி விதிப்பு முறை எது?",
+      "o": [
+        "விகிதாசார வரி (Proportional tax)",
+        "அன்பளிப்பு வரி (Gift tax)",
+        "வளர்வீத வரி (Progressive tax)",
+        "தேய்வுவீத வரி (Regressive tax)"
+      ],
+      "a": 3,
+      "e": "தேய்வுவீத வரி குறைந்த வருமானம் பெறுபவர்களிடம் அதிக சதவீத வருமானத்தை வரியாகப் பெறுகிறது.",
+      "qe": "Which type of tax takes a larger percentage of income from low-income earners than from high-income earners?",
+      "oe": [
+        "Proportional tax",
+        "Gift tax",
+        "Progressive tax",
+        "Regressive tax"
+      ]
+    }
+  ]
+}
