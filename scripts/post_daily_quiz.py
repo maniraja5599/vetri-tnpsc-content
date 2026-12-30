@@ -143,7 +143,7 @@ def main():
 
         promo_text = (
             "🎯 <b>Vetri TNPSC — Group 4, 2 & VAO Daily Practice</b>\n\n"
-            "• 2,300+ verified bilingual (Tamil & English) questions\n"
+            "• 2,700+ questions in Tamil (2,100+ also in English)\n"
             "• Full Group 4 Exam Mode, Weekly Mock Test & Daily Current Affairs\n"
             "• Works offline once synced\n\n"
             f"📲 <b>Play Store:</b> {PLAYSTORE_URL}\n"
