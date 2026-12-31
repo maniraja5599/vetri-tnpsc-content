@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "updated": "2026-12-31",
   "exam": {
     "name": "TNPSC Group 4",
@@ -7,6 +7,11 @@
   },
   "announcement": "🎫 Group 4 ஹால் டிக்கெட் வெளியானது! TNPSC தளத்தில் (www.tnpscexams.in) OTR கணக்கில் உள்நுழைந்து, விண்ணப்ப எண், பிறந்த தேதி கொடுத்து பதிவிறக்குங்கள். தேர்வு: 10 ஜனவரி 2027. வாழ்த்துகள்!",
   "news": [
+    {
+      "title": "Group 4 ஹால் டிக்கெட் வெளியானது!",
+      "body": "TNPSC தளத்தில் OTR கணக்கில் உள்நுழைந்து பதிவிறக்குங்கள். விண்ணப்ப எண், பிறந்த தேதி தேவை. தேர்வு: 10 ஜனவரி 2027.",
+      "url": "https://vetri-tnpsc-content.vercel.app/group-4-answer-key.html"
+    },
     {
       "title": "🎯 Vetri TNPSC Telegram சேனல்!",
       "body": "தினசரி புதிய நடப்பு நிகழ்வுகள் & சமச்சீர் பொதுத்தமிழ் பயிற்சிக்கு: t.me/VetriTNPSCApp",
