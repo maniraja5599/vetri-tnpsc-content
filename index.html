@@ -241,6 +241,22 @@
   }
 
   /* 2. Hero Section */
+  .notice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+    margin-top: 16px;
+    padding: 10px 16px;
+    border: 1px solid var(--amber-border);
+    border-radius: 14px;
+    background: var(--amber-bg);
+    color: #78350F;
+    line-height: 1.5;
+    text-decoration: none;
+  }
+  .notice:hover { border-color: var(--amber-text); }
+  .notice-go { margin-left: auto; font-weight: 700; }
   .hero {
     padding: 56px 0 40px;
     display: grid;
@@ -948,6 +964,12 @@
 </header>
 
 <main class="container">
+  <!-- Hall ticket strip: remove or change after the exam (10 Jan 2027) -->
+  <a class="notice" href="group-4-answer-key.html#hall">
+    <span aria-hidden="true">🎫</span>
+    <span lang="ta"><b>Group 4 ஹால் டிக்கெட் வெளியானது</b> · பதிவிறக்கும் முறை</span>
+    <span class="notice-go" aria-hidden="true">→</span>
+  </a>
   <!-- 2. Hero Section -->
   <section class="hero">
     <div>
